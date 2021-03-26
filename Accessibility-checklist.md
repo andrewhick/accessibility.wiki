@@ -1,6 +1,6 @@
-This is a copy of the accessibility checklist used in Defra. I intend to tailor this to our ongoing work.
+This is a copy of the accessibility checklist used in Defra. I intend to tailor this to our ongoing work and publish it to an official platform if useful.
 
-[[Accessibility]] is about more than checklists; it's about including everyone who needs to use your service. However, a checklist like the one below will give you an objective idea whether your service meets the minimum standard.
+--
 
 The following tests are a simplified version of the [WebAIM checklist](https://webaim.org/standards/wcag/checklist). They map to all of the mandatory [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA.
 
