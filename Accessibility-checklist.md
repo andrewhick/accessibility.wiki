@@ -6,15 +6,16 @@ This is a work in progress checklist for detailed testing based on the following
 
 ## 1. Axe
 
-1. Run an automated Axe test on each page. There should be no critical or serious issues.
+1. Run an automated Axe test. There should be no critical or serious issues. Test manually if unsure.
 
 Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers.
 
 ## 2. Tab (work in progress)
 
-* 
+Tab through each page and spot-check interactions. Check that:
 
-2.1.1	Keyboard	A	36	Tools	Navigation	Keyboard	2	Tab	All links and functionality are keyboard accessible	Tab through page and spot-check interactions
+1. [2.1.1 Keyboard (A)](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html): All links and functionality are keyboard accessible	
+
 2.1.2	No Keyboard Trap	A	37	Tools	Navigation	Keyboard	2	Tab	There is no keyboard trap	Maximum 30 tabs for embedded content, e.g. Twitter feeds
 2.4.1	Bypass Blocks	A	16	Code	Navigation	Easy code	2	Tab	Skiplinks work, or if not, h1 / main is correct	
 2.4.3	Focus Order	A	38	Tools	Navigation	Keyboard	2	Tab	Keyboard focus order is logical	Doesn't have to exactly match visual order
