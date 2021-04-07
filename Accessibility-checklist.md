@@ -1,8 +1,8 @@
 This is a work in progress checklist for detailed testing based on the following:
 
-* [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA
-* The tests are based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
-* It covers the tests which are likely to find the most important issues first, focussing on making testing as easy as possible rather than following the order in WCAG.
+* [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
+* Work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
+* Making testing as easy and effective as possible rather than following the order in WCAG.
 
 ## 1. Axe
 
@@ -58,13 +58,18 @@ Check that alternatives are available for video and audio content as follows:
 
 ## 7. Sensory
 
-1.1.1	Non-text Content	A	Media	7	Sensory	All non-text content has a text alternative
-1.3.2	Meaningful Sequence	A	Easy code	7	Sensory	Content is read out in a logical order when styles are turned off
-1.3.3	Sensory Characteristics	A	Whole page	7	Sensory	Nothing relies only on shape, color, size, visual location, orientation, or sound
-1.4.13	Content on Hover or Focus	AA	Keyboard	7	Sensory	Hover text can be dismissed, hovered over, and kept visible until no longer needed
-1.4.5	Images of Text	AA	Media	7	Sensory	There are no images of text (unless logo/customisable)
-2.2.2	Pause, Stop, Hide	A	Movement	7	Sensory	Motion can be paused if longer than 5s
-2.3.1	Three Flashes or Below Threshold	A	Movement	7	Sensory	Media does not flash more than 3 times per second
+The following checks help avoid content relying on particular sensory characteristics in order to be understood, and make sure that moving or flashing content is not intrusive. Check that:
+
+* [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html): All non-text content has a text alternative. Test this using an automated checker or a screen reader.
+* [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html): Content is read out in a logical order. Test this by turning off styles using WAVE or reading through the page with a screen reader.
+* [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html): Nothing relies only on shape, colour, size, visual location, orientation, or sound to convey meaning.
+* [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html): Hover text can be dismissed, hovered over, and kept visible until no longer needed.
+* [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html): There are no images of text, except for logos or text which can be customised.
+* [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
+* [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
+
+## 8. Screen reader
+
 1.3.1	Info and Relationships	A	Difficult code	8	Screen reader	Page structure is consistent both visually and non-visually. Things are what they look like.
 2.4.4	Link Purpose (In Context)	A	Content specifics	8	Screen reader	The purpose of each link is understandable out of context (for example, no "click here" links)
 2.4.6	Headings and Labels	AA	Whole page	8	Screen reader	Headings and labels describe their meaning correctly
