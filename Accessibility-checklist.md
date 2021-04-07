@@ -1,4 +1,4 @@
-This is a work in progress checklist for detailed testing based on the following:
+This is a suggested checklist for detailed testing based on the following:
 
 * [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
 * Work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
@@ -12,7 +12,7 @@ Warning: automated tests are not a substitute for manual testing, however they h
 
 ## 2. Tab
 
-Tab through each page and spot-check interactions. Check that:
+Tab through each page and spot-check interactive components. Check that:
 
 * [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html): All links and functionality are keyboard accessible.
 * [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html): There is no keyboard trap. For embedded content, such as social media feeds, a maximum of 30 tabs is reasonable.
@@ -98,21 +98,21 @@ Test the site using a mobile device. Check that:
 * [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html): Actions are not triggered by the "down" event and can be cancelled, for example by moving away after pressing a button.
 * [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html): Functionality does not rely on motion.
 
-## Whole site
+## 11. Whole site
 
 * [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html): There is more than one way to navigate the site - for example, links and search.
 * [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html): Navigation is laid out in a consistent order across the site.
 * [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html): Functionality has consistent accessible names across the site. The previous screen reader tests should provide an idea of this.
 
-## Validation
+## 12. Validation
 
 * [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly. Bookmarklets are available to test this.
 
-## Shortcuts
+## 13. Keyboard shortcuts
 
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Bookmarklets are available to test this.
 
-## Time limit
+## 14. Time limit
 
 * [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, or can be turned off, extended (with warning) or adjusted beforehand.
 
