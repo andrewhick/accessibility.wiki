@@ -26,12 +26,16 @@ Tab through each page and spot-check interactions. Check that:
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
-* [1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. [Text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html)
+* [1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 
-1.4.1	Use of Color	A	Colours	4	Colour and contrast	Colour is not the only means of conveying information
-1.4.3	Contrast (Minimum)	AA	Colours	4	Colour and contrast	"Body text is at least 4.5:1
-Large text is at least 3:1"
-1.4.11	Non-text Contrast	AA	Colours	4	Colour and contrast	Meaningful UI components and graphics are at least 3:1
+## 4. Colour and contrast
+
+* [1.4.1 Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html): Colour is not the only means of conveying information.
+* [1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
+* [1.4.11 Non-text Contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
+
+## 5. Title and language
+
 2.4.2	Page Titled	A	Whole page	5	Title and language	The page has a relevant <title> tag
 3.1.1	Language of Page	A	Content specifics	5	Title and language	The page's HTML tag has a 'lang' element, usually <html lang="en"> (or "cy" for Welsh)
 3.1.2	Language of Parts	AA	Whole page	5	Title and language	Where there is more than one language on a page, each section has its own language attribute
