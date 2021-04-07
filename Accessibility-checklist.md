@@ -1,10 +1,70 @@
 This is a work in progress checklist for detailed testing based on the following:
 
-*[Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA
+* [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA
 * The tests are based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
 * It covers the tests which are likely to find the most important issues first, focussing on making testing as easy as possible rather than following the order in WCAG.
 
-## Navigation
+## 1. Axe
+
+1. Run an automated Axe test on each page. There should be no critical or serious issues.
+
+Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers.
+
+## 2. Tab (work in progress)
+
+* 
+
+2.1.1	Keyboard	A	36	Tools	Navigation	Keyboard	2	Tab	All links and functionality are keyboard accessible	Tab through page and spot-check interactions
+2.1.2	No Keyboard Trap	A	37	Tools	Navigation	Keyboard	2	Tab	There is no keyboard trap	Maximum 30 tabs for embedded content, e.g. Twitter feeds
+2.4.1	Bypass Blocks	A	16	Code	Navigation	Easy code	2	Tab	Skiplinks work, or if not, h1 / main is correct	
+2.4.3	Focus Order	A	38	Tools	Navigation	Keyboard	2	Tab	Keyboard focus order is logical	Doesn't have to exactly match visual order
+2.4.7	Focus Visible	AA	39	Tools	Navigation	Keyboard	2	Tab	Keyboard focus is always visible	
+3.2.1	On Focus	A	40	Tools	Navigation	Keyboard	2	Tab	No change of context when focussing on an element	Tab through page and spot-check interactions
+3.2.2	On Input	A	41	Tools	Navigation	Keyboard	2	Tab	No change of context when interacting with a component, unless warned. This doesn't include links and buttons.	Tab through page and spot-check interactions (e.g. checkboxes, radio buttons)
+1.4.4	Resize text	AA	48	Tools	Navigation	Text customisation	3	Zoom and reflow	Content and functionality works at 200% zoom	Document suggests 2 tests: zoom whole window and increase text size
+1.4.10	Reflow	AA	49	Tools	Mobile	Text customisation	3	Zoom and reflow	Text reflows on a 320x256 screen	Document suggests 2 tests: 400% and small screen, suggest only doing small screen is fine for detailed testing
+1.4.12	Text Spacing	AA	50	Tools	Content X	Text customisation	3	Zoom and reflow	Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs	Use bookmarklet (which one?)
+1.4.1	Use of Color	A	12	Look & Sound	Look & Sound	Colours	4	Colour and contrast	Colour is not the only means of conveying information	
+1.4.3	Contrast (Minimum)	AA	13	Look & Sound	Look & Sound	Colours	4	Colour and contrast	"Body text is at least 4.5:1
+Large text is at least 3:1"	unless it's decorative or a logo
+1.4.11	Non-text Contrast	AA	14	Look & Sound	Look & Sound	Colours	4	Colour and contrast	Meaningful UI components and graphics are at least 3:1	
+2.4.2	Page Titled	A	28	Content	Code	Whole page	5	Title and language	The page has a relevant <title> tag	Test with Axe or WAVE
+3.1.1	Language of Page	A	24	Content	Code	Content specifics	5	Title and language	The page's HTML tag has a 'lang' element, usually <html lang="en"> (or "cy" for Welsh)	Test with Axe or WAVE
+3.1.2	Language of Parts	AA	25	Content	Code	Whole page	5	Title and language	Where there is more than one language on a page, each section has its own language attribute	Test with Axe. Check code manually if there are multiple languages. Unlikely to see this very often.
+1.2.1	Audio-only and Video-only (Prerecorded)	A	3	Look & Sound	Look & Sound	Media	6	Media	There are transcripts (or an audio track if video only)	
+1.2.2	Captions (Prerecorded)	A	4	Look & Sound	Look & Sound	Media	6	Media	Prerecorded video has captions	
+1.2.3	Audio Description or Media Alternative (Prerecorded)	A	6	Look & Sound	Look & Sound	Media	6	Media	Video has audio description or transcript (superseded by 1.2.5)	
+1.2.5	Audio Description (Prerecorded)	AA	7	Look & Sound	Look & Sound	Media	6	Media	Video has audio description	
+1.2.4	Captions (Live)	AA	5	Look & Sound	Look & Sound	Media	6	Media	Live video has captions	
+1.4.2	Audio Control	A	8	Look & Sound	Look & Sound	Media	6	Media	Autoplay audio longer than 3s can be stopped or turned down	
+1.1.1	Non-text Content	A	1	Look & Sound	Code	Media	7	Sensory	All non-text content has a text alternative	Use Axe, WAVE or VoiceOver. Also look out for background images, font icons, SVGs
+1.3.2	Meaningful Sequence	A	15	Code	Content	Easy code	7	Sensory	Content is read out in a logical order when styles are turned off	Turn off styles (WAVE) and/or read with screen reader
+1.3.3	Sensory Characteristics	A	26	Content	Visual and Audio	Whole page	7	Sensory	Nothing relies only on shape, color, size, visual location, orientation, or sound	
+1.4.13	Content on Hover or Focus	AA	43	Tools	Navigation	Keyboard	7	Sensory	Hover text can be dismissed, hovered over, and kept visible until no longer needed	Check with keyboard and mouse
+1.4.5	Images of Text	AA	2	Look & Sound	Look & Sound	Media	7	Sensory	There are no images of text (unless logo/customisable)	
+2.2.2	Pause, Stop, Hide	A	10	Look & Sound	Timeouts X	Movement	7	Sensory	Motion can be paused if longer than 5s	
+2.3.1	Three Flashes or Below Threshold	A	9	Look & Sound	Timeouts X	Movement	7	Sensory	Media does not flash more than 3 times per second	We need to pay for something to test this reliably
+1.3.1	Info and Relationships	A	20	Code	Code	Difficult code	8	Screen reader	Page structure is consistent both visually and non-visually. Things are what they look like.	Using a screen reader, check that headings, lists, tables, links match what's presented visually
+2.4.4	Link Purpose (In Context)	A	22	Content	Screen reader	Content specifics	8	Screen reader	The purpose of each link is understandable out of context (for example, no "click here" links)	
+2.4.6	Headings and Labels	AA	27	Content	Screen reader	Whole page	8	Screen reader	Headings and labels describe their meaning correctly	
+2.5.3	Label in Name	A	23	Content	Screen reader	Content specifics	8	Screen reader	The accessible name of each link contains the visual name	Preferably at the start
+4.1.2	Name, Role, Value	A	19	Code	Screen reader	Difficult code	8	Screen reader	Interactive components have names and roles which work correctly	Using a screen reader (NVDA?), check links, forms, tabs and any other dynamic functionality
+4.1.3	Status Messages	AA	18	Code	Status	Easy code	8	Screen reader	Content changes are read in assistive technology without disrupting focus	Use NVDA
+1.3.5	Identify Input Purpose	AA	21	Content	Code	Content specifics	9	Forms	Forms support autofill for common input purposes (linked)	
+3.3.1	Error Identification	A	30	Content	Status	Forms	9	Forms	Input errors are identified using text	
+3.3.2	Labels or Instructions	A	29	Content	Content	Forms	9	Forms	Forms come with instructions	
+3.3.3	Error Suggestion	AA	31	Content	Status	Forms	9	Forms	Errors come with suggestions on how to fix (unless it's a security risk)	
+3.3.4	Error Prevention (Legal, Financial, Data)	AA	32	Content	Status	Forms	9	Forms	When submitting legal or financial data, the user has a chance to either undo it, confirm it or have their data checked automatically	
+1.3.4	Orientation	AA	47	Tools	Mobile	Mobile	10	Motion	Page is readable and usable in both portrait and landscape	Use mobile device
+2.5.1	Pointer Gestures	A	44	Tools	Mobile X	Mobile	10	Motion	Functionality does not rely on multipoint or path-based gestures	Use touchscreen and mouse
+2.5.2	Pointer Cancellation	A	45	Tools	Status X	Mobile	10	Motion	Clicks are not triggered by the "down" click and can be cancelled, for example by moving away or pressing Esc	Use touchscreen and mouse
+2.5.4	Motion Actuation	A	46	Tools	Mobile	Mobile	10	Motion	Functionality does not rely on motion	Use mobile device
+2.4.5	Multiple Ways	AA	33	Content	Navigation	Whole site	11	Whole site	There is more than one way to navigate the site - for example, links and search	unless it's a linear process
+3.2.3	Consistent Navigation	AA	34	Content	Content	Whole site	11	Whole site	Navigation is in a consistent order TODO: check what this means	
+3.2.4	Consistent Identification	AA	35	Content	Content	Whole site	11	Whole site	Functionality is named consistently TODO: check if more programmatic or descriptive. More content than code?	
+4.1.1	Parsing	A	17	Code	Code	Easy code	12	Validation	HTML validates correctly	Use validator bookmarklet
+2.1.4	Character Key Shortcuts	A	42	Tools	Screen reader	Keyboard	13	Shortcuts	Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus	Use character key shortcut bookmarklet
+2.2.1	Timing Adjustable	A	11	Look & Sound	Timeouts X	Movement	14	Timeout	No timeouts under 20 hours (with some exceptions)	unless it's essential or can be adjusted/extended
 
 |Test|Guidelines|
 |---|---|
