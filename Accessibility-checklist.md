@@ -70,12 +70,17 @@ The following checks help avoid content relying on particular sensory characteri
 
 ## 8. Screen reader
 
-1.3.1	Info and Relationships	A	Difficult code	8	Screen reader	Page structure is consistent both visually and non-visually. Things are what they look like.
-2.4.4	Link Purpose (In Context)	A	Content specifics	8	Screen reader	The purpose of each link is understandable out of context (for example, no "click here" links)
-2.4.6	Headings and Labels	AA	Whole page	8	Screen reader	Headings and labels describe their meaning correctly
-2.5.3	Label in Name	A	Content specifics	8	Screen reader	The accessible name of each link contains the visual name
-4.1.2	Name, Role, Value	A	Difficult code	8	Screen reader	Interactive components have names and roles which work correctly
-4.1.3	Status Messages	AA	Easy code	8	Screen reader	Content changes are read in assistive technology without disrupting focus
+Read the page using a screen reader and spot check interactive elements. Forms are covered in the next section. Check that:
+
+* [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html): Page structure is consistent both visually and non-visually. Things are what they look like - for example, things that look like links are marked up as links.
+* [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html): The purpose of each link is understandable out of context (for example, no "click here" links).
+* [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html): Headings and labels describe their meaning correctly.
+* [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html): The accessible name of each link contains its visual name.
+* [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html): Interactive components have names and roles which behave as described. This is more likely to fail when a site uses custom components rather than standard HTML.
+* [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html): Content changes are read in assistive technology without disrupting focus.
+
+## 9. Forms
+
 1.3.5	Identify Input Purpose	AA	Content specifics	9	Forms	Forms support autofill for common input purposes (linked)
 3.3.1	Error Identification	A	Forms	9	Forms	Input errors are identified using text
 3.3.2	Labels or Instructions	A	Forms	9	Forms	Forms come with instructions
