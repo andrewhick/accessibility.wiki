@@ -14,20 +14,20 @@ Warning: automated tests are not a substitute for manual testing, however they h
 
 Tab through each page and spot-check interactions. Check that:
 
-* [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html): All links and functionality are keyboard accessible. (A)
-* [2.1.2 No Keyboard Trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html): There is no keyboard trap. For embedded content, such as social media feeds, a maximum of 30 tabs is reasonable. (A)
-* [2.4.1 Bypass Blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html): "Skip to main content" links work. Alternatively, the main heading or landmark is correctly identified. (A)
-* [2.4.3 Focus Order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html): Keyboard focus order is logical. It doesn't have to exactly match the visual order. (A)
-* [2.4.7 Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html): Keyboard focus is always visible. (AA)
-* [3.2.1 On Focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element. (A)
-* [3.2.2 On Input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons. (A)
+* [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html): All links and functionality are keyboard accessible.
+* [2.1.2 No Keyboard Trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html): There is no keyboard trap. For embedded content, such as social media feeds, a maximum of 30 tabs is reasonable.
+* [2.4.1 Bypass Blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html): "Skip to main content" links work. Alternatively, the main heading or landmark is correctly identified.
+* [2.4.3 Focus Order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html): Keyboard focus order is logical. It doesn't have to exactly match the visual order.
+* [2.4.7 Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html): Keyboard focus is always visible.
+* [3.2.1 On Focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element.
+* [3.2.2 On Input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons.
 
 ## 3. Zoom and reflow
 
-* [1.4.4 Resize text](): Content and functionality works at 200% zoom (AA)
-* [1.4.10 Reflow]():	Text customisation	3	Zoom and reflow	Text reflows on a 320x256 screen (AA)
+* [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
+* [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
+* [1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. [Text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html)
 
-1.4.12	Text Spacing	AA	Text customisation	3	Zoom and reflow	Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs
 1.4.1	Use of Color	A	Colours	4	Colour and contrast	Colour is not the only means of conveying information
 1.4.3	Contrast (Minimum)	AA	Colours	4	Colour and contrast	"Body text is at least 4.5:1
 Large text is at least 3:1"
