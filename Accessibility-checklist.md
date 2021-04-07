@@ -8,48 +8,56 @@ This is a work in progress checklist for detailed testing based on the following
 
 * Run an automated Axe test. There should be no critical or serious issues.
 
-Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue or not then test it manually.
+Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
 ## 2. Tab
 
 Tab through each page and spot-check interactions. Check that:
 
 * [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html): All links and functionality are keyboard accessible.
-* [2.1.2 No Keyboard Trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html): There is no keyboard trap. For embedded content, such as social media feeds, a maximum of 30 tabs is reasonable.
-* [2.4.1 Bypass Blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html): "Skip to main content" links work. Alternatively, the main heading or landmark is correctly identified.
-* [2.4.3 Focus Order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html): Keyboard focus order is logical. It doesn't have to exactly match the visual order.
-* [2.4.7 Focus Visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html): Keyboard focus is always visible.
-* [3.2.1 On Focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element.
-* [3.2.2 On Input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons.
+* [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html): There is no keyboard trap. For embedded content, such as social media feeds, a maximum of 30 tabs is reasonable.
+* [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html): "Skip to main content" links work. Alternatively, the main heading or landmark is correctly identified.
+* [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html): Keyboard focus order is logical. It doesn't have to exactly match the visual order.
+* [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html): Keyboard focus is always visible.
+* [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element.
+* [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons.
 
 ## 3. Zoom and reflow
 
+Check that:
+
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
-* [1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
+* [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 
 ## 4. Colour and contrast
 
-* [1.4.1 Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html): Colour is not the only means of conveying information.
-* [1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
-* [1.4.11 Non-text Contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
+Check that:
+
+* [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html): Colour is not the only means of conveying information.
+* [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
+* [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
 
 ## 5. Title and language
 
-The following are usually picked up by automated tools. The page's `<title>` is usually visible in the browser tab. If unsure, check the code manually.
+The following are usually picked up by automated checkers. The page's `<title>` is usually visible in the browser tab. If unsure, check the code manually. Check that:
 
-* [2.4.2 Page Titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag.
-* [3.1.1 Language of Page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a 'lang' element, usually `<html lang="en">` or `cy` for Welsh.
-* [3.1.2 Language of Parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
+* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag.
+* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
+* [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
 
 ## 6. Media
 
-1.2.1	Audio-only and Video-only (Prerecorded)	A	Media	6	Media	There are transcripts (or an audio track if video only)
-1.2.2	Captions (Prerecorded)	A	Media	6	Media	Prerecorded video has captions
-1.2.3	Audio Description or Media Alternative (Prerecorded)	A	Media	6	Media	Video has audio description or transcript (superseded by 1.2.5)
-1.2.5	Audio Description (Prerecorded)	AA	Media	6	Media	Video has audio description
-1.2.4	Captions (Live)	AA	Media	6	Media	Live video has captions
-1.4.2	Audio Control	A	Media	6	Media	Autoplay audio longer than 3s can be stopped or turned down
+Check that alternatives are available for video and audio content as follows:
+
+* [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html): Audio-only content has a transcript. Video-only content has a transcript or equivalent audio track. This does not apply when the media is an alternative for text, and is clearly labeled as such.
+* [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html): Prerecorded video has captions.
+* [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html): Live video has captions.
+* [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html): Prerecorded video has audio description. If this passes, then [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html) also passes.
+* [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html): Autoplaying audio longer than 3 seconds can be stopped or turned down independently of the user's operating system.
+
+## 7. Sensory
+
 1.1.1	Non-text Content	A	Media	7	Sensory	All non-text content has a text alternative
 1.3.2	Meaningful Sequence	A	Easy code	7	Sensory	Content is read out in a logical order when styles are turned off
 1.3.3	Sensory Characteristics	A	Whole page	7	Sensory	Nothing relies only on shape, color, size, visual location, orientation, or sound
