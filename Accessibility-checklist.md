@@ -1,8 +1,8 @@
-This is a copy of the accessibility checklist used in Defra. I intend to tailor this to our ongoing work and publish it to an official platform if useful.
+This is a work in progress checklist for detailed testing based on the following:
 
---
-
-The following tests are a simplified version of the [WebAIM checklist](https://webaim.org/standards/wcag/checklist). They map to all of the mandatory [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA.
+*[Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.1 at levels A and AA
+* The tests are based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
+* It covers the tests which are likely to find the most important issues first, focussing on making testing as easy as possible rather than following the order in WCAG.
 
 ## Navigation
 
