@@ -6,9 +6,9 @@ This is a work in progress checklist for detailed testing based on the following
 
 ## 1. Axe
 
-* Run an automated Axe test. There should be no critical or serious issues. Test manually if unsure.
+* Run an automated Axe test. There should be no critical or serious issues.
 
-Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers.
+Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue or not then test it manually.
 
 ## 2. Tab
 
@@ -36,9 +36,14 @@ Tab through each page and spot-check interactions. Check that:
 
 ## 5. Title and language
 
-2.4.2	Page Titled	A	Whole page	5	Title and language	The page has a relevant <title> tag
-3.1.1	Language of Page	A	Content specifics	5	Title and language	The page's HTML tag has a 'lang' element, usually <html lang="en"> (or "cy" for Welsh)
-3.1.2	Language of Parts	AA	Whole page	5	Title and language	Where there is more than one language on a page, each section has its own language attribute
+The following are usually picked up by automated tools. The page's `<title>` is usually visible in the browser tab. If unsure, check the code manually.
+
+* [2.4.2 Page Titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag.
+* [3.1.1 Language of Page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a 'lang' element, usually `<html lang="en">` or `cy` for Welsh.
+* [3.1.2 Language of Parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
+
+## 6. Media
+
 1.2.1	Audio-only and Video-only (Prerecorded)	A	Media	6	Media	There are transcripts (or an audio track if video only)
 1.2.2	Captions (Prerecorded)	A	Media	6	Media	Prerecorded video has captions
 1.2.3	Audio Description or Media Alternative (Prerecorded)	A	Media	6	Media	Video has audio description or transcript (superseded by 1.2.5)
