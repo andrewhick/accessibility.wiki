@@ -1,12 +1,12 @@
 This is a suggested checklist for detailed testing based on the following:
 
-* [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
 * Work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
+* [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
 * Making testing as easy and effective as possible rather than following the order in WCAG.
 
-## 1. Axe
+## 1. Automated check
 
-* Run an automated Axe test. There should be no critical or serious issues.
+* Run an automated test using Axe or WAVE. There should be no critical or serious issues.
 
 Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
@@ -24,15 +24,15 @@ Tab through each page and spot-check interactive components. Check that:
 
 ## 3. Zoom and reflow
 
-Check that:
+Check that the site is readable when applying zoom settings as follows:
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
-* [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is "reasonable" spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
+* [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 
 ## 4. Colour and contrast
 
-Check that:
+Check there are no barriers relating to colour and contrast:
 
 * [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html): Colour is not the only means of conveying information.
 * [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
@@ -40,9 +40,9 @@ Check that:
 
 ## 5. Title and language
 
-The following are usually picked up by automated checkers. The page's `<title>` is usually visible in the browser tab. If unsure, check the code manually. Check that:
+The page and its sections must have a correct title and language. An automated checker can detect whether these exist but not if they are correct. Check that:
 
-* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag.
+* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
 * [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
 * [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
 
@@ -50,11 +50,11 @@ The following are usually picked up by automated checkers. The page's `<title>` 
 
 Check that alternatives are available for video and audio content as follows:
 
-* [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html): Audio-only content has a transcript. Video-only content has a transcript or equivalent audio track. This does not apply when the media is an alternative for text, and is clearly labeled as such.
+* [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html): Audio-only content has a transcript. Video-only content has a transcript or equivalent audio track. This does not apply when the media is an alternative for text, and is clearly labelled as such.
 * [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html): Prerecorded video has captions.
 * [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html): Live video has captions.
-* [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html): Prerecorded video has audio description. If this passes, then [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html) also passes.
-* [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html): Autoplaying audio longer than 3 seconds can be stopped or turned down independently of the user's operating system.
+* [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html): Prerecorded video has audio description. If this is true, then [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html) is also met.
+* [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html): Autoplaying audio longer than 3 seconds can be stopped or turned down, independently of the user's operating system.
 
 ## 7. Sensory
 
@@ -72,16 +72,16 @@ The following checks help avoid content relying on particular sensory characteri
 
 Read the page using a screen reader and spot check interactive elements. Check that:
 
-* [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html): Page structure is consistent both visually and non-visually. Things are what they look like - for example, things that look like links are presented as links using a screen reader.
-* [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html): The purpose of each link is understandable out of context (for example, no "click here" links).
+* [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html): Page structure is consistent both visually and non-visually. For example, things that look visually like links are presented as links using a screen reader, and not as buttons.
+* [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html): The purpose of each link is understandable in a screen reader (for example, no generic "click here" links).
 * [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html): Headings and labels describe their meaning correctly.
-* [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html): The accessible name of each link contains its visual name.
+* [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html): The accessible name of each link includes its visual name.
 * [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html): Interactive components have names and roles which behave as described. This is more likely to fail when a site uses custom components rather than standard HTML.
 * [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html): Content changes are read in assistive technology without disrupting focus.
 
 ## 9. Forms
 
-These tests help ensure that forms are easy to use and that help is provided to prevent and fix errors. Fill in forms, generating errors throughout, and check that:
+Fill in forms through the site and generating errors throughout - for example by leaving mandatory fields blank. Check that:
 
 * [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html): Forms support autofill for [common input purposes](https://www.w3.org/TR/WCAG21/#input-purposes).
 * [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html): Input errors are identified using text.
@@ -106,14 +106,14 @@ Test the site using a mobile device. Check that:
 
 ## 12. Validation
 
-* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly. Bookmarklets are available to test this.
+* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using a [validator tool](https://dequeuniversity.com/validator).
 
 ## 13. Keyboard shortcuts
 
-* [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Bookmarklets are available to test this.
+* [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
 
 ## 14. Time limit
 
-* [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, or can be turned off, extended (with warning) or adjusted beforehand.
+* [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, can be turned off, extended (with warning) or adjusted beforehand.
 
-As this is impractical to test, leave the site for 20 minutes and see what happens. If you suspect that there is a longer timeout, then ask the developers if one has been implemented.
+As this is impractical to test easily, leave the site for 20 minutes and see what happens. If you suspect that there is a longer timeout, then ask the developers if one has been implemented.
