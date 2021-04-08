@@ -4,6 +4,8 @@ This is a suggested checklist for detailed testing based on the following:
 * [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
 * Making testing as easy and effective as possible rather than following the order in WCAG.
 
+**It is unofficial and a work in progress**.
+
 ## 1. Automated check
 
 * Run an automated test using Axe or WAVE. There should be no critical or serious issues.
