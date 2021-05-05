@@ -75,7 +75,7 @@ The following checks help avoid content relying on particular sensory characteri
 Read the page using a screen reader and spot check interactive elements. Check that:
 
 * [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html): Page structure is consistent both visually and non-visually. For example, things that look visually like links are presented as links using a screen reader, and not as buttons.
-* [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html): The purpose of each link is understandable in a screen reader (for example, no generic "click here" links).
+* [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html): The purpose of each link is understandable from its own text, or immediate context (for example, a "click here" or "read more" link in a separate paragraph would fail).
 * [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html): Headings and labels describe their meaning correctly.
 * [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html): The accessible name of each link includes its visual name.
 * [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html): Interactive components have names and roles which behave as described. This is more likely to fail when a site uses custom components rather than standard HTML.
