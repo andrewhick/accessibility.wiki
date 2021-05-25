@@ -57,9 +57,9 @@ Check there are no barriers relating to colour and contrast:
 * [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
 * [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
 
-### 4. Media
+### Media
 
-Check that alternatives are available for video and audio content as follows:
+If there is audio or video content, check that alternatives are available as follows:
 
 * [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html): Audio-only content has a transcript. Video-only content has a transcript or equivalent audio track. This does not apply when the media is an alternative for text, and is clearly labelled as such.
 * [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html): Prerecorded video has captions.
@@ -79,7 +79,7 @@ The following checks help avoid content relying on particular sensory characteri
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
 
-## 5. Screen reader
+## 4. Screen reader
 
 ### Elements
 
@@ -102,7 +102,7 @@ Fill in forms through the site and generating errors throughout - for example by
 * [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html): Errors come with suggestions on how to fix, unless it's a security risk to do so.
 * [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html): When submitting legal or financial data, the user has a chance to either undo it, confirm it or have their data checked automatically.
 
-## 6. Tools
+## 5. Tools
 
 Use the browser's developer tools as well as bookmarklets to check specific criteria.
 
@@ -126,7 +126,7 @@ Bookmarklets allow you to run a script on your page to test against specific cri
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
 * [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using a [validator tool](https://dequeuniversity.com/validator).
 
-## 7. Mobile
+## 6. Mobile
 
 Test the site using a mobile device. Check that:
 
@@ -135,7 +135,7 @@ Test the site using a mobile device. Check that:
 * [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html): Actions are not triggered by the "down" event and can be cancelled, for example by moving away after pressing a button.
 * [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html): Functionality does not rely on motion.
 
-## 8. Whole site
+## 7. Whole site
 
 * [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html): There is more than one way to navigate the site - for example, links and search.
 * [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html): Navigation is laid out in a consistent order across the site.
