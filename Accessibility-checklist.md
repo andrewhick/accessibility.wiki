@@ -2,23 +2,19 @@ This is a suggested checklist for detailed testing based on the following:
 
 * Work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
 * [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
-* Making testing as easy and effective as possible rather than following the order in WCAG.
+* Making testing as easy and effective as possible rather than following the order in WCAG
 
-**It is unofficial and a work in progress**.
+**It is unofficial and a work in progress**. Please provide feedback via [Twitter](https://twitter.com/andrew_hick).
 
 ## Test structure
 
-We are trialling the following structure:
-
 1. **Automated check**: Use an automated checker to pick up automatically-detectable issues.
 2. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
-3. **Sensory check**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
+3. **Sensory**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
 4. **Screen reader**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
 5. **Tools**: Use the web inspector and tools to test specific criteria such as language, text spacing and keyboard shortcuts.
-6. **Mobile**: Use a mobile device to check orientations and any gesture-dependent functionality.
+6. **Mobile**: Use a mobile device to test orientation and any gesture-dependent functionality.
 7. **Whole site**: Look for consistent navigation and element names across the site.
-
-To do: reorganise the tests below to match this structure.
 
 ## 1. Automated check
 
