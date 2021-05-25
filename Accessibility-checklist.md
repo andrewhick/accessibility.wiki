@@ -1,4 +1,4 @@
-This is a suggested checklist for detailed testing based on the following:
+This is a suggested checklist for accessibility audits based on:
 
 * Work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
 * [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA
@@ -18,7 +18,7 @@ This is a suggested checklist for detailed testing based on the following:
 
 ## 1. Automated check
 
-* Run an automated test using Axe or WAVE. There should be no critical or serious issues.
+* Run an automated test using [Axe](https://www.deque.com/axe/) or [WAVE](https://wave.webaim.org/). There should be no critical or serious issues.
 
 Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
@@ -107,7 +107,7 @@ Use the browser's developer tools as well as bookmarklets to check specific crit
 The page and its sections must have a correct title and language. Use the browser's developer tools and check that:
 
 * [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
-* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
+* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` for English or `cy` for Welsh.
 * [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
 
 ### Reading sequence
