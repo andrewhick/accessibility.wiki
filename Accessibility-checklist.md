@@ -10,7 +10,7 @@ This is a suggested checklist for detailed testing based on the following:
 
 We are trialling the following structure:
 
-1. **Axe**: Run an Axe test to pick up automatically-detectable issues
+1. **Automated check**: Use an automated checker to pick up automatically-detectable issues.
 2. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
 3. **Sensory check**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
 4. **Screen reader**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
@@ -26,7 +26,9 @@ To do: reorganise the tests below to match this structure.
 
 Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
-## 2. Tab
+## 2. Keyboard and zoom
+
+### Keyboard
 
 Tab through each page and spot-check interactive components. Check that:
 
@@ -38,15 +40,17 @@ Tab through each page and spot-check interactive components. Check that:
 * [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element.
 * [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons.
 
-## 3. Zoom and reflow
+### Zoom
 
-Check that the site is readable when applying zoom settings as follows:
+Check that the site is readable when applying zoom settings, spot checking keyboard functionality again at higher levels of zoom.
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
 * [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 
-## 4. Colour and contrast
+## 3. Sensory
+
+### Colour and contrast
 
 Check there are no barriers relating to colour and contrast:
 
@@ -54,15 +58,7 @@ Check there are no barriers relating to colour and contrast:
 * [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
 * [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
 
-## 5. Title and language
-
-The page and its sections must have a correct title and language. An automated checker can detect whether these exist but not if they are correct. Check that:
-
-* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
-* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
-* [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
-
-## 6. Media
+### Media
 
 Check that alternatives are available for video and audio content as follows:
 
@@ -72,7 +68,7 @@ Check that alternatives are available for video and audio content as follows:
 * [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html): Prerecorded video has audio description. If this is true, then [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html) is also met.
 * [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html): Autoplaying audio longer than 3 seconds can be stopped or turned down, independently of the user's operating system.
 
-## 7. Sensory
+### Other sensory checks
 
 The following checks help avoid content relying on particular sensory characteristics in order to be understood, and make sure that moving or flashing content is not intrusive. Check that:
 
@@ -81,10 +77,13 @@ The following checks help avoid content relying on particular sensory characteri
 * [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html): Nothing relies only on shape, colour, size, visual location, orientation, or sound to convey meaning.
 * [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html): Hover text can be dismissed, hovered over, and kept visible until no longer needed.
 * [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html): There are no images of text, except for logos or text which can be customised.
+* [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, can be turned off, extended (with warning) or adjusted beforehand.
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
 
 ## 8. Screen reader
+
+### Elements
 
 Read the page using a screen reader and spot check interactive elements. Check that:
 
@@ -95,9 +94,9 @@ Read the page using a screen reader and spot check interactive elements. Check t
 * [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html): Interactive components have names and roles which behave as described. This is more likely to fail when a site uses custom components rather than standard HTML.
 * [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html): Content changes are read in assistive technology without disrupting focus.
 
-## 9. Forms
+### Forms
 
-Fill in forms through the site and generating errors throughout - for example by leaving mandatory fields blank. Check that:
+Fill in forms through the site and generating errors throughout - for example by leaving mandatory fields blank or entering invalid data. Check that:
 
 * [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html): Forms support autofill for [common input purposes](https://www.w3.org/TR/WCAG21/#input-purposes).
 * [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html): Input errors are identified using text.
@@ -105,7 +104,7 @@ Fill in forms through the site and generating errors throughout - for example by
 * [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html): Errors come with suggestions on how to fix, unless it's a security risk to do so.
 * [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html): When submitting legal or financial data, the user has a chance to either undo it, confirm it or have their data checked automatically.
 
-## 10. Motion
+## 10. Mobile
 
 Test the site using a mobile device. Check that:
 
@@ -128,8 +127,10 @@ Test the site using a mobile device. Check that:
 
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
 
-## 14. Time limit
+## 5. Title and language
 
-* [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, can be turned off, extended (with warning) or adjusted beforehand.
+The page and its sections must have a correct title and language. An automated checker can detect whether these exist but not if they are correct. Check that:
 
-As this is impractical to test easily, leave the site for 20 minutes and see what happens. If you suspect that there is a longer timeout, then ask the developers if one has been implemented.
+* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
+* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
+* [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
