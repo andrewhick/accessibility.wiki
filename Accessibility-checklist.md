@@ -6,6 +6,20 @@ This is a suggested checklist for detailed testing based on the following:
 
 **It is unofficial and a work in progress**.
 
+## Test structure
+
+We are trialling the following structure:
+
+1. **Axe**: Run an Axe test to pick up automatically-detectable issues
+2. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
+3. **Sensory check**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
+4. **Screen reader**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
+5. **Tools**: Use the web inspector and tools to test specific criteria such as language, text spacing and keyboard shortcuts.
+6. **Mobile**: Use a mobile device to check orientations and any gesture-dependent functionality.
+7. **Whole site**: Look for consistent navigation and element names across the site.
+
+To do: reorganise the tests below to match this structure.
+
 ## 1. Automated check
 
 * Run an automated test using Axe or WAVE. There should be no critical or serious issues.
