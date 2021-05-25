@@ -46,7 +46,6 @@ Check that the site is readable when applying zoom settings, spot checking keybo
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
-* [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 
 ## 3. Sensory
 
@@ -58,7 +57,7 @@ Check there are no barriers relating to colour and contrast:
 * [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): Small text has a contrast ratio of at least 4.5:1 to its background. Large text has a ratio of at least 3:1.
 * [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html): Meaningful user interface components and graphics have a contrast ratio of at least 3:1 to their background.
 
-### Media
+### 4. Media
 
 Check that alternatives are available for video and audio content as follows:
 
@@ -73,7 +72,6 @@ Check that alternatives are available for video and audio content as follows:
 The following checks help avoid content relying on particular sensory characteristics in order to be understood, and make sure that moving or flashing content is not intrusive. Check that:
 
 * [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html): All non-text content has a text alternative. Test this using an automated checker or a screen reader.
-* [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html): Content is read out in a logical order. Test this by turning off styles using WAVE or reading through the page with a screen reader.
 * [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html): Nothing relies only on shape, colour, size, visual location, orientation, or sound to convey meaning.
 * [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html): Hover text can be dismissed, hovered over, and kept visible until no longer needed.
 * [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html): There are no images of text, except for logos or text which can be customised.
@@ -81,7 +79,7 @@ The following checks help avoid content relying on particular sensory characteri
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
 
-## 8. Screen reader
+## 5. Screen reader
 
 ### Elements
 
@@ -104,7 +102,31 @@ Fill in forms through the site and generating errors throughout - for example by
 * [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html): Errors come with suggestions on how to fix, unless it's a security risk to do so.
 * [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html): When submitting legal or financial data, the user has a chance to either undo it, confirm it or have their data checked automatically.
 
-## 10. Mobile
+## 6. Tools
+
+Use the browser's developer tools as well as bookmarklets to check specific criteria.
+
+### Title and language
+
+The page and its sections must have a correct title and language. Use the browser's developer tools and check that:
+
+* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
+* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
+* [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
+
+### Reading sequence
+
+* [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html): Content is read out in a logical order. Test this by turning off styles using WAVE or reading through the page with a screen reader.
+
+### Bookmarklets
+
+Bookmarklets allow you to run a script on your page to test against specific criteria. Run the following checks:
+
+* [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
+* [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
+* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using a [validator tool](https://dequeuniversity.com/validator).
+
+## 7. Mobile
 
 Test the site using a mobile device. Check that:
 
@@ -113,24 +135,8 @@ Test the site using a mobile device. Check that:
 * [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html): Actions are not triggered by the "down" event and can be cancelled, for example by moving away after pressing a button.
 * [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html): Functionality does not rely on motion.
 
-## 11. Whole site
+## 8. Whole site
 
 * [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html): There is more than one way to navigate the site - for example, links and search.
 * [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html): Navigation is laid out in a consistent order across the site.
 * [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html): Functionality has consistent accessible names across the site. The previous screen reader tests should provide an idea of this.
-
-## 12. Validation
-
-* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using a [validator tool](https://dequeuniversity.com/validator).
-
-## 13. Keyboard shortcuts
-
-* [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
-
-## 5. Title and language
-
-The page and its sections must have a correct title and language. An automated checker can detect whether these exist but not if they are correct. Check that:
-
-* [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html): The page has a relevant `<title>` tag. This is usually visible in the browser tab. If unsure, check the code manually.
-* [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html): The page's HTML tag has a `lang` element, usually `<html lang="en">` or `cy` for Welsh.
-* [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html): Where there is more than one language on a page, each section has its own language attribute. Check code manually if there are multiple languages.
