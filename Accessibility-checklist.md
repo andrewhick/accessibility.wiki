@@ -1,6 +1,6 @@
 This is a test checklist for accessibility audits for [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA.
 
-It is based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service)
+It is based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service).
 
 Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in practical test order and plain English, covering only WCAG levels A and AA, and linking back to each WCAG page.
 
@@ -141,6 +141,6 @@ Test the site using a mobile device. Check that:
 
 ## Other checklists
 
-* [GOV.UK: Getting a basic check done if you can't do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one) - a plain English set of tests
-* [WCAG Primer](https://alphagov.github.io/wcag-primer/checklist.html#checklist) - tests in WCAG order
-* [WebAIM](https://webaim.org/standards/wcag/checklist) - includes AAA-level tests
+* [GOV.UK: Getting a basic check done if you can't do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one) - a non-exhaustive, plain English set of tests.
+* [WCAG Primer](https://alphagov.github.io/wcag-primer/checklist.html#checklist) - all tests in WCAG order.
+* [WebAIM](https://webaim.org/standards/wcag/checklist) - including AAA-level tests.
