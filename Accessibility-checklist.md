@@ -1,6 +1,6 @@
 This is a test checklist for accessibility audits for [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA.
 
-It is based on work done by the accessibility monitoring team at the Cabinet Office's Central Digital and Data Office (formerly Government Digital Service).
+It is based on work done by the accessibility monitoring team at the Central Digital and Data Office (formerly Government Digital Service and part of the UK Cabinet Office).
 
 Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in practical test order and plain English, covering only WCAG levels A and AA, and linking back to each WCAG page.
 
@@ -8,19 +8,13 @@ Other checklists are linked to at the end of the page. This one exists because s
 
 ## Test structure
 
-1. **Automated check**: Use an automated checker to pick up automatically-detectable issues.
-2. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
+1. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
+2. **Automated check**: Use an automated checker to pick up automatically-detectable issues.
 3. **Sensory**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
 4. **Screen reader**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
 5. **Tools**: Use the web inspector and tools to test specific criteria such as language, text spacing and keyboard shortcuts.
-6. **Mobile**: Use a mobile device to test orientation and any gesture-dependent functionality.
+6. **Mobile and motion**: Use a mobile device to test orientation and any gesture-dependent functionality.
 7. **Whole site**: Look for consistent navigation and element names across the site.
-
-## 1. Automated check
-
-* Run an automated test using [Axe](https://www.deque.com/axe/) or [WAVE](https://wave.webaim.org/). There should be no critical or serious issues.
-
-Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
 ## 2. Keyboard and zoom
 
@@ -42,6 +36,12 @@ Check that the site is readable when applying zoom settings, spot checking keybo
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
 * [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
+
+## 2. Automated check
+
+* Run an automated test using [Axe](https://www.deque.com/axe/) or [WAVE](https://wave.webaim.org/). There should be no critical or serious issues.
+
+Warning: automated tests are not a substitute for manual testing, however they help to quickly identify certain specific barriers. If unsure whether something is an issue, test it manually.
 
 ## 3. Sensory
 
@@ -122,9 +122,9 @@ Bookmarklets allow you to run a script on your page to test against specific cri
 
 * [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
-* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using a [validator tool](https://dequeuniversity.com/validator).
+* [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using [validator tools](https://validator.w3.org/nu/about.html#extras).
 
-## 6. Mobile
+## 6. Mobile and motion
 
 Test the site using a mobile device. Check that:
 
