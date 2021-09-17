@@ -35,7 +35,7 @@ Tab through each page and spot-check interactive components. Check that:
 Check that the site is readable when applying zoom settings, spot checking keyboard functionality again at higher levels of zoom.
 
 * [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html): Content and functionality work at 200% zoom.
-* [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows on a 320x256 screen, so that two-dimensional scrolling is not required.
+* [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html): Text reflows at 400% zoom on a 1280 pixel-wide screen, so that two-dimensional scrolling is not required.
 
 ## 2. Automated check
 
