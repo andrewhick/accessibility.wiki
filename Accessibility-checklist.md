@@ -16,7 +16,7 @@ Other checklists are linked to at the end of the page. This one exists because s
 6. **Mobile and motion**: Use a mobile device to test orientation and any gesture-dependent functionality.
 7. **Whole site**: Look for consistent navigation and element names across the site.
 
-## 2. Keyboard and zoom
+## 1. Keyboard and zoom
 
 ### Keyboard
 
