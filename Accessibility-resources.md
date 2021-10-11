@@ -14,13 +14,12 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
 * [Chris Moore: Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
 * [Connor Scott-Gardner: Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/)
-* [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) about the accessibility of visual cues
+* [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues
 * [Holly Tuke: 5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/)
-* [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) covering blank alt text
+* [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text
 * [Ryan Tan: Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803)
-* [Video: Eric Eggert: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) (about validating HTML)
+* [Video: Eric Eggert: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - about validating HTML
 * [Video: Patrick Lauke: These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits](https://www.youtube.com/watch?v=I0tghv881ac)
-* [WebAIM: Evaluating colour and contrast - how hard can it be?](https://webaim.org/blog/contrast-how-hard-can-it-be/)
 
 ## Checklists and standards
 
@@ -46,6 +45,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Sara Soueidan: A guide to designing accessible, WCAG-compliant focus indicators](https://www.sarasoueidan.com/blog/focus-indicators/) - a detailed guide covering new guidelines in WCAG 2.2
 * [Si digital: Designing for colour blindness](https://medium.com/@sidgtl/designing-for-colour-blindness-b74a9d012ef2#.ythg0ytz7)
 * [UX Movement: The myths of colour contrast accessibility](https://uxmovement.com/buttons/the-myths-of-color-contrast-accessibility/)
+* [WebAIM: Evaluating colour and contrast - how hard can it be?](https://webaim.org/blog/contrast-how-hard-can-it-be/)
 
 
 ## Uncategorised
