@@ -35,7 +35,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Colour and contrast
 
-### Tools
+### Contrast tools
 
 * [Andrew Hick - contrast checker for multiple colours](https://www.andrewhick.com/colour/) - Pick and compare up to 7 colours. I made this - please send feedback!
 * [Colour contrast checker](https://colourcontrast.cc/) - An elegant checker with sliders and WCAG status
@@ -44,7 +44,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [RandomA11y](https://www.randoma11y.com/#/?_k=o2venu) - generates a random accessible colour pair
 * [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/) - Has WCAG status and sliders
 
-### Articles
+### Articles on colour and contrast
 
 * [Erik Kroes: Colour and contrast, what does it mean?](https://www.erikkroes.nl/blog/color-and-contrast/)
 * [Sara Soueidan: A guide to designing accessible, WCAG-compliant focus indicators](https://www.sarasoueidan.com/blog/focus-indicators/) - a detailed guide covering new guidelines in WCAG 2.2
@@ -52,13 +52,13 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [UX Movement: The myths of colour contrast accessibility](https://uxmovement.com/buttons/the-myths-of-color-contrast-accessibility/)
 * [WebAIM: Evaluating colour and contrast - how hard can it be?](https://webaim.org/blog/contrast-how-hard-can-it-be/)
 
-## GOV.UK
+## Disability
 
-This page links to most of the GOV.UK guidance around accessibility:
+* [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
+
+## Government services
 
 * [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
-
-### Service manual
 
 Guidance specific to digital services hosted on GOV.UK:
 
@@ -70,8 +70,10 @@ Guidance specific to digital services hosted on GOV.UK:
 * [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
 
 
-### Accessibility regulations
+## Accessibility regulations
 
+* [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
+* [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
 * [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)
 * [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
 * [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
@@ -81,8 +83,13 @@ Guidance specific to digital services hosted on GOV.UK:
 
 * [Anthony Ilona: Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/)
 * [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
+* [Chris Moore: Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
 * [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
+
+
 
 ## Uncategorised
 
+* [Accessibility tool audit results](https://alphagov.github.io/accessibility-tool-audit/)
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
+* [Posters: Accessibility dos and don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
