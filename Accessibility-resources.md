@@ -2,24 +2,29 @@ A list of resources I use for accessibility.
 
 WCAG refers to Web Content Accessibility Guidelines.
 
-## Accessible Rich Internet Applications (ARIA)
-
-* [W3: Using ARIA](https://www.w3.org/TR/using-aria/)
-* [Léonie Watson: The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/)
-
 ## Blogs and presentations
 
 * [Alex Chen: Accessibility drives aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa)
 * [Benjy Stanton: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/)
-* [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
 * [Chris Moore: Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
 * [Connor Scott-Gardner: Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/)
 * [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues
 * [Holly Tuke: 5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/)
 * [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text
 * [Ryan Tan: Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803)
-* [Video: Eric Eggert: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - about validating HTML
 * [Video: Patrick Lauke: These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits](https://www.youtube.com/watch?v=I0tghv881ac)
+
+## Code
+
+* [Léonie Watson: The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/)
+* [Video: Eric Eggert: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - about validating HTML
+* [W3: Using ARIA](https://www.w3.org/TR/using-aria/)
+
+## Components
+
+* [Alphagov: accessible timeout warning](https://github.com/hannalaakso/accessible-timeout-warning)
+* [Léonie Watson: Danger! Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648) - covering ARIA tabs
+* [Ministry of Justice: Accessible timeout example](https://github.com/ministryofjustice/prison-visits-public/tree/main/vendor/assets/moj-timeoutprompt), used on the [prison visits](https://www.gov.uk/prison-visits) service (suspended due to Covid)
 
 ## Checklists and standards
 
@@ -47,6 +52,36 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [UX Movement: The myths of colour contrast accessibility](https://uxmovement.com/buttons/the-myths-of-color-contrast-accessibility/)
 * [WebAIM: Evaluating colour and contrast - how hard can it be?](https://webaim.org/blog/contrast-how-hard-can-it-be/)
 
+## GOV.UK
+
+This page links to most of the GOV.UK guidance around accessibility:
+
+* [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
+
+### Service manual
+
+Guidance specific to digital services hosted on GOV.UK:
+
+* [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
+* [Making your service accessible: an introduction](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility) - covering what to do through the lifecycle of a service
+* [Services for government users](https://www.gov.uk/service-manual/design/services-for-government-users)
+* [Understanding WCAG 2.1](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag)
+* [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
+* [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
+
+
+### Accessibility regulations
+
+* [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)
+* [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
+* [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
+* [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
+
+### Blogs
+
+* [Anthony Ilona: Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/)
+* [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
+* [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
 ## Uncategorised
 
