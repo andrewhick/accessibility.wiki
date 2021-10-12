@@ -28,10 +28,11 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Checklists and standards
 
+* [Accessibility checklist](./Accessibility-checklist) - How I currently carry out accessibility audits
 * [Co-op digital accessibility standards](https://www.coop.co.uk/accessibility/standards)
 * [Department for Work and Pensions accessibility manual](https://accessibility-manual.dwp.gov.uk/)
 * [Ministry of Justice: a short checklist of accessibility checks for pull requests](https://github.com/ministryofjustice/accessibility-checklist)
-* [Worcestershire County Council: SCULPT](https://www.worcestershire.gov.uk/sculpt) - Shaping documents and content for everyday accessible and inclusive practice
+* [Worcestershire County Council: SCULPT](https://www.worcestershire.gov.uk/sculpt) - Structure, Colour and contrast, Use of images, Links, Plain English, Tables
 
 ## Colour and contrast
 
