@@ -6,10 +6,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 * [Alex Chen: Accessibility drives aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa)
 * [Benjy Stanton: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/)
-* [Chris Moore: Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
-* [Connor Scott-Gardner: Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/)
 * [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues
-* [Holly Tuke: 5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/)
 * [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text
 * [Ryan Tan: Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803)
 * [Video: Patrick Lauke: These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits](https://www.youtube.com/watch?v=I0tghv881ac)
@@ -55,6 +52,9 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Disability
 
+* [Chris Moore: Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
+* [Connor Scott-Gardner: Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/)
+* [Holly Tuke: 5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/)
 * [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
 
 ## Government services
