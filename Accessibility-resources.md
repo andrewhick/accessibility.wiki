@@ -1,4 +1,4 @@
-A list of resources I use for accessibility.
+A list of resources I find useful for accessibility.
 
 WCAG refers to Web Content Accessibility Guidelines.
 
@@ -80,13 +80,12 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
 * [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
 
-### Blogs
+### Government blogs
 
 * [Anthony Ilona: Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/)
 * [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
 * [Chris Moore: Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
 * [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
-
 
 
 ## Uncategorised
