@@ -15,8 +15,11 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Code
 
-* [Léonie Watson: The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/)
-* [Video: Eric Eggert: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - about validating HTML
+* [The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/) by Léonie Watson
+* [Hiding content responsibly](https://kittygiraudel.com/2021/02/17/hiding-content-responsibly/) by Kitty Giraudel
+* [How to make 'read more' links accessible](https://www.visionaustralia.org/services/digital-access/blog/how-to-make-read-more-links-accessible) by Vision Australia
+* [Video: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - by Eric Eggert, about validating HTML
+* [W3: An alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - to help when writing alt text
 * [W3: Using ARIA](https://www.w3.org/TR/using-aria/)
 
 ## Components
@@ -72,15 +75,6 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
 * [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
 
-## Reference
-
-* [Accessibility Developer Guide](https://www.accessibility-developer-guide.com/knowledge/) - an accessibility reference from <span lang="de">Zugang für Alle</span> (Access for All)
-* [A11y Project](https://www.a11yproject.com/) - a wide range of accessibility resources
-* [A11y Style Guide](https://a11y-style-guide.com/style-guide/) - a set of accessible components
-* [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
-* [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
-* [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
-
 ## Accessibility regulations
 
 * [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
@@ -97,6 +91,23 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
 * [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
+## Mobile
+
+* [BBC mobile accessibility guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/mobile)
+
+## PDF
+
+* [WebAIM: Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat)
+* [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
+
+## Reference
+
+* [Accessibility Developer Guide](https://www.accessibility-developer-guide.com/knowledge/) - an accessibility reference from <span lang="de">Zugang für Alle</span> (Access for All)
+* [A11y Project](https://www.a11yproject.com/) - a wide range of accessibility resources
+* [A11y Style Guide](https://a11y-style-guide.com/style-guide/) - a set of accessible components
+* [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
+* [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
+* [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
 
 ## Uncategorised
 
@@ -104,7 +115,8 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
 * [Posters: Accessibility dos and don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
 
-## PDF
+## To do
 
-* [WebAIM: Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat)
-* [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
+* Copy Tools, Training and WCAG folders
+* Reorganise topics
+* Put article names first then authors
