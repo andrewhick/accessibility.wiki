@@ -72,6 +72,14 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
 * [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
 
+## Reference
+
+* [Accessibility Developer Guide](https://www.accessibility-developer-guide.com/knowledge/) - an accessibility reference from <span lang="de">Zugang für Alle</span> (Access for All)
+* [A11y Project](https://www.a11yproject.com/) - a wide range of accessibility resources
+* [A11y Style Guide](https://a11y-style-guide.com/style-guide/) - a set of accessible components
+* [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
+* [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
+* [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
 
 ## Accessibility regulations
 
@@ -95,4 +103,8 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Accessibility tool audit results](https://alphagov.github.io/accessibility-tool-audit/)
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
 * [Posters: Accessibility dos and don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
+
+## PDF
+
+* [WebAIM: Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat)
 * [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
