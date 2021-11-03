@@ -5,11 +5,13 @@ WCAG refers to Web Content Accessibility Guidelines.
 ## Blogs and presentations
 
 * [Alex Chen: Accessibility drives aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa)
+* [Alvaro Montoro: Myths about web accessibility](https://alvaromontoro.com/blog/67989/myths-about-web-accessibility)
 * [Benjy Stanton: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/)
 * [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues
 * [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text
 * [Ryan Tan: Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803)
 * [Video: Patrick Lauke: These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits](https://www.youtube.com/watch?v=I0tghv881ac)
+* [Video: Voice of Choice: short video about speech synthesizers](https://vimeo.com/329423595)
 
 ## Code
 
@@ -84,7 +86,7 @@ Guidance specific to digital services hosted on GOV.UK:
 
 * [Anthony Ilona: Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/)
 * [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
-* [Chris Moore: Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
+* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
 * [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
 
@@ -93,3 +95,4 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Accessibility tool audit results](https://alphagov.github.io/accessibility-tool-audit/)
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
 * [Posters: Accessibility dos and don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
+* [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
