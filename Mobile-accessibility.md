@@ -6,11 +6,11 @@ The information on this page assumes that
 
 ## WCAG mapping
 
-WCAG 2.1 AA applies to apps as well as websites, with the exception of 7 criteria. These are excluded based on the underlying standard, EN301549.
+WCAG 2.1 AA applies to apps as well as websites, with the exception of 7 criteria. These are excluded based on the underlying standard, [EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/02.01.02_60/en_301549v020102p.pdf).
 
-On mobile, many guidelines need to be tested in a different way from websites and some cannot be tested at all. The following list shows how we currently test each criteria.
+On mobile, many guidelines need to be tested in a different way from websites and some cannot be easily tested. The following list shows how we currently test each criteria.
 
-|WCAG|Testable?|Details|
+|WCAG|Testable?|Recommendation|
 |---|---|---|
 |[1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|Yes|Use a screen reader to access non-text content such as images.|
 |[1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|Yes|Similar to desktop|
