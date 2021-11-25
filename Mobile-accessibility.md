@@ -12,22 +12,22 @@ On mobile, many guidelines need to be tested in a different way from websites an
 
 |WCAG|Testable?|Details|
 |---|---|---|
-|[1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|Yes|Use a screen reader to access non-text content such as images|
-|[1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|Yes|No change|
-|[1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|Yes|No change|
-|[1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|Yes|No change|
+|[1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|Yes|Use a screen reader to access non-text content such as images.|
+|[1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|Yes|Similar to desktop|
+|[1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|Yes|Similar to desktop|
+|[1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|Yes|Similar to desktop|
 |[1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|Exempt|Exempt from the UK public sector accessibility regulations|
-|[1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|Yes|No change|
+|[1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|Yes|Similar to desktop|
 |[1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|Yes|Use a screen reader to check that elements are read out consistently with how they appear visually or how they function.|
 |[1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|Yes|Swipe through the page with a screen reader and spot check that the order is correct.||
-|[1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|Yes|No change|
-|[1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)|Yes|No change|
+|[1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|Yes|Similar to desktop|
+|[1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)|Yes|Similar to desktop|
 |[1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html)|Yes|Check that auto-complete works for common input fields|
-|[1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)|Yes|No change|
-|[1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|Yes|No change|
+|[1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)|Yes|Similar to desktop|
+|[1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|Yes|Similar to desktop|
 |[1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|Yes|Check visually or use the [Android accessibility scanner](https://support.google.com/accessibility/android/answer/6376559?hl=en-GB&ref_topic=6376582#zippy=%2Clow-contrast). If something looks borderline, take a screen shot and test it on desktop.|
 |[1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|Yes|Native and embedded web pages behave differently. Try changing the operating system text size or look for a way to increase text size directly in the app.|
-|[1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|Yes|No change|
+|[1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|Yes|Similar to desktop|
 |[1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|Limited|For reflow in native apps, there is not usually an easy way to zoom to 400%. Check that the content and functionality works in both portrait and landscape.|
 |[1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|Yes|Check visually or use the [Android accessibility scanner](https://support.google.com/accessibility/android/answer/6376559?hl=en-GB&ref_topic=6376582#zippy=%2Clow-contrast). If something looks borderline, take a screen shot and test it on desktop.|
 |[1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|No|There is no known way to test this on mobile.|
@@ -35,30 +35,30 @@ On mobile, many guidelines need to be tested in a different way from websites an
 |[2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|Yes|Use an external hardware keyboard.|
 |[2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|Yes|Use an external hardware keyboard|
 |[2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|Limited|Spot-checking a few keys, for example 1 2 3 a b c q x . / #|
-|[2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|Yes|No change|
-|[2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|Yes|No change|
-|[2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html)|Yes|No change|
+|[2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|Yes|Similar to desktop|
+|[2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|Yes|Similar to desktop|
+|[2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html)|Yes|Similar to desktop|
 |[2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|Exempt|This criteria does not apply to mobile apps|
 |[2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)|Exempt|This criteria does not apply to mobile apps|
 |[2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|Yes|Use an external hardware keyboard|
-|[2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|Yes|No change|
+|[2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|Yes|Similar to desktop|
 |[2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)|Exempt|This criteria does not apply to mobile apps|
-|[2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|Yes|No change|
+|[2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|Yes|Similar to desktop|
 |[2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|Yes|Use an external hardware keyboard|
-|[2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html)|Yes|No change|
-|[2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html)|Yes|No change|
+|[2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html)|Yes|Similar to desktop|
+|[2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html)|Yes|Similar to desktop|
 |[2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|||
-|[2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)|Yes|No change|
+|[2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)|Yes|Similar to desktop|
 |[3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html)|Limited|Ensure that your mobile’s screen reader is set to the intended language and spot check that it pronounces everything reasonably accurately.|
 |[3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html)|Exempt|This criteria does not apply to mobile apps|
 |[3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|Yes|Use an external hardware keyboard|
 |[3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|Yes|Use an external hardware keyboard|
 |[3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|Exempt|This criteria does not apply to mobile apps|
 |[3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|Exempt|This criteria does not apply to mobile apps|
-|[3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|Yes|No change|
-|[3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|Yes|No change|
-|[3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|Yes|No change|
-|[3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|Yes|No change|
+|[3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|Yes|Similar to desktop|
+|[3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|Yes|Similar to desktop|
+|[3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|Yes|Similar to desktop|
+|[3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|Yes|Similar to desktop|
 |[4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|Limited|This guideline only applies to HTML content but there isn’t an obvious way to check this on a mobile. The [Android accessibility scanner](https://support.google.com/accessibility/android/faq/6376582) might pick up some failures. Testing that the site works with a screen reader is probably the best way to check that the HTML is well written.|
 |[4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|Yes|Use a screen reader to check that elements have meaningful names, are detected as the correct elements and communicate their status correctly.|
 |[4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|Exempt|This criteria does not apply to mobile apps|
