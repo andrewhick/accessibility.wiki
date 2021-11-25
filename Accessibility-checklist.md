@@ -59,7 +59,7 @@ If there is audio or video content, check that alternatives are available as fol
 
 * [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html): Audio-only content has a transcript. Video-only content has a transcript or equivalent audio track. This does not apply when the media is an alternative for text, and is clearly labelled as such.
 * [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html): Prerecorded video has captions.
-* [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html): Live video has captions.
+* [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html): Live video has captions. This guideline is exempt from the UK public sector accessibility regulations.
 * [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html): Prerecorded video has audio description. If this is true, then [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html) is also met.
 * [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html): Autoplaying audio longer than 3 seconds can be stopped or turned down, independently of the user's operating system.
 
