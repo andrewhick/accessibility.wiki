@@ -11,7 +11,7 @@ WCAG 2.1 AA applies to apps as well as websites, with the exception of 7 criteri
 On mobile, many guidelines need to be tested in a different way from websites and some cannot be tested at all. The following list shows how we currently test each criteria.
 
 |WCAG|Testable?|Details|
-|---|---|
+|---|---|---|
 |[1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|Yes|Use a screen reader to access non-text content such as images|
 |[1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|||
 |[1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|||
