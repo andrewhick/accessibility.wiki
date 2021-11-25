@@ -1,10 +1,10 @@
 This is a test checklist for accessibility audits for [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/) version 2.1 at levels A and AA.
 
-It is based on work done by the accessibility monitoring team at the Central Digital and Data Office (formerly Government Digital Service and part of the UK Cabinet Office).
+It is based on work done by the accessibility monitoring team at the Central Digital and Data Office (formerly Government Digital Service and part of the UK Cabinet Office). There is also a page on how WCAG maps to [mobile accessibility](./Mobile-accessibility) and some [accessibility resources](./Accessibility-resources) I've found useful.
 
 Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in practical test order and plain English, covering only WCAG levels A and AA, and linking back to each WCAG page.
 
-**It is unofficial and a work in progress**. Please provide feedback via [Twitter](https://twitter.com/andrew_hick).
+**It is unofficial and still changing**. Please provide feedback via GitHub or [Twitter](https://twitter.com/andrew_hick).
 
 ## Test structure
 
