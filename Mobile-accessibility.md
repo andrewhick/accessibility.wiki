@@ -18,7 +18,7 @@ On mobile, many guidelines need to be tested in a different way from websites an
 |[1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|Yes|No change|
 |[1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|Exempt|Exempt from the UK public sector accessibility regulations|
 |[1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|Yes|No change|
-|[1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|||
+|[1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|Yes|Use a screen reader to check that elements are read out consistently with how they appear visually or how they function.|
 |[1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|Yes|Swipe through the page with a screen reader and spot check that the order is correct.||
 |[1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|Yes|No change|
 |[1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)|Yes|No change|
@@ -60,14 +60,14 @@ On mobile, many guidelines need to be tested in a different way from websites an
 |[3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|Yes|No change|
 |[3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|Yes|No change|
 |[4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|Limited|This guideline only applies to HTML content but there isn’t an obvious way to check this on a mobile. The [Android accessibility scanner](https://support.google.com/accessibility/android/faq/6376582) might pick up some failures. Testing that the site works with a screen reader is probably the best way to check that the HTML is well written.|
-|[4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|||
+|[4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|Yes|Use a screen reader to check that elements have meaningful names, are detected as the correct elements and communicate their status correctly.|
 |[4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|Exempt|This criteria does not apply to mobile apps|
 
 ## Test order
 
 Here is a suggested test order covering all guidelines in scope for mobile testing.
 
-Keyboard
+### Keyboard
 
 Link a Bluetooth keyboard
 Tab through each element on the screen and spot check interactions (keyboard)
@@ -77,7 +77,7 @@ Look for any hover content and test it using the keyboard (content on hover or f
 
 It is easier to test zoom separately. Bypass blocks are out of scope.
 
-Screen reader and forms (detailed test only)
+### Screen reader and forms (detailed test only)
 
 Turn the screen reader (VoiceOver or TalkBack) on
 Swipe right through each element on the page and check that it is read correctly, in order and as the right element. (info and relationships, meaningful sequence, link purpose, headings and labels, label in name, name/role/value)
@@ -88,7 +88,7 @@ Turn the screen reader off again
 
 Language of parts and status messages are out of scope.
 
-Sensory
+### Sensory
 
 We’ve suggested to do these tests on a tablet where possible, to increase coverage. However you can still flag any sensory issues that you find on a phone.
 
@@ -98,7 +98,7 @@ Look for any media (audio/video only, captions, audio description, audio control
 Switch to landscape/portrait mode and look again at the page (orientation)
 Spot check anything which might fail pointer gestures, pointer cancellation and motion actuation
 
-Zoom
+### Zoom
 
 It is easiest to do this all in one go and possibly at the end, as you may need to close and reopen the app each time you change the text size (this happens with the NHS app).
 
@@ -109,6 +109,6 @@ Check that, at 200%, the content reflows in both portrait and landscape modes. I
 
 There is no obvious way to test text spacing.
 
-Whole site
+### Whole site
 
 The following are exempt: multiple ways, consistent navigation, consistent identification.
