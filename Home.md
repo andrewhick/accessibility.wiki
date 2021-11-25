@@ -1,1 +1,1 @@
-Work in progress wiki pages and copy of Defra pages
+This wiki covers anything I'm keen to share publicly on accessibility, until I can find a more official home for it.
