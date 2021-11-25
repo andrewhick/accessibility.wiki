@@ -101,9 +101,9 @@ Consider doing these tests on a tablet where possible, to increase coverage. How
 It is easiest to do this all in one go and possibly at the end, as you may need to close and reopen the app each time you change the text size.
 
 1. Set the operating system’s text size to 200% text and restart the app for changes to take effect.
-2. Look at the appearance of each page (resize text)
+2. Look at the appearance of each page (1.4.4 Resize text)
 3. An embedded website may not automatically resize the text. If this happens then check that the app’s browser has a way of resizing text to 200% instead. (On an iPhone this is marked with “aA”)
-4. Check that, at 200%, the content reflows in both portrait and landscape modes. It is not possible to test this in the same way as on desktop (reflow)
+4. Check that, at 200%, the content reflows in both portrait and landscape modes. It is not possible to test this in the same way as on desktop (1.4.10 Reflow)
 
 There is no obvious way to test text spacing.
 
