@@ -38,7 +38,7 @@ On mobile, many guidelines need to be tested in a different way from websites an
 |[2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|||
 |[2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|||
 |[2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html)|||
-|[2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|||
+|[2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|Exempt|This criteria does not apply to mobile apps|
 |[2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)|||
 |[2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|||
 |[2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|||
