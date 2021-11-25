@@ -27,9 +27,9 @@ On mobile, many guidelines need to be tested in a different way from websites an
 |[1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|Yes|No change|
 |[1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|Yes|Check visually or use the [Android accessibility scanner](https://support.google.com/accessibility/android/answer/6376559?hl=en-GB&ref_topic=6376582#zippy=%2Clow-contrast). If something looks borderline, take a screen shot and test it on desktop.|
 |[1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|Yes|Native and embedded web pages behave differently. Try changing the operating system text size or look for a way to increase text size directly in the app.|
-|[1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html): There are no images of text, except for logos or text which can be customised.|||
+|[1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|Yes|No change|
 |[1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|Limited|For reflow in native apps, there is not usually an easy way to zoom to 400%. Check that the content and functionality works in both portrait and landscape.|
-|[1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|||
+|[1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|Yes|Check visually or use the [Android accessibility scanner](https://support.google.com/accessibility/android/answer/6376559?hl=en-GB&ref_topic=6376582#zippy=%2Clow-contrast). If something looks borderline, take a screen shot and test it on desktop.|
 |[1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|No|There is no known way to test this on mobile.|
 |[1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)|Limited|Although hover is not possible on a mobile, try both tapping things which generate hover text, and testing keyboard focus on those elements.|
 |[2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|Yes|Use an external hardware keyboard.|
