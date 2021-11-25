@@ -70,20 +70,20 @@ Here is a suggested test order covering all guidelines in scope for mobile testi
 ### Keyboard
 
 1. Link a Bluetooth keyboard
-2. Tab through each element on the screen and spot check interactions (keyboard)
-3. Check the usual keyboard things (keyboard traps, focus order, focus visible, on focus, on input)
-4. Check for character key shortcuts
-5. Look for any hover content and test it using the keyboard (content on hover or focus)
+2. Tab through each element on the screen and spot check interactions (2.1.1 Keyboard)
+3. Look out for keyboard issues (2.1.2 No keyboard trap, 2.4.3 Focus order, 2.4.7 Focus visible, 3.2.1 On focus, 3.2.2 On input)
+4. Spot check for keyboard shortcuts (2.1.4 Character key shortcuts)
+5. Look for any hover content and test it using the keyboard (1.4.13 Content on hover or focus)
 
-It is easier to test zoom separately. Bypass blocks are out of scope.
+Bypass blocks are out of scope.
 
 ### Screen reader and forms
 
 1. Turn the screen reader (VoiceOver or TalkBack) on
-2. Swipe right through each element on the page and check that it is read correctly, in order and as the right element. (info and relationships, meaningful sequence, link purpose, headings and labels, label in name, name/role/value)
-> If in doubt over anything, use the rotor to check that headings, form fields and links are all correctly identified.
-Check that things are pronounced correctly (language of page)
-3. Fill in forms and check for autocomplete and error messages (identify input purpose, labels or instructions, error suggestion/identification, error prevention)
+2. Swipe right through each element on the page and check that it is read correctly, in order and as the right element. (1.3.1 Info and relationships, 1.3.2 Meaningful sequence, 2.4.4 Link purpose, 2.4.6 Headings and labels, 2.5.3 Label in name, 4.1.2 Name/role/value)
+3. If in doubt over anything, use the rotor to check that headings, form fields and links are all correctly identified.
+Check that things are pronounced correctly (3.1.1 Language of page)
+4. Fill in forms and check for autocomplete and error messages (1.3.5 Identify input purpose, 3.3.2 Labels or instructions, 3.3.1 Error identification, 3.3.3 Error suggestion, 3.3.4 Error prevention)
 
 Language of parts and status messages are out of scope.
 
@@ -91,14 +91,13 @@ Language of parts and status messages are out of scope.
 
 Consider doing these tests on a tablet where possible, to increase coverage. However you can still flag any sensory issues that you find on a phone.
 
-1. Check the page for the usual colour, contrast, media and other sensory things (sensory characteristics, use of colour, contrast, images of text, non-text contrast, timing adjustable, pause/stop/hide, three flashes)
+1. Inspect the page for colour, contrast, media and other sensory things (1.3 3 Sensory characteristics, 1.4.1 Use of colour, 1.4.3 Contrast, 1.4.5 Images of text, 1.4.11 Non-text contrast, 2.2.1 Timing adjustable, 2.2.2 Pause/stop/hide, 2.3.1 Three flashes)
 2. If there is any doubtful contrast, take a screenshot and check it later on a computer
-Look for any media (audio/video only, captions, audio description, audio control)
-3. Switch to landscape/portrait mode and look again at the page (orientation)
-4. Spot check anything which might fail pointer gestures, pointer cancellation and motion actuation
+3. Look for any media (1.2.1 Audio/video only, 1.2.2 Captions, 1.2.5 Audio description, 1.4.2 Audio control)
+4. Switch to landscape/portrait mode and look again at the page (1.3.4 Orientation)
+5. Spot check any potential motion-related failures (2.5.1 Pointer gestures, 2.5.2 Pointer cancellation, 2.5.4 Motion actuation)
 
 ### Zoom
-
 It is easiest to do this all in one go and possibly at the end, as you may need to close and reopen the app each time you change the text size.
 
 1. Set the operating system’s text size to 200% text and restart the app for changes to take effect.
