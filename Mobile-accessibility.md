@@ -2,19 +2,66 @@ This checklist covers a suggested way to test for Web Content Accessibility Guid
 
 The information on this page assumes that
 * you are already familiar with performing [WCAG checks on websites](./Accessibility-checklist)
-* you are aiming to meet the public sector accessibility regulations and testing against WCAG 2.1 AA.
+* you are aiming to meet the UK public sector accessibility regulations and testing against WCAG 2.1 AA.
 
 ## WCAG mapping
 
-WCAG 2.1 AA applies to apps as well as websites, with the exception of 7 criteria, which are excluded based on the underlying standard, EN301549.
+WCAG 2.1 AA applies to apps as well as websites, with the exception of 7 criteria. These are excluded based on the underlying standard, EN301549.
 
 On mobile, many guidelines need to be tested in a different way from websites and some cannot be tested at all. The following list shows how we currently test each criteria.
 
 |WCAG|Test|
 |---|---|
-|1.1.1|text|
-
-
+|[1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|Use a screen reader to access non-text content such as images|
+|[1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)||
+|[1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)||
+|[1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|No change|
+|[1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|Exempt from the UK public sector accessibility regulations|
+|[1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|No change|
+|[1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)||
+|[1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)||
+|[1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)||
+|[1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)||
+|[1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html)||
+|[1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)||
+|[1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)||
+|[1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)||
+|[1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)||
+|[1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html): There are no images of text, except for logos or text which can be customised.||
+|[1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)||
+|[1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)||
+|[1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)||
+|[1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)||
+|[2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)||
+|[2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)||
+|[2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html)||
+|[2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)||
+|[2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)||
+|[2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html)||
+|[2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)||
+|[2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)||
+|[2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)||
+|[2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)||
+|[2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)||
+|[2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)||
+|[2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)||
+|[2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html)||
+|[2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html)||
+|[2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)||
+|[2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)||
+|[3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html)||
+|[3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html)||
+|[3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)||
+|[3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)||
+|[3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)||
+|[3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)||
+|[3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)||
+|[3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)||
+|[3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)||
+|[3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)||
+|[4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)||
+|[4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)||
+|[4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)||
 
 ## Test order
 
