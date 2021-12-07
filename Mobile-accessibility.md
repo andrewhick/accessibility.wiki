@@ -1,8 +1,8 @@
 This checklist covers a suggested way to test for Web Content Accessibility Guidelines (WCAG) on mobile applications.
 
-The information on this page assumes that
+The information on this page is written for the UK public sector accessibility regulations and assumes that
 * you are familiar with performing [WCAG checks](./Accessibility-checklist) in general
-* you are aiming to meet the UK public sector accessibility regulations and testing against WCAG 2.1 AA.
+* you are testing against WCAG 2.1 AA.
 
 ## WCAG mapping
 
