@@ -94,6 +94,7 @@ Guidance specific to digital services hosted on GOV.UK:
 ## Mobile
 
 * [BBC mobile accessibility guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/mobile)
+* [Mobile accessibility settings research](https://accessibility.q42.nl/) by Q42
 
 ## PDF
 
@@ -103,20 +104,32 @@ Guidance specific to digital services hosted on GOV.UK:
 ## Reference
 
 * [Accessibility Developer Guide](https://www.accessibility-developer-guide.com/knowledge/) - an accessibility reference from <span lang="de">Zugang für Alle</span> (Access for All)
+* [Accessibility dos and don'ts posters](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
 * [A11y Project](https://www.a11yproject.com/) - a wide range of accessibility resources
 * [A11y Style Guide](https://a11y-style-guide.com/style-guide/) - a set of accessible components
 * [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
 * [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
 * [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
 
-## Uncategorised
+## Tools
 
 * [Accessibility tool audit results](https://alphagov.github.io/accessibility-tool-audit/)
+* [Bookmarklets for accessibility testing](https://www.digitala11y.com/accessibility-bookmarklets-testing/) by Raghavendra Satish Peri
+* [Known assistive technology bug lists](http://www.davidmacd.com/blog/bug-tracker-list.html) from David MacDonald
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
-* [Posters: Accessibility dos and don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
+* [Text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steve Faulkner
+* [Screen reader surveys](https://webaim.org/projects/) from WebAIM
+* [Validator bookmarklets](https://validator.w3.org/nu/about.html#extras) by Steve Faulkner
+
+## Training
+
+* [A11ycasts](https://www.youtube.com/watch?v=HtTyRajRuyY&list=RDCMUCnUYZLuoy1rq1aVMwx4aTzw&index=1) by Rob Dodson
+* [Ten quick accessibility tests](https://www.youtube.com/playlist?list=PLTqm2yVMMUKWTr9XWdW5hJ9tk512Ow0SE) (YouTube videos from TetraLogical)
+* [Training people to do accessibility reviews](https://accessibility.blog.gov.uk/2020/01/14/training-people-to-do-accessibility-reviews/) by Beverley Newing
+* [Udacity Web Accessibility Course](https://www.udacity.com/course/web-accessibility--ud891) - free course by Alice Boxhall and Rob Dodson
 
 ## To do
 
-* Copy Tools, Training and WCAG folders
+* Copy WCAG folder
 * Reorganise topics
 * Put article names first then authors
