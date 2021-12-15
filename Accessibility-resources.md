@@ -131,5 +131,6 @@ Guidance specific to digital services hosted on GOV.UK:
 ## To do
 
 * Copy WCAG folder
+* Copy latest accessibility links
 * Reorganise topics
 * Put article names first then authors
