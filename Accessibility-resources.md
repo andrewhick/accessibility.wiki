@@ -2,37 +2,32 @@ A list of resources I find useful for accessibility.
 
 WCAG refers to Web Content Accessibility Guidelines.
 
-## Blogs and presentations
-
-* [Alex Chen: Accessibility drives aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa)
-* [Alvaro Montoro: Myths about web accessibility](https://alvaromontoro.com/blog/67989/myths-about-web-accessibility)
-* [Benjy Stanton: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/)
-* [Eric W Bailey: Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues
-* [Léonie Watson: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text
-* [Ryan Tan: Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803)
-* [Video: Patrick Lauke: These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits](https://www.youtube.com/watch?v=I0tghv881ac)
-* [Video: Voice of Choice: short video about speech synthesizers](https://vimeo.com/329423595)
-
 ## Code
 
 * [The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/) by Léonie Watson
 * [Hiding content responsibly](https://kittygiraudel.com/2021/02/17/hiding-content-responsibly/) by Kitty Giraudel
 * [How to make 'read more' links accessible](https://www.visionaustralia.org/services/digital-access/blog/how-to-make-read-more-links-accessible) by Vision Australia
-* [Video: almost 50% got this accessibility question wrong](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - by Eric Eggert, about validating HTML
+* [Almost 50% got this accessibility question wrong (video)](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - by Eric Eggert, about validating HTML
 * [W3: An alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - to help when writing alt text
 * [W3: Using ARIA](https://www.w3.org/TR/using-aria/)
 
 ## Components
 
-* [Alphagov: accessible timeout warning](https://github.com/hannalaakso/accessible-timeout-warning)
-* [Léonie Watson: Danger! Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648) - covering ARIA tabs
-* [Ministry of Justice: Accessible timeout example](https://github.com/ministryofjustice/prison-visits-public/tree/main/vendor/assets/moj-timeoutprompt), used on the [prison visits](https://www.gov.uk/prison-visits) service (suspended due to Covid)
+* [Alt text: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text, by Léonie Watson
+* [Alt text: Thoughts on skin tone and text descriptions](https://tink.uk/thoughts-on-skin-tone-and-text-descriptions/) by Léonie Watson
+* [Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803) by Ryan Tan
+* [Maps: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/) by Benjy Stanton
+* [Tabs: Danger! Testing accessibility with real people](https://medium.theuxblog.com/danger-testing-accessibility-with-real-people-4515f72db648) - covering ARIA tabs, by Léonie Watson
+* [Timeout: Accessible example](https://github.com/ministryofjustice/prison-visits-public/tree/main/vendor/assets/moj-timeoutprompt), used on the [prison visits](https://www.gov.uk/prison-visits) service (suspended due to Covid), from the Ministry of Justice
+* [Timeout: Accessible timeout warning](https://github.com/hannalaakso/accessible-timeout-warning) by Hanna Laakso
 
 ## Checklists and standards
 
 * [Accessibility checklist](./Accessibility-checklist) - How I currently carry out accessibility audits
 * [Co-op digital accessibility standards](https://www.coop.co.uk/accessibility/standards)
+* [Department for the Environment, Food and Rural Affairs accessibility guidance](https://github.com/DEFRA/qa-test/wiki/Accessibility)
 * [Department for Work and Pensions accessibility manual](https://accessibility-manual.dwp.gov.uk/)
+* [Her Majesty's Revenue and Customs (HMRC) accessibility repository](https://github.com/hmrc/accessibility)
 * [Ministry of Justice: a short checklist of accessibility checks for pull requests](https://github.com/ministryofjustice/accessibility-checklist)
 * [Worcestershire County Council: SCULPT](https://www.worcestershire.gov.uk/sculpt) - Structure, Colour and contrast, Use of images, Links, Plain English, Tables
 
@@ -55,18 +50,33 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [UX Movement: The myths of colour contrast accessibility](https://uxmovement.com/buttons/the-myths-of-color-contrast-accessibility/)
 * [WebAIM: Evaluating colour and contrast - how hard can it be?](https://webaim.org/blog/contrast-how-hard-can-it-be/)
 
+## Design
+
+* [Accessibility drives aesthetics](https://uxdesign.cc/accessibility-drives-aesthetics-5aef77b5d2aa) by Alex Chen
+* [Ham biscuit on](https://ericwbailey.design/writing/ham-biscuit-on/) - about the accessibility of visual cues, by Eric W Bailey
+* [Why we need more accessibility designers (video)](https://www.youtube.com/watch?v=dQVrfS74xyM) from Anna E. Cook
+
 ## Disability
 
-* [Chris Moore: Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
-* [Connor Scott-Gardner: Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/)
-* [Holly Tuke: 5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/)
+* [Ableism 101: What it is, what it looks like and what we can do to fix it](https://www.accessliving.org/newsroom/blog/ableism-101/) by Ashley Eisenmenger
+* [Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/) by Chris Moore
+* [5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/) by Holly Tuke
+* [Personal disability stories](https://civilservice.blog.gov.uk/tag/disabilitystories/) from the Civil Service blog
+* [Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/) by Connor Scott-Gardner
 * [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
+* [Voice of Choice: short video about speech synthesizers](https://vimeo.com/329423595)
 
-## Government services
+## General
+
+* [5 arguments against accessibility and why they are wrong](https://www.craigabbott.co.uk/blog/5-arguments-against-accessibility-and-why-they-are-wrong) by Craig Abbott
+* [Myths about web accessibility](https://alvaromontoro.com/blog/67989/myths-about-web-accessibility) by Alvaro Montoro
+* [Why bother with accessibility?](https://24ways.org/2013/why-bother-with-accessibility/) by Laura Kalbag
+
+## Government
 
 * [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
 
-Guidance specific to digital services hosted on GOV.UK:
+### Guidance specific to digital services hosted on GOV.UK:
 
 * [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
 * [Making your service accessible: an introduction](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility) - covering what to do through the lifecycle of a service
@@ -75,7 +85,7 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
 * [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
 
-## Accessibility regulations
+### Accessibility regulations
 
 * [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
 * [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
@@ -130,13 +140,12 @@ Guidance specific to digital services hosted on GOV.UK:
 
 ## Web Content Accessibility Guidelines (WCAG)
 
+* [These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits (video)](https://www.youtube.com/watch?v=I0tghv881ac) by Patrick Lauke, with some guidance on how to audit consistently
 * [WCAG 2.1: the new guidelines explained](https://blog.prototypr.io/the-new-guidelines-in-wcag-2-1-explained-c26e62b196f2?gi=7a52e73fd75c) from Prototypr.io
-* [We need to talk about WCAG](https://level-level.com/blog/we-need-to-talk-about-wcag/) by Rian Rietveld
 * [WCAG 2.2: what changes and how does it impact users?](https://makeitfable.com/article/wcag-2-2/) by Kate Kalcevich
 * [WCAG 3.0: what is it and how does it differ from WCAG 2.x?](https://myaccessible.website/accessibility-expert/ag-3.0) from My Accessible Website
+* [We need to talk about WCAG](https://level-level.com/blog/we-need-to-talk-about-wcag/) by Rian Rietveld
 
 ## To do
 
 * Copy latest accessibility links
-* Reorganise topics (move blogs into topic sections?)
-* Put article names first then authors
