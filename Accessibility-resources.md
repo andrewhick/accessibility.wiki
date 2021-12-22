@@ -2,6 +2,17 @@ A list of resources I find useful for accessibility.
 
 WCAG refers to Web Content Accessibility Guidelines.
 
+## Accessibility regulations
+
+* [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
+* [Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/) by Anthony Ilona
+* [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
+* [Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/) by Chris Heathcote
+* [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)
+* [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
+* [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
+* [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
+
 ## Code
 
 * [The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/) by Léonie Watson
@@ -21,13 +32,9 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Timeout: Accessible example](https://github.com/ministryofjustice/prison-visits-public/tree/main/vendor/assets/moj-timeoutprompt), used on the [prison visits](https://www.gov.uk/prison-visits) service (suspended due to Covid), from the Ministry of Justice
 * [Timeout: Accessible timeout warning](https://github.com/hannalaakso/accessible-timeout-warning) by Hanna Laakso
 
-## Checklists and standards
+## Checklists
 
 * [Accessibility checklist](./Accessibility-checklist) - How I currently carry out accessibility audits
-* [Co-op digital accessibility standards](https://www.coop.co.uk/accessibility/standards)
-* [Department for the Environment, Food and Rural Affairs accessibility guidance](https://github.com/DEFRA/qa-test/wiki/Accessibility)
-* [Department for Work and Pensions accessibility manual](https://accessibility-manual.dwp.gov.uk/)
-* [Her Majesty's Revenue and Customs (HMRC) accessibility repository](https://github.com/hmrc/accessibility)
 * [Ministry of Justice: a short checklist of accessibility checks for pull requests](https://github.com/ministryofjustice/accessibility-checklist)
 * [Worcestershire County Council: SCULPT](https://www.worcestershire.gov.uk/sculpt) - Structure, Colour and contrast, Use of images, Links, Plain English, Tables
 
@@ -74,34 +81,15 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Myths about web accessibility](https://alvaromontoro.com/blog/67989/myths-about-web-accessibility) by Alvaro Montoro
 * [Why bother with accessibility?](https://24ways.org/2013/why-bother-with-accessibility/) by Laura Kalbag
 
-## Government
-
-* [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
-
-### Guidance specific to digital services hosted on GOV.UK:
+## Government services
 
 * [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
-* [Making your service accessible: an introduction](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility) - covering what to do through the lifecycle of a service
+* [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
+* [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - covering what to do through the lifecycle of a service
 * [Services for government users](https://www.gov.uk/service-manual/design/services-for-government-users)
 * [Understanding WCAG 2.1](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag)
 * [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
 * [WCAG primer](https://alphagov.github.io/wcag-primer/) - helping to understand WCAG in more detail
-
-### Accessibility regulations
-
-* [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
-* [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
-* [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)
-* [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
-* [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
-* [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
-
-### Government blogs
-
-* [Anthony Ilona: Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/)
-* [Chris Heathcote: Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/)
-* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
-* [Mehmet Duran: What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
 ## Mobile
 
@@ -110,7 +98,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## PDF
 
-* [WebAIM: Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat)
+* [Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat) from WebAIM
 * [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
 
 ## Reference
@@ -119,6 +107,10 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Accessibility dos and don'ts posters](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)
 * [A11y Project](https://www.a11yproject.com/) - a wide range of accessibility resources
 * [A11y Style Guide](https://a11y-style-guide.com/style-guide/) - a set of accessible components
+* [Co-op digital accessibility standards](https://www.coop.co.uk/accessibility/standards)
+* [Department for the Environment, Food and Rural Affairs accessibility guidance](https://github.com/DEFRA/qa-test/wiki/Accessibility)
+* [Department for Work and Pensions accessibility manual](https://accessibility-manual.dwp.gov.uk/)
+* [Her Majesty's Revenue and Customs (HMRC) accessibility repository](https://github.com/hmrc/accessibility)
 * [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
 * [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
 * [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
@@ -129,9 +121,11 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Bookmarklets for accessibility testing](https://www.digitala11y.com/accessibility-bookmarklets-testing/) by Raghavendra Satish Peri
 * [Known assistive technology bug lists](http://www.davidmacd.com/blog/bug-tracker-list.html) from David MacDonald
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
+* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
 * [Text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steve Faulkner
 * [Screen reader surveys](https://webaim.org/projects/) from WebAIM
 * [Validator bookmarklets](https://validator.w3.org/nu/about.html#extras) by Steve Faulkner
+* [What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/) by Mehmet Duran
 
 ## Training
 
@@ -147,7 +141,3 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [WCAG 2.2: what changes and how does it impact users?](https://makeitfable.com/article/wcag-2-2/) by Kate Kalcevich
 * [WCAG 3.0: what is it and how does it differ from WCAG 2.x?](https://myaccessible.website/accessibility-expert/ag-3.0) from My Accessible Website
 * [We need to talk about WCAG](https://level-level.com/blog/we-need-to-talk-about-wcag/) by Rian Rietveld
-
-## To do
-
-* Copy latest accessibility links
