@@ -128,9 +128,15 @@ Guidance specific to digital services hosted on GOV.UK:
 * [Training people to do accessibility reviews](https://accessibility.blog.gov.uk/2020/01/14/training-people-to-do-accessibility-reviews/) by Beverley Newing
 * [Udacity Web Accessibility Course](https://www.udacity.com/course/web-accessibility--ud891) - free course by Alice Boxhall and Rob Dodson
 
+## Web Content Accessibility Guidelines (WCAG)
+
+* [WCAG 2.1: the new guidelines explained](https://blog.prototypr.io/the-new-guidelines-in-wcag-2-1-explained-c26e62b196f2?gi=7a52e73fd75c) from Prototypr.io
+* [We need to talk about WCAG](https://level-level.com/blog/we-need-to-talk-about-wcag/) by Rian Rietveld
+* [WCAG 2.2: what changes and how does it impact users?](https://makeitfable.com/article/wcag-2-2/) by Kate Kalcevich
+* [WCAG 3.0: what is it and how does it differ from WCAG 2.x?](https://myaccessible.website/accessibility-expert/ag-3.0) from My Accessible Website
+
 ## To do
 
-* Copy WCAG folder
 * Copy latest accessibility links
-* Reorganise topics
+* Reorganise topics (move blogs into topic sections?)
 * Put article names first then authors
