@@ -59,12 +59,14 @@ WCAG refers to Web Content Accessibility Guidelines.
 ## Disability
 
 * [Ableism 101: What it is, what it looks like and what we can do to fix it](https://www.accessliving.org/newsroom/blog/ableism-101/) by Ashley Eisenmenger
+* [Are you ready to be anti-ableist in 2021?](https://sheribyrnehaber.medium.com/are-you-ready-to-be-anti-ableist-in-2021-239103637949) by Sheri Byrne-Haber
 * [Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/) by Chris Moore
 * [5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/) by Holly Tuke
 * [Personal disability stories](https://civilservice.blog.gov.uk/tag/disabilitystories/) from the Civil Service blog
 * [Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/) by Connor Scott-Gardner
 * [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
 * [Voice of Choice: short video about speech synthesizers](https://vimeo.com/329423595)
+* [Web accessibility perspectives videos](https://www.w3.org/WAI/perspective-videos/) from W3C
 
 ## General
 
