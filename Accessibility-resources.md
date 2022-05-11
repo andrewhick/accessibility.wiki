@@ -13,14 +13,16 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
 * [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
 
-## Code
+## ARIA and coding
 
 * [The difference between aria-label and aria-labelledby](https://tink.uk/the-difference-between-aria-label-and-aria-labelledby/) by Léonie Watson
 * [Hiding content responsibly](https://kittygiraudel.com/2021/02/17/hiding-content-responsibly/) by Kitty Giraudel
 * [How to make 'read more' links accessible](https://www.visionaustralia.org/services/digital-access/blog/how-to-make-read-more-links-accessible) by Vision Australia
 * [Almost 50% got this accessibility question wrong (video)](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - by Eric Eggert, about validating HTML
 * [W3: An alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - to help when writing alt text
-* [W3: Using ARIA](https://www.w3.org/TR/using-aria/)
+* [W3: ARIA in HTML](https://www.w3.org/TR/html-aria/)
+* [W3: ARIA roles](https://www.w3.org/TR/wai-aria/#role_definitions)
+* [W3: Using ARIA](https://www.w3.org/TR/using-aria/) - including the first rule of ARIA: don't use ARIA
 
 ## Components
 
