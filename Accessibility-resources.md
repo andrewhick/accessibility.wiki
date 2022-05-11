@@ -1,17 +1,17 @@
-A list of resources I find useful for accessibility.
+A list of resources I find useful for accessibility. A star (⭐) means that I use it regularly.
 
 WCAG refers to Web Content Accessibility Guidelines.
 
 ## Accessibility regulations
 
-* [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
+* ⭐ [Make your website or app accessible and publish an accessibility statement](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement)
 * [Public sector website accessibility statements - what you need to know](https://gds.blog.gov.uk/2018/11/21/public-sector-website-accessibility-statements-what-you-need-to-know/) by Anthony Ilona
-* [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
+* ⭐ [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)
 * [Public sector accessibility regulations: common problems and how to avoid them](https://accessibility.blog.gov.uk/2021/04/23/public-sector-accessibility-regulations-common-problems-and-how-to-avoid-them/) by Chris Heathcote
 * [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)
-* [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
+* ⭐ [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
 * [Testing for accessibility](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)
-* [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
+* ⭐ [Understanding accessibility requirements for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps) - this is the first page we point people to around the regulations
 
 ## ARIA and coding
 
@@ -19,15 +19,15 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Hiding content responsibly](https://kittygiraudel.com/2021/02/17/hiding-content-responsibly/) by Kitty Giraudel
 * [How to make 'read more' links accessible](https://www.visionaustralia.org/services/digital-access/blog/how-to-make-read-more-links-accessible) by Vision Australia
 * [Almost 50% got this accessibility question wrong (video)](https://www.youtube.com/watch?v=MO2Vs4sPMo4) - by Eric Eggert, about validating HTML
-* [W3: An alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - to help when writing alt text
+* ⭐ [W3: An alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) - to help when writing alt text
 * [W3: ARIA in HTML](https://www.w3.org/TR/html-aria/)
-* [W3: ARIA roles](https://www.w3.org/TR/wai-aria/#role_definitions)
+* ⭐ [W3: ARIA roles](https://www.w3.org/TR/wai-aria/#role_definitions)
 * [W3: Using ARIA](https://www.w3.org/TR/using-aria/) - including the first rule of ARIA: don't use ARIA
 * [What the heck is ARIA?](https://www.lullabot.com/articles/what-heck-aria-beginners-guide-aria-accessibility) - a good introduction from Lullabot
 
 ## Components
 
-* [Alt text: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text, by Léonie Watson
+* ⭐ [Alt text: Text descriptions and emotion rich images](https://tink.uk/text-descriptions-emotion-rich-images/) - about blank alt text, by Léonie Watson
 * [Alt text: Thoughts on skin tone and text descriptions](https://tink.uk/thoughts-on-skin-tone-and-text-descriptions/) by Léonie Watson
 * [Emojis and accessibility: how to use them properly](https://uxdesign.cc/emojis-in-accessibility-how-to-use-them-properly-66b73986b803) by Ryan Tan
 * [Maps: A plan for accessible maps](https://www.benjystanton.co.uk/blog/a-plan-for-accessible-maps/) by Benjy Stanton
@@ -38,7 +38,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 ## Checklists
 
 * [A11y project checklist](https://www.a11yproject.com/checklist/) - covers WCAG in plain English. A mixture of best practice and levels A - AAA.
-* [Andrew Hick's accessibility checklist](./Accessibility-checklist) - My attempt at making WCAG as usable and as simple as possible
+* ⭐ [My accessibility checklist](./Accessibility-checklist) - My attempt at making WCAG as usable and as simple as possible, as I couldn't find another checklist that did exactly what I wanted.
 * [Ministry of Justice: a short checklist of accessibility checks for pull requests](https://github.com/ministryofjustice/accessibility-checklist)
 * [This is WCAG](https://thisiswcag.com/) - a checklist with filters that lists tests against each success criterion
 * [Trusted Tester](https://section508coordinators.github.io/TrustedTester/) - the US government's testing approach
@@ -50,8 +50,8 @@ WCAG refers to Web Content Accessibility Guidelines.
 ### Contrast tools
 
 * [Colour contrast checker](https://colourcontrast.cc/) - An elegant checker with sliders and WCAG status
-* [Contrast checker for multiple colours](https://www.andrewhick.com/colour/) - I made this! Pick and compare up to 7 colours. Feedback welcome!
-* [Contrast checker on Glitch](https://contrast-checker.glitch.me/) - Simple, elegant checker for 3 colours
+* ⭐ [Contrast checker for multiple colours](https://www.andrewhick.com/colour/) - I made this! Pick and compare up to 7 colours. Feedback welcome!
+* ⭐ [Contrast checker on Glitch](https://contrast-checker.glitch.me/) - Simple, elegant checker for 3 colours
 * [Contrast grid](https://contrast-grid.eightshapes.com/?version=1.1.0&background-colors=&foreground-colors=%23FFFFFF%2C%20White%0D%0A%23F2F2F2%0D%0A%23DDDDDD%0D%0A%23CCCCCC%0D%0A%23888888%0D%0A%23404040%2C%20Charcoal%0D%0A%23000000%2C%20Black%0D%0A%232F78C5%2C%20Effective%20on%20Extremes%0D%0A%230F60B6%2C%20Effective%20on%20Lights%0D%0A%23398EEA%2C%20Ineffective%0D%0A&es-color-form__tile-size=compact&es-color-form__show-contrast=aaa&es-color-form__show-contrast=aa&es-color-form__show-contrast=aa18&es-color-form__show-contrast=dnp) - generates a big contrast table for several colours
 * [RandomA11y](https://www.randoma11y.com/#/?_k=o2venu) - generates a random accessible colour pair
 * [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/) - Has WCAG status and sliders
@@ -75,7 +75,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Ableism 101: What it is, what it looks like and what we can do to fix it](https://www.accessliving.org/newsroom/blog/ableism-101/) by Ashley Eisenmenger
 * [Are you ready to be anti-ableist in 2021?](https://sheribyrnehaber.medium.com/are-you-ready-to-be-anti-ableist-in-2021-239103637949) by Sheri Byrne-Haber
 * [Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/) by Chris Moore
-* [5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/) by Holly Tuke
+* ⭐ [5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/) by Holly Tuke
 * [Personal disability stories](https://civilservice.blog.gov.uk/tag/disabilitystories/) from the Civil Service blog
 * [Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/) by Connor Scott-Gardner
 * [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
@@ -90,9 +90,9 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Government services
 
-* [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
+* ⭐ [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
 * [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
-* [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - covering what to do through the lifecycle of a service
+* ⭐ [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - covering what to do through the lifecycle of a service
 * [Services for government users](https://www.gov.uk/service-manual/design/services-for-government-users)
 * [Understanding WCAG 2.1](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag)
 * [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement) - about making pages work with just HTML
@@ -128,12 +128,12 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Accessibility tool audit results](https://alphagov.github.io/accessibility-tool-audit/)
 * [Bookmarklets for accessibility testing](https://www.digitala11y.com/accessibility-bookmarklets-testing/) by Raghavendra Satish Peri
 * [Known assistive technology bug lists](http://www.davidmacd.com/blog/bug-tracker-list.html) from David MacDonald
-* [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
+* ⭐ [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
 * [Qualweb](http://qualweb.di.fc.ul.pt/evaluator/) - automated checker used by the Portuguese and Danish governments
 * [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
-* [Text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steve Faulkner
+* ⭐ [Text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steve Faulkner
 * [Screen reader surveys](https://webaim.org/projects/) from WebAIM
-* [Validator bookmarklets](https://validator.w3.org/nu/about.html#extras) by Steve Faulkner
+* ⭐ [Validator bookmarklets](https://validator.w3.org/nu/about.html#extras) by Steve Faulkner
 * [What we found when we tested tools on the world's least accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/) by Mehmet Duran
 
 ## Training
@@ -145,7 +145,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Web Content Accessibility Guidelines (WCAG)
 
-* [These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits (video)](https://www.youtube.com/watch?v=I0tghv881ac) by Patrick Lauke, with some guidance on how to audit consistently
+* ⭐ [These aren't the success criteria you're looking for ... (mis)adventures in WCAG 2.x interpretation and audits (video)](https://www.youtube.com/watch?v=I0tghv881ac) by Patrick Lauke, with some guidance on how to audit consistently
 * [WCAG 2.1: the new guidelines explained](https://blog.prototypr.io/the-new-guidelines-in-wcag-2-1-explained-c26e62b196f2?gi=7a52e73fd75c) from Prototypr.io
 * [WCAG 2.2: what changes and how does it impact users?](https://makeitfable.com/article/wcag-2-2/) by Kate Kalcevich
 * [WCAG 3.0: what is it and how does it differ from WCAG 2.x?](https://myaccessible.website/accessibility-expert/ag-3.0) from My Accessible Website
