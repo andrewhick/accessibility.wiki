@@ -23,6 +23,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [W3: ARIA in HTML](https://www.w3.org/TR/html-aria/)
 * [W3: ARIA roles](https://www.w3.org/TR/wai-aria/#role_definitions)
 * [W3: Using ARIA](https://www.w3.org/TR/using-aria/) - including the first rule of ARIA: don't use ARIA
+* [What the heck is ARIA?](https://www.lullabot.com/articles/what-heck-aria-beginners-guide-aria-accessibility) - a good introduction from Lullabot
 
 ## Components
 
@@ -36,9 +37,12 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 ## Checklists
 
-* [Accessibility checklist](./Accessibility-checklist) - How I currently carry out accessibility audits
+* [A11y project checklist](https://www.a11yproject.com/checklist/) - covers WCAG in plain English. A mixture of best practice and levels A - AAA.
+* [Andrew Hick's accessibility checklist](./Accessibility-checklist) - My attempt at making WCAG as usable and as simple as possible
 * [Ministry of Justice: a short checklist of accessibility checks for pull requests](https://github.com/ministryofjustice/accessibility-checklist)
 * [This is WCAG](https://thisiswcag.com/) - a checklist with filters that lists tests against each success criterion
+* [Trusted Tester](https://section508coordinators.github.io/TrustedTester/) - the US government's testing approach
+* [WCAG, but in language I can understand](https://www.tempertemper.net/blog/wcag-but-in-language-i-can-understand) from tempertemper
 * [Worcestershire County Council: SCULPT](https://www.worcestershire.gov.uk/sculpt) - Structure, Colour and contrast, Use of images, Links, Plain English, Tables
 
 ## Colour and contrast
