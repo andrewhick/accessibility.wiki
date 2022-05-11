@@ -74,7 +74,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 * [Ableism 101: What it is, what it looks like and what we can do to fix it](https://www.accessliving.org/newsroom/blog/ableism-101/) by Ashley Eisenmenger
 * [Are you ready to be anti-ableist in 2021?](https://sheribyrnehaber.medium.com/are-you-ready-to-be-anti-ableist-in-2021-239103637949) by Sheri Byrne-Haber
-* [Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/) by Chris Moore
+* ⭐ [Accessibility and me](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/) by Chris Moore MBE
 * ⭐ [5 most annoying website features I face as a blind person every single day](https://bighack.org/5-most-annoying-website-features-i-face-as-a-blind-screen-reader-user-accessibility/) by Holly Tuke
 * [Personal disability stories](https://civilservice.blog.gov.uk/tag/disabilitystories/) from the Civil Service blog
 * [Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/) by Connor Scott-Gardner
@@ -86,7 +86,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 * [5 arguments against accessibility and why they are wrong](https://www.craigabbott.co.uk/blog/5-arguments-against-accessibility-and-why-they-are-wrong) by Craig Abbott
 * [Myths about web accessibility](https://alvaromontoro.com/blog/67989/myths-about-web-accessibility) by Alvaro Montoro
-* [Why bother with accessibility?](https://24ways.org/2013/why-bother-with-accessibility/) by Laura Kalbag
+* ⭐ [Why bother with accessibility?](https://24ways.org/2013/why-bother-with-accessibility/) by Laura Kalbag
 
 ## Government services
 
@@ -107,6 +107,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 
 * [Acrobat and accessibility](https://webaim.org/techniques/acrobat/acrobat) from WebAIM
 * [PDF: Unfit for human consumption, 20 Years later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/) by Jakob Nielsen and Anna Kaley
+* ⭐ [Why GOV.UK content should be published in HTML and not PDF](https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)
 
 ## Reference
 
