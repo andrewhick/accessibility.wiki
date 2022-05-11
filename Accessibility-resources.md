@@ -118,6 +118,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Department for the Environment, Food and Rural Affairs accessibility guidance](https://github.com/DEFRA/qa-test/wiki/Accessibility)
 * [Department for Work and Pensions accessibility manual](https://accessibility-manual.dwp.gov.uk/)
 * [Her Majesty's Revenue and Customs (HMRC) accessibility repository](https://github.com/hmrc/accessibility)
+* [Jessica Oddi's accessibility resources](https://www.jessicaoddi.com/resources) - a nicely presented list of resources
 * [Microsoft inclusive design](https://www.microsoft.com/design/inclusive/) - includes an illustration of permanent, temporary and situational disabilities in Inclusive 101
 * [University of Minnesota Duluth - accessibility training](https://www.d.umn.edu/itss/training/online/webdesign/accessibility.html) - a huge list of accessibility resources
 * [WebAIM: Quick reference - testing web content for accessibility](https://webaim.org/resources/evalquickref/)
@@ -128,6 +129,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Bookmarklets for accessibility testing](https://www.digitala11y.com/accessibility-bookmarklets-testing/) by Raghavendra Satish Peri
 * [Known assistive technology bug lists](http://www.davidmacd.com/blog/bug-tracker-list.html) from David MacDonald
 * [Overlay factsheet](https://overlayfactsheet.com/) on the ineffectiveness of overlays
+* [Qualweb](http://qualweb.di.fc.ul.pt/evaluator/) - automated checker used by the Portuguese and Danish governments
 * [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) by Chris Moore
 * [Text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steve Faulkner
 * [Screen reader surveys](https://webaim.org/projects/) from WebAIM
@@ -139,7 +141,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [A11ycasts](https://www.youtube.com/watch?v=HtTyRajRuyY&list=RDCMUCnUYZLuoy1rq1aVMwx4aTzw&index=1) by Rob Dodson
 * [Ten quick accessibility tests](https://www.youtube.com/playlist?list=PLTqm2yVMMUKWTr9XWdW5hJ9tk512Ow0SE) (YouTube videos from TetraLogical)
 * [Training people to do accessibility reviews](https://accessibility.blog.gov.uk/2020/01/14/training-people-to-do-accessibility-reviews/) by Beverley Newing
-* [Udacity Web Accessibility Course](https://www.udacity.com/course/web-accessibility--ud891) - free course by Alice Boxhall and Rob Dodson
+* ⭐ [Udacity Web Accessibility Course](https://www.udacity.com/course/web-accessibility--ud891) - free course by Alice Boxhall and Rob Dodson, gets a bit javascripty at times but otherwise highly recommended
 
 ## Web Content Accessibility Guidelines (WCAG)
 
