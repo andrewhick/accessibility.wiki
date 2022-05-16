@@ -80,7 +80,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 * [Ten questions to ask yourself before writing about blindness](https://catchthesewords.com/ten-questions-to-ask-yourself-before-writing-about-blindness/) by Connor Scott-Gardner
 * [Understanding disabilities and impairments - GOV.UK user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
 * [Voice of Choice: short video about speech synthesizers](https://vimeo.com/329423595)
-* [Web accessibility perspectives videos](https://www.w3.org/WAI/perspective-videos/) from W3C
+* ⭐ [Web accessibility perspectives videos](https://www.w3.org/WAI/perspective-videos/) from W3C, illustrating how people with disabilities use the web
 
 ## General
 
@@ -91,7 +91,7 @@ WCAG refers to Web Content Accessibility Guidelines.
 ## Government services
 
 * ⭐ [Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
-* [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility)
+* ⭐ [Guidance and tools for digital accessibility](https://www.gov.uk/guidance/guidance-and-tools-for-digital-accessibility) - this page links to most other gov.uk pages on accessibility
 * ⭐ [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - covering what to do through the lifecycle of a service
 * [Services for government users](https://www.gov.uk/service-manual/design/services-for-government-users)
 * [Understanding WCAG 2.1](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag)
