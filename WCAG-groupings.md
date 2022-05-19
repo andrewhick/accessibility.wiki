@@ -1,4 +1,4 @@
-This is a draft attempt to group similar Web Content Accessibility Guidelines (level AA) together in a loose way, to help work out a test strategy for them.
+This is a draft attempt to group similar Web Content Accessibility Guidelines (level AA) together in a loose way, to help make them easier to test.
 
 It is a work in progress.
 
