@@ -5,6 +5,7 @@ Whenever the answer is yes, continue to the next table row.
 ## Keyboard and zoom
 
 |Question|Possible failures|
+|--|--|
 |Can all functionality be accessed by keyboard without getting trapped?|If no, it fails 2.1.2 No keyboard trap ❌|
 |Can all functionality be interacted with using a keyboard?|If no, it fails 2.1.1 Keyboard ❌|
 |Is the focus state visible?|If no, it fails 2.4.7 Focus visible ❌|
