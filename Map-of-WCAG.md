@@ -1,4 +1,4 @@
-This is a draft attempt to loosely map similar Web Content Accessibility Guidelines (level AA) together in a loose way, so that several criteria can be tested at once.
+This is a draft attempt to loosely map similar Web Content Accessibility Guidelines (level AA) together, to help test several criteria at once.
 
 |Category|Perceivable|Operable|Understandable|Robust|
 |--|--|--|--|--|
