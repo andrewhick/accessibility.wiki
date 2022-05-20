@@ -24,7 +24,7 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 |Repeat the same steps at 400% zoom and small screen (320 x 256)|-|
 |Is everything still readable without horizontal scrolling?|❌ [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
 |If there are forms, go to the Forms section.|-|
 |✅ If all checks pass, the page is probably keyboard accessible and responsive to zoom.||
 
@@ -40,11 +40,11 @@ Look at any media on the page. This can include videos, audio tracks or animated
 |--|--|
 |Is all visual media free from flashing?|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>❌ If not, it probably fails [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
 |Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system?|❌ [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
+|If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>If not, it fails ❌ [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
+|If the media is prerecorded, continue testing.|⏹|
 |If the media is audio-only and prerecorded, does it have a transcript?|If not, is the media clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media is video-only and prerecorded, does it have a transcript or equivalent audio track?|If not, is the video clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media has synchronised audio and video, continue testing.|⏹|
-|If the media is a live video, and doesn't fall under the UK public sector accessibility regulations, does it have captions?|❌ [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
-|If the media is prerecorded, continue testing.|⏹|
 |Does the media have accurate captions?|❌ [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|❌ [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
 |Does the media have an audio description?|❌ [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|
