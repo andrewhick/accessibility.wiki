@@ -10,7 +10,7 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 
 ## Keyboard and zoom
 
-|Question|If not|
+|Check|If not|
 |--|--|
 |Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality as it might interfere with the rest of the page.|❌ [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
 |Can all functionality be interacted with using a keyboard?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
@@ -30,25 +30,41 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 
 ## Sensory
 
-### TODO Colour and contrast
+
 
 ### Media
 
-Look at any media on the page. This can include videos, audio tracks or animated gifs.
+Review any audio, playable or moving media on the page. This can include videos, carousels, audio tracks or animated gifs.
 
-|Question|If not|
+|Check|If not|
 |--|--|
 |Is all visual media free from flashing? This includes 3rd party content as it might interfere with the rest of the page.|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>❌ If not, it probably fails [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
 |Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content as it might interfere with the rest of the page.|❌ [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
-|Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content as it might interfere with the rest of the page.|❌ [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
-|If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>If not, it fails ❌ [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
-|If the media is prerecorded, continue testing.|⏹|
+|Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|❌ [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
+|If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>❌ If not, it fails [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
+|If the media is prerecorded, then continue.|⏹|
 |If the media is audio-only and prerecorded, does it have a transcript?|If not, is the media clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media is video-only and prerecorded, does it have a transcript or equivalent audio track?|If not, is the video clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media has synchronised audio and video, continue testing.|⏹|
 |Does the media have accurate captions?|❌ [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|❌ [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
 |Does the media have an audio description?|❌ [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|
-|✅ If all checks pass, the media probably meets the standard.||
+|✅ If all checks pass, the media probably meets the standard.|-|
 
 ### TODO general sensory
+
+### Colour, contrast and sensory checks
+
+|Check|If not|
+|--|--|
+|Can all content be understood without relying on colour alone?|If not, is the contrast ratio between the differences in colour at least 3:1?<br>❌ If not, it fails 1.4.1|
+|Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|❌ 1.3.3|
+|Does small text have a contrast ratio of at least 4.5:1?|❌ 1.4.3 Contrast|
+|Does large text (at least 18pt or 14pt bold) have a contrast ratio of at least 3:1?|❌ 1.4.3 Contrast|
+|Do user interface elements have a contrast ratio of 3:1 against their background?|If not, if the parts with low contrast were removed, would the elements still be understandable?<br>❌ If not, it fails 1.4.11 Non-text contrast|
+|Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|❌ 1.4.13|
+|Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>❌ If not, it fails 2.2.1|
+|If there are images on the page then continue.|-|
+|Do images and symbols have a text alternative?|❌ 1.1.1|
+|Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails 1.4.5|
+|✅ If all checks pass, the page probably uses colour and contrast correctly.|-|
