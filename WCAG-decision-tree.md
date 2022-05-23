@@ -30,8 +30,6 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 
 ## Sensory
 
-
-
 ### Media
 
 Review any audio, playable or moving media on the page. This can include videos, carousels, audio tracks or animated gifs.
@@ -65,4 +63,4 @@ Review any audio, playable or moving media on the page. This can include videos,
 |If there are images on the page then continue.|-|
 |Do images and symbols have a text alternative?|❌ [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
-|✅ If all checks pass, the page probably uses colour and contrast correctly.|-|
+|✅ If all checks pass, the page can probably be understood without relying on particular sensory characteristics.|-|
