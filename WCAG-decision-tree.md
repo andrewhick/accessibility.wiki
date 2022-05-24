@@ -64,3 +64,35 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do images and symbols have a text alternative?|❌ [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
 |✅ If all checks pass, the page can probably be understood without relying on particular sensory characteristics.|-|
+
+## Labels
+
+For all interactive elements:
+
+|Check|If not|
+|--|--|
+|Do visual labels exist?|Labels or instructions|
+|Are the visual labels descriptive?|Headings and labels|
+|Does each include the visual label?|Label in name|
+|Is the purpose of each link understandable from its text or immediate context?|Link Purpose|
+|Is the accessible name, role and value of each element clear when using assistive technology?|Name, role, value|
+|Is each element coded consistently with how it appears visually?|Information and relationships|
+
+## Forms
+
+If there are form controls on the page, such as text fields, buttons, radio buttons and checkboxes:
+
+|Check|If not|
+|--|--|
+|Do form fields have labels or instructions?|Labels or instructions|
+|Does context remain the same when form elements receive keyboard focus?||
+|Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|❌ [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
+|Do they support autocomplete for common input purposes?|Identify input purpose|
+|<h3>Dynamic changes<h3>Can the form change dynamically without the page reloading?|Skip to Errors|
+|Does focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
+|Does focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
+|Are status changes communicated to a screen reader user?|Status messages|
+|<h3>Errors</h3>If there are errors then continue testing.|-|
+|Are errors highlighted using text?|Error identification|
+|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>Error suggestion|
+|Can submissions be undone, confirmed or automatically checked?|Error prevention|
