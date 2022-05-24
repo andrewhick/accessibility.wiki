@@ -1,7 +1,7 @@
 Use this decision tree to help decide which part of the Web Content Accessibility Guidelines (at level A or AA) something fails under.
 
 Whenever the answer is yes, continue to the next table row.
-Whenever the answer is no, if is likely to fail the success criterion marked with a cross (❌). Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
+Whenever the answer is no, if is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
 
 These checks are intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
 
@@ -11,21 +11,25 @@ Our team is in the process of publishing a guide on how to test each criteria in
 
 |Check|If not|
 |--|--|
-|Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|❌ [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
-|Can all functionality be interacted with using a keyboard?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
-|Is the focus state visible?|❌ [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|
-|Is the focus order logical?|❌ [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
-|Does keyboard focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
-|Does keyboard focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
-|Repeat the same steps at 200% zoom, and resizing only the text to 200%.|-|
+|Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
+|Can all functionality be interacted with using a keyboard?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
+|Is the focus state visible?|Fail: [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|
+|Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
+|Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
+|Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
+|The following checks only need to be carried out at 100% zoom|-|
+|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Use a bookmarklet to check for character key shortcuts (TODO add link)|-|
+|Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
+
+|Repeat the Keyboard steps at 200% zoom, and resizing only the text to 200%.|-|
 |Is everything still readable?|❌ [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Repeat the same steps at 400% zoom and small screen (320 x 256)|-|
+|Repeat the Keyboard steps at 400% zoom and small screen (320 x 256)|-|
 |Is everything still readable without horizontal scrolling?|❌ [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Use a bookmarklet to change the text spacing|-|
 |Is text still readable when spaced out?|❌ [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
-|Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 
 ## Sensory
 
