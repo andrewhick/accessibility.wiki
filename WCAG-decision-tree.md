@@ -7,7 +7,7 @@ These checks are intentionally kept simple, and it is often subjective whether a
 
 Our team is in the process of publishing a guide on how to test each criteria in detail. If you have any feedback then please [contact me on Twitter](https://twitter.com/andrew_hick).
 
-## Keyboard and zoom
+## Keyboard
 
 |Check|If not|
 |--|--|
@@ -22,7 +22,11 @@ Our team is in the process of publishing a guide on how to test each criteria in
 |Use a bookmarklet to check for character key shortcuts (TODO add link)|-|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 
-|Repeat the Keyboard steps at 200% zoom, and resizing only the text to 200%.|-|
+## Zoom
+
+|Check|If not|
+|--|--|
+|Repeat the first six Keyboard steps at 200% zoom, and resizing only the text to 200%.|-|
 |Is everything still readable?|❌ [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Repeat the Keyboard steps at 400% zoom and small screen (320 x 256)|-|
