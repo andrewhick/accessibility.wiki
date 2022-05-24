@@ -124,7 +124,7 @@ Compare similar pages across the whole site and check:
 |Any repeated navigational elements laid out in a consistent order across the site?|❌ [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
 |Functionality has consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|❌ [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
 
-## AA compliance
+## Going beyond AA compliance
 
 ✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.1 levels A and AA. This is still however a minimum standard, and aiming for greater compliance will help more people.
 
