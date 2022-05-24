@@ -71,39 +71,26 @@ For all interactive elements:
 
 |Check|If not|
 |--|--|
-|Do visual labels exist?|Labels or instructions|
-|Are the visual labels descriptive?|Headings and labels|
-|Does each include the visual label?|Label in name|
-|Is the purpose of each link understandable from its text or immediate context?|Link Purpose|
-|Is the accessible name, role and value of each element clear when using assistive technology?|Name, role, value|
-|Is each element coded consistently with how it appears visually?|Information and relationships|
+|Do visual labels exist?|❌ [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
+|Are all headings and visual labels descriptive?|❌ [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
+|Does each include the visual label?|❌ [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
+|Is the purpose of each link understandable from its text or immediate context?|❌ [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
+|Is the accessible name, role and value of each element clear when using assistive technology?|❌ [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
+|Is each element (such as links, forms, buttons, headings, lists and tables) coded consistently with how it appears visually?|❌ [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 
 ## Forms
 
 If there are form controls on the page, such as text fields, buttons, radio buttons and checkboxes:
 
-### Form labels and instructions
-
 |Check|If not|
 |--|--|
-|Do form fields have labels or instructions?|Labels or instructions|
+|Do form fields have labels or instructions?|[3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|❌ [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
 |Do they support autocomplete for common input purposes?|Identify input purpose|
-
-### Forms - dynamic changes
-
-If the form can change dynamically without reloading the page then check the following:
-
-|Check|If not|
-|--|--|
 |Does focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
-|Are status changes communicated to a screen reader user?|Status messages|
-
-### Form errors
-
-|Check|If not|
-|--|--|
-|Are errors highlighted using text?|Error identification|
-|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>Error suggestion|
-|Can submissions be undone, confirmed or automatically checked?|Error prevention|
+|If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|❌ [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|
+|If the form can generate errors, continue testing|-|
+|Are errors highlighted using text?|❌ [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
+|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>❌ If not, it fails [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
+|Can submissions be undone, confirmed or automatically checked?|❌ [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
