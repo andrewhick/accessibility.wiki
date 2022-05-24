@@ -25,6 +25,8 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 |Is everything still readable without horizontal scrolling?|❌ [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Is text still readable when spaced out?|❌ [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
+|Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 |If there are forms, go to the Forms section.|-|
 |✅ If all checks pass, the page is probably keyboard accessible and responsive to zoom.||
 
@@ -65,20 +67,30 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
 |✅ If all checks pass, the page can probably be understood without relying on particular sensory characteristics.|-|
 
-## Labels
+## Code
 
-For all interactive elements:
+### Title and language
 
 |Check|If not|
 |--|--|
-|Do visual labels exist?|❌ [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
+|Does the page have a relevant `<title>` tag?|❌ [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)|
+|Does the page have a default language set in the `<html lang>` element?|❌ [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html)|
+|Is each section that is in a different language from the page default marked up with the correct language?|❌ [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html)|
+
+### Labels and assistive technology support
+
+|Check|If not|
+|--|--|
+|Do elements that require user input have visual labels?|❌ [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
 |Are all headings and visual labels descriptive?|❌ [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
-|Does each accessible name include the visual label?|❌ [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
+|Does the accessible name of each UI component include the visual label?|❌ [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
 |Is the purpose of each link understandable from its text or immediate context?|❌ [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
 |Is the accessible name, role and value of each element clear when using assistive technology?|❌ [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
 |Is each element (such as links, forms, buttons, headings, lists and tables) coded consistently with how it appears visually?|❌ [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
+|Is content read out in a logical order when styles are turned off, or when using a screen reader?|❌ [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
+|Does code meet the WCAG standard when run through a validator tool?|❌ [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
-## Forms
+### Forms
 
 If there are form controls on the page, such as text fields, buttons, radio buttons and checkboxes:
 
@@ -94,3 +106,6 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |Are errors highlighted using text?|❌ [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
 |Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>❌ If not, it fails [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|❌ [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
+
+TODO: Mobile and motion
+TODO: Whole site
