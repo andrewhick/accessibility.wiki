@@ -28,7 +28,7 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 |Is text still readable when spaced out?|❌ [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 |If there are forms, go to the Forms section.|-|
-|✅ If all checks pass, the page is probably keyboard accessible and responsive to zoom.||
+|✅ If all checks pass, the page is probably keyboard accessible and responsive to zoom.|-|
 
 ## Sensory
 
@@ -42,10 +42,10 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content as it might interfere with the rest of the page.|❌ [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
 |Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|❌ [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
 |If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>❌ If not, it fails [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
-|If the media is prerecorded, then continue.|-|
+|If the media is prerecorded, then continue.|⏩|
 |If the media is audio-only and prerecorded, does it have a transcript?|If not, is the media clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media is video-only and prerecorded, does it have a transcript or equivalent audio track?|If not, is the video clearly marked as an alternative to text?<br>❌ If not, it fails [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
-|If the media has synchronised audio and video, continue testing.|-|
+|If the media has synchronised audio and video, continue testing.|⏩|
 |Does the media have accurate captions?|❌ [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|❌ [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
 |Does the media have an audio description?|❌ [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|
@@ -62,7 +62,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do user interface elements have a contrast ratio of 3:1 against their background?|If not, if the parts with low contrast were removed, would the elements still be understandable?<br>❌ If not, it fails [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|❌ [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>❌ If not, it fails [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|
-|If there are images on the page then continue.|-|
+|If there are images on the page then continue.|⏩|
 |Do images and symbols have a text alternative?|❌ [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
 |✅ If all checks pass, the page can probably be understood without relying on particular sensory characteristics.|-|
@@ -102,10 +102,26 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |Does focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
 |If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|❌ [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|
-|If the form can generate errors, continue testing|-|
+|If the form can generate errors, continue testing|⏩|
 |Are errors highlighted using text?|❌ [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
 |Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>❌ If not, it fails [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|❌ [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
 
-TODO: Mobile and motion
-TODO: Whole site
+## Mobile and motion
+
+Test the site using a mobile device. Check that:
+
+|Check|If not|
+|--|--|
+|Is each page readable and usable in both portrait and landscape mode?|❌ [1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)|
+|Can functionality be used without relying on motion?|❌ [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)|
+|Can functionality be used without relying on path-based or multi-point gestures?|❌ [2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html)|
+|Can actions be cancelled after touching a button, for example, by dragging away?|❌ [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html)|
+
+## Whole site
+
+Compare similar pages across the whole site and check:
+
+|Is there more than one way to get to pages which aren't part of a linear process (for example, a navigation bar and search functionality)?|[2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)|
+|Any repeated navigational elements laid out in a consistent order across the site?|[3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
+|Functionality has consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|[3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
