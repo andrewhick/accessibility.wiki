@@ -27,8 +27,6 @@ For a more detailed look at testing each success criterion, a guide is in the pr
 |Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
 |Is text still readable when spaced out?|❌ [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
-|If there are forms, go to the Forms section.|-|
-|✅ If all checks pass, the page is probably keyboard accessible and responsive to zoom.|-|
 
 ## Sensory
 
@@ -49,7 +47,6 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Does the media have accurate captions?|❌ [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|❌ [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
 |Does the media have an audio description?|❌ [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|
-|✅ If all checks pass, the media probably meets the standard.|-|
 
 ### Colour, contrast and sensory checks
 
@@ -65,7 +62,6 @@ Review any audio, playable or moving media on the page. This can include videos,
 |If there are images on the page then continue.|⏩|
 |Do images and symbols have a text alternative?|❌ [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>❌ If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
-|✅ If all checks pass, the page can probably be understood without relying on particular sensory characteristics.|-|
 
 ## Code
 
@@ -127,3 +123,12 @@ Compare similar pages across the whole site and check:
 |Is there more than one way to get to pages which aren't part of a linear process (for example, a navigation bar and search functionality)?|❌ [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)|
 |Any repeated navigational elements laid out in a consistent order across the site?|❌ [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
 |Functionality has consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|❌ [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
+
+## AA compliance
+
+✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.1 levels A and AA. This is still however a minimum standard, and aiming for greater compliance will help more people.
+
+Common examples:
+* Avoid using 'Click here' links to pass the AAA guideline [2.4.9 Link purpose (link only)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-link-only.html)
+* Make sure that abbreviations are explained to meet the AAA guideline [3.1.4 Abbreviations](https://www.w3.org/WAI/WCAG21/Understanding/abbreviations.html)
+* Make sure that focus states are clearly visible in order to prepare for the WCAG 2.2 guideline [2.4.11 Focus Appearance](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance-minimum.html)
