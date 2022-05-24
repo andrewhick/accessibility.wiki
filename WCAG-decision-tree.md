@@ -86,7 +86,7 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |--|--|
 |Do form fields have labels or instructions?|❌ [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|❌ [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
-|Do they support autocomplete for common input purposes?|Identify input purpose|
+|Do they support autocomplete for [common input purposes](https://www.w3.org/TR/WCAG21/#input-purposes)?|❌ [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html)|
 |Does focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
 |If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|❌ [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|
