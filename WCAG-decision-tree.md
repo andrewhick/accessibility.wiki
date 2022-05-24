@@ -82,17 +82,28 @@ For all interactive elements:
 
 If there are form controls on the page, such as text fields, buttons, radio buttons and checkboxes:
 
+### Form labels and instructions
+
 |Check|If not|
 |--|--|
 |Do form fields have labels or instructions?|Labels or instructions|
-|Does context remain the same when form elements receive keyboard focus?||
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|❌ [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
 |Do they support autocomplete for common input purposes?|Identify input purpose|
-|<h3>Dynamic changes<h3>Can the form change dynamically without the page reloading?|Skip to Errors|
+
+### Forms - dynamic changes
+
+If the form can change dynamically without reloading the page then check the following:
+
+|Check|If not|
+|--|--|
 |Does focus stay where you expect it to stay when you focus on each element?|❌ [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|❌ [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
 |Are status changes communicated to a screen reader user?|Status messages|
-|<h3>Errors</h3>If there are errors then continue testing.|-|
+
+### Form errors
+
+|Check|If not|
+|--|--|
 |Are errors highlighted using text?|Error identification|
 |Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>Error suggestion|
 |Can submissions be undone, confirmed or automatically checked?|Error prevention|
