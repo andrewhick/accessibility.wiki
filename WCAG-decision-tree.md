@@ -3,16 +3,15 @@ Use this decision tree to help decide which part of the Web Content Accessibilit
 Whenever the answer is yes, continue to the next table row.
 Whenever the answer is no, if might fail the success criterion marked with a cross (❌). However, continue testing if you can, as a serious issue might fail on more than one success criterion.
 
-It is not always clear whether a success criterion fails or not, and can be subjective.
-If unsure, check the linked understanding page for each criterion.
+These checks are intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
 
-For a more detailed look at testing each success criterion, a guide is in the process of being published to help determine whether something passes or fails.
+Our team is in the process of publishing a guide on how to test each criteria in detail. If you have any feedback then please contact me on [Twitter](https://twitter.com/andrew_hick).
 
 ## Keyboard and zoom
 
 |Check|If not|
 |--|--|
-|Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality as it might interfere with the rest of the page.|❌ [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
+|Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|❌ [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
 |Can all functionality be interacted with using a keyboard?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
 |Is the focus state visible?|❌ [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|
 |Is the focus order logical?|❌ [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
@@ -36,8 +35,8 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Is all visual media free from flashing? This includes 3rd party content as it might interfere with the rest of the page.|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>❌ If not, it probably fails [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
-|Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content as it might interfere with the rest of the page.|❌ [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
+|Is all visual media free from flashing? This includes 3rd party content, as it might interfere with the rest of the page.|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>❌ If not, it probably fails [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
+|Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content, as it might interfere with the rest of the page.|❌ [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
 |Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|❌ [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
 |If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>❌ If not, it fails [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
 |If the media is prerecorded, then continue.|⏩|
