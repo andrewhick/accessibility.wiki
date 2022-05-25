@@ -18,22 +18,22 @@ Our team is in the process of publishing a guide on how to test each criteria in
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
 |The following checks only need to be carried out at 100% zoom.|-|
-|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
 |Use a [bookmarklet to check for character key shortcuts](http://3needs.org/en/testing/code/kb-shortcuts.html)|-|
-|Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
+|Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|Fail: [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 
 ## Zoom
 
 |Check|If not|
 |--|--|
 |Repeat the first six Keyboard steps at 200% zoom, and resizing only the text to 200%.|-|
-|Is everything still readable?|❌ [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
-|Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Repeat the Keyboard steps at 400% zoom and small screen (320 x 256)|-|
-|Is everything still readable without horizontal scrolling?|❌ [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
-|Is everything still keyboard accessible?|❌ [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
+|Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
+|Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
+|Repeat the same six Keyboard steps at 400% zoom and small screen (320 x 256)|-|
+|Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
+|Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Use a bookmarklet to change the text spacing|-|
-|Is text still readable when spaced out?|❌ [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
+|Is text still readable when spaced out?|Fail: [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
 
 ## Sensory
 
