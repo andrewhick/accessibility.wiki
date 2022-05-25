@@ -17,9 +17,9 @@ Our team is in the process of publishing a guide on how to test each criteria in
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
-|The following checks only need to be carried out at 100% zoom|-|
+|The following checks only need to be carried out at 100% zoom.|-|
 |Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>❌ If not, it fails [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
-|Use a bookmarklet to check for character key shortcuts (TODO add link)|-|
+|Use a [bookmarklet to check for character key shortcuts](http://3needs.org/en/testing/code/kb-shortcuts.html)|-|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|❌ [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 
 ## Zoom
@@ -91,7 +91,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is the accessible name, role and value of each element clear when using assistive technology?|❌ [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
 |Is each element (such as links, forms, buttons, headings, lists and tables) coded consistently with how it appears visually?|❌ [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|❌ [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-|Does code meet the WCAG standard when run through a validator tool?|❌ [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
+|Does code meet the WCAG standard when run through [validator tools](https://validator.w3.org/nu/about.html#extras)?  Use "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|❌ [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
 ### Forms
 
