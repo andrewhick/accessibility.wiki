@@ -95,7 +95,9 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons, headings, lists and tables) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-|Does code meet the WCAG standard when run through [validator tools (linked)](https://validator.w3.org/nu/about.html#extras)? This means that elements are nested correctly with start and end tags, have no duplicate attributes and that IDs are unique. Check using "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
+||-|
+|Run [the "Check serialized DOM of current page" and "Check for WCAG 2.0 Parsing Compliance" validator tools (linked)](https://validator.w3.org/nu/about.html#extras) on each page.|-|
+|Are elements are nested correctly with start/end tags and no duplicate attributes, and are all IDs on the page unique?|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
 ### Forms
 
