@@ -79,8 +79,8 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Does the page have a relevant `<title>` tag?|Fail: [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)|
-|Does the page have a default language set in the `<html lang>` element?|Fail: [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html)|
+|Does the page have a `<title>` tag which uniquely describes the page's topic or purpose?|Fail: [2.4.2 Page titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html)|
+|Does the page have a default language set using `<html lang>`?|Fail: [3.1.1 Language of page](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html)|
 |Is each section that is in a different language from the page default marked up with the correct language?|Fail: [3.1.2 Language of parts](https://www.w3.org/WAI/WCAG21/Understanding/language-of-parts.html)|
 
 ### Labels and assistive technology support
@@ -89,12 +89,13 @@ Review any audio, playable or moving media on the page. This can include videos,
 |--|--|
 |Do elements that require user input have visual labels?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
 |Are all headings and visual labels descriptive?|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
-|Does the accessible name of each UI component include the visual label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
+|Does the accessible name of each user interface component include the visual label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
-|Is the accessible name, role and value of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
-|Is each element (such as links, forms, buttons, headings, lists and tables) coded consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
+|Is the accessible name, role and value (or state) of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
+|Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
+|Is functionality (such as links, form fields and buttons, headings, lists and tables) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-|Does code meet the WCAG standard when run through [validator tools (linked)](https://validator.w3.org/nu/about.html#extras)?  Use "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
+|Does code meet the WCAG standard when run through [validator tools (linked)](https://validator.w3.org/nu/about.html#extras)? This means that elements are nested correctly with start and end tags, have no duplicate attributes and that IDs are unique. Check using "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
 ### Forms
 
@@ -131,14 +132,9 @@ Compare similar pages across the whole site and check:
 |Check|If not|
 |--|--|
 |Is there more than one way to get to pages which aren't part of a linear process (for example, a navigation bar and search functionality)?|Fail: [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)|
-|Any repeated navigational elements laid out in a consistent order across the site?|Fail: [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
-|Functionality has consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
+|Are any repeated navigational elements laid out in a consistent order across the site?|Fail: [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
+|Does similar functionality have consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
 
-## Going beyond AA compliance
+## AA compliance
 
-✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.1 levels A and AA. This is still however a minimum standard, and aiming for greater compliance will help more people.
-
-Common examples:
-* Avoid using 'Click here' links to pass the AAA guideline [2.4.9 Link purpose (link only)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-link-only.html)
-* Make sure that abbreviations are explained to meet the AAA guideline [3.1.4 Abbreviations](https://www.w3.org/WAI/WCAG21/Understanding/abbreviations.html)
-* Make sure that focus states are clearly visible in order to prepare for the WCAG 2.2 guideline [2.4.11 Focus Appearance](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance-minimum.html)
+✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.1 levels A and AA. This is still however a minimum standard. You should test with people with disabilities to identify other issues, and gain further insight into the accessibility of your site.
