@@ -5,7 +5,7 @@ Whenever the answer is no, if is likely to fail the success criterion in the sam
 
 The wording is intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
 
-It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility.
+It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility coverage.
 
 Our team is in the process of publishing a guide on how to test each criteria in detail. If you have any feedback then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
 
@@ -27,15 +27,15 @@ Our team is in the process of publishing a guide on how to test each criteria in
 
 |Check|If not|
 |--|--|
-|Repeat the Keyboard steps at 200% zoom|-|
+|Repeat the keyboard steps at 200% zoom.|-|
 |Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Repeat the same Keyboard steps at 400% zoom and small screen (320 x 256)|-|
+|Repeat the same keyboard steps at 400% zoom and on a small screen (320×256).|-|
 |Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Reset the page to 100% zoom and use a [bookmarklet to change the text spacing](https://dylanb.github.io/bookmarklets.html).|-|
 |Is text still readable when spaced out?|Fail: [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
-|Use custom browser settings to resize only the text (not the whole page) to 200%. We recommend doing this in Firefox.|-|
+|Use custom browser settings to resize only the text (not the whole page) to 200%. This is easiest in Firefox.|-|
 |Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 
 ## Sensory
