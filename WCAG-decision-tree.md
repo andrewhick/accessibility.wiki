@@ -1,11 +1,13 @@
-Use this decision tree to help decide which part of the Web Content Accessibility Guidelines (at level A or AA) something fails under.
+Use this decision tree to help decide which part of the Web Content Accessibility Guidelines (at level A or AA) something fails under. Choose the relevant sections for the thing you are testing.
 
 Whenever the answer is yes, continue to the next table row.
 Whenever the answer is no, if is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
 
-These checks are intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
+The wording is intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
 
-Our team is in the process of publishing a guide on how to test each criteria in detail. If you have any feedback then please [contact me on Twitter](https://twitter.com/andrew_hick).
+It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility.
+
+Our team is in the process of publishing a guide on how to test each criteria in detail. If you have any feedback then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
 
 ## Keyboard
 
@@ -18,21 +20,23 @@ Our team is in the process of publishing a guide on how to test each criteria in
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
-|Use a [bookmarklet to check for character key shortcuts](http://3needs.org/en/testing/code/kb-shortcuts.html). This only needs to be carried out at 100% zoom.|-|
+|Use a [bookmarklet to check for character key shortcuts (linked)](http://3needs.org/en/testing/code/kb-shortcuts.html). This only needs to be carried out at 100% zoom.|-|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|Fail: [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html)|
 
 ## Zoom
 
 |Check|If not|
 |--|--|
-|Repeat the Keyboard steps at 200% zoom, and resizing only the text to 200%.|-|
+|Repeat the Keyboard steps at 200% zoom|-|
 |Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Repeat the same Keyboard steps at 400% zoom and small screen (320 x 256)|-|
 |Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Use a bookmarklet to change the text spacing|-|
+|Reset the page to 100% zoom and use a [bookmarklet to change the text spacing](https://dylanb.github.io/bookmarklets.html).|-|
 |Is text still readable when spaced out?|Fail: [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
+|Use custom browser settings to resize only the text (not the whole page) to 200%. We recommend doing this in Firefox.|-|
+|Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 
 ## Sensory
 
@@ -45,11 +49,11 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is all visual media free from flashing? This includes 3rd party content, as it might interfere with the rest of the page.|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>If not, fail: [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
 |Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
 |Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
-|If the media is a live video, does it have captions?|If not, does it fall under the UK public sector accessibility regulations?<br>If not, fail: [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html)|
-|If the media is prerecorded, then continue.|-|
+|If the media is a live video, does it have captions?|Fail: [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html). Live captions are not in scope of the UK accessibility regulations.|
+|If the media is prerecorded, then continue.|Otherwise, skip the rest of this section.|
 |If the media is audio-only, does it have a transcript?|If not, is the media clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media is video-only, does it have a transcript or equivalent audio track?|If not, is the video clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
-|If the media has synchronised audio and video, continue testing.|-|
+|If the media has synchronised audio and video, continue testing.|Otherwise, skip the rest of this section.|
 |Does the media have accurate captions?|Fail: [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|Fail: [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
 |Does the media have an audio description?|Fail: [1.2.5 Audio Description (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-prerecorded.html)|
@@ -58,16 +62,16 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Can all content be understood without relying on colour alone?|If not, is the contrast ratio between the differences in colour at least 3:1?<br>Fail: If not, it fails [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)|
+|Can all content be understood without relying on colour alone?|If not, and the contrast ratio between the differences in colour is below 3:1, then it fails [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html).|
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
-|Does small text have a contrast ratio of at least 4.5:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
+|Does small text (below 18pt or 14pt bold) have a contrast ratio of at least 4.5:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
 |Does large text (at least 18pt or 14pt bold) have a contrast ratio of at least 3:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
-|Do user interface elements have a contrast ratio of 3:1 against their background?|If not, if the parts with low contrast were removed, would the elements still be understandable?<br>Fail: If not, it fails [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|
+|Do user interface elements have a contrast ratio of 3:1 against their background?|If not, if the parts with low contrast were removed, would the elements still be understandable?<br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)|
-|Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>Fail: If not, it fails [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|
-|If there are images on the page then continue.|-|
+|Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|
+|If there are images on the page then continue.|Otherwise, skip the rest of this section.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
-|Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>Fail: If not, it fails [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
+|Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
 
 ## Code
 
@@ -90,7 +94,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is the accessible name, role and value of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
 |Is each element (such as links, forms, buttons, headings, lists and tables) coded consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-|Does code meet the WCAG standard when run through [validator tools](https://validator.w3.org/nu/about.html#extras)?  Use "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
+|Does code meet the WCAG standard when run through [validator tools (linked)](https://validator.w3.org/nu/about.html#extras)?  Use "Check serialized DOM of current page" followed by "Check for WCAG 2.0 Parsing Compliance" to only show WCAG failures.|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
 ### Forms
 
@@ -100,13 +104,13 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |--|--|
 |Do form fields have labels or instructions?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
-|Do they support autocomplete for [common input purposes](https://www.w3.org/TR/WCAG21/#input-purposes)?|Fail: [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html)|
+|Do they support autocomplete for [common input purposes (linked)](https://www.w3.org/TR/WCAG21/#input-purposes)?|Fail: [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html)|
 |Does focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
 |If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|Fail: [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|
-|If the form can generate errors, continue testing|-|
+|If the form can generate errors, continue.|Otherwise, skip the rest of this section.|
 |Are errors highlighted using text?|Fail: [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
-|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>Fail: If not, it fails [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
+|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>If not, fail: [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|Fail: [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
 
 ## Mobile and motion
