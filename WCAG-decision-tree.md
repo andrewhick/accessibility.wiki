@@ -93,9 +93,8 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
 |Is the accessible name, role and value (or state) of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
-|Is functionality (such as links, form fields and buttons, headings, lists and tables) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
+|Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-||-|
 |Run the ["Check serialized DOM of current page" and "Check for WCAG 2.0 Parsing Compliance" validator tools (linked)](https://validator.w3.org/nu/about.html#extras) on each page.|-|
 |Based on the outcome of the tools, are elements are nested correctly with start/end tags and no duplicate attributes, and are all IDs on the page unique?|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
