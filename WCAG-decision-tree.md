@@ -88,7 +88,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Check|If not|
 |--|--|
 |Do elements that require user input have visual labels?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html)|
-|Are all headings and visual labels descriptive?|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
+|Are all headings and labels descriptive? (This refers to labels presented to all users, not just labels in HTML.)|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
 |Does the accessible name of each user interface component include the visual label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
 |Is the accessible name, role and value (or state) of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
