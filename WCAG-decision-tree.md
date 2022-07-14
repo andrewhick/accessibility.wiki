@@ -7,7 +7,7 @@ The wording is intentionally kept simple, and it is often subjective whether a s
 
 It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility coverage.
 
-Our team has published a guide on [how to test each WCAG criterion in detail](https://github.com/alphagov/wcag-primer/wiki). If you have any feedback on this decision tree, then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
+**This is not an official guide and a work in progress.** If you have any feedback on this decision tree, then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
 
 ## Keyboard
 
