@@ -1,7 +1,7 @@
 Use this decision tree to help decide which part of the Web Content Accessibility Guidelines (at level A or AA) something fails under. Choose the relevant sections for the thing you are testing.
 
 Whenever the answer is yes, continue to the next table row.
-Whenever the answer is no, if is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
+Whenever the answer is no, it is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
 
 The wording is intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
 
