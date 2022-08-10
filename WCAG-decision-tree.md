@@ -14,7 +14,7 @@ It is also recommended to use an automated tool alongside manual testing, as thi
 |Check|If not|
 |--|--|
 |Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html)|
-|Can repeated navigational elements be bypassed with a skip link?|If not, does the page have a logical heading or landmark structure?<br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
+|Can repeated navigational elements be bypassed with a skip link?|Does the page have a logical heading or landmark structure?<br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
 |Can all functionality be interacted with using a keyboard?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
 |Is the focus state visible?|Fail: [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
@@ -46,13 +46,13 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Is all visual media free from flashing? This includes 3rd party content, as it might interfere with the rest of the page.|If not, are there fewer than three flashes per second, or is the flashing minimal?<br>If not, fail: [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
+|Is all visual media free from flashing? This includes 3rd party content, as it might interfere with the rest of the page.|Are there fewer than three flashes per second, or is the flashing minimal?<br>If not, fail: [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
 |Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [1.4.2 Audio control](https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html)|
 |Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html)|
 |If the media is a live video, does it have captions?|Fail: [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG21/Understanding/captions-live.html). Live captions are not in scope of the UK accessibility regulations.|
 |If the media is prerecorded, then continue.|Otherwise, skip the rest of this table.|
-|If the media is audio-only, does it have a transcript?|If not, is the media clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
-|If the media is video-only, does it have a transcript or equivalent audio track?|If not, is the video clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
+|If the media is audio-only, does it have a transcript?|Is the media clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
+|If the media is video-only, does it have a transcript or equivalent audio track?|Is the video clearly marked as an alternative to text?<br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html)|
 |If the media has synchronised audio and video, continue testing.|Otherwise, skip the rest of this table.|
 |Does the media have accurate captions?|Fail: [1.2.2 Captions (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html)|
 |Does the media have an audio description or an alternative such as a transcript?|Fail: [1.2.3 Audio description or media alternative (prerecorded)](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html)|
@@ -66,7 +66,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
 |Does small text (below 18pt or 14pt bold) have a contrast ratio of at least 4.5:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
 |Does large text (at least 18pt or 14pt bold) have a contrast ratio of at least 3:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
-|Do user interface elements have a contrast ratio of 3:1 against their background?|If not, if the parts with low contrast were removed, would the elements still be understandable?<br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|
+|Do user interface elements have a contrast ratio of 3:1 against their background?|If the parts with low contrast were removed, would the elements still be understandable?<br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
@@ -91,7 +91,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Are all headings and labels descriptive? (This refers to labels presented to all users, not just labels in HTML.)|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html)|
 |Does the accessible name of each user interface component include the visual label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)|
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html)|
-|Is the accessible name, role and value (or state) of each element clear when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
+|Is the accessible name, role and value (or state) of each element clear and correct when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)|
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
@@ -112,7 +112,7 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|Fail: [4.1.3 Status messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)|
 |If the form can generate errors, continue.|Otherwise, skip the rest of this table.|
 |Are errors highlighted using text?|Fail: [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
-|Do the errors include suggestions on how to fix them?|If not, would it be a security risk to provide suggestions?<br>If not, fail: [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
+|Do the errors include suggestions on how to fix them?|Would it be a security risk to provide suggestions?<br>If not, fail: [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|Fail: [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
 
 ## Mobile and motion
