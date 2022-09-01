@@ -1,4 +1,4 @@
-Use this decision tree to help decide which part of the Web Content Accessibility Guidelines (at level A or AA) something fails under. Choose the relevant sections for the thing you are testing.
+Use this decision tree to help decide which criteria of the Web Content Accessibility Guidelines (at level A or AA) something might fail under. Choose the relevant sections for the thing you are testing.
 
 Whenever the answer is yes, continue to the next table row.
 Whenever the answer is no, it is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
@@ -28,15 +28,13 @@ It is also recommended to use an automated tool alongside manual testing, as thi
 |Check|If not|
 |--|--|
 |Repeat the keyboard steps at 200% zoom.|-|
-|Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
+|Is everything still readable?|Reset the page to 100% zoom, and use custom browser settings to resize only the text (not the whole page) to 200%. This is easiest in Firefox. Is everything still readable?<br>If not, fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Repeat the same keyboard steps at 400% zoom and on a small screen (320×256).|-|
 |Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Reset the page to 100% zoom and use a [bookmarklet to change the text spacing](https://dylanb.github.io/bookmarklets.html).|-|
 |Is text still readable when spaced out?|Fail: [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html)|
-|Use custom browser settings to resize only the text (not the whole page) to 200%. This is easiest in Firefox.|-|
-|Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 
 ## Sensory
 
