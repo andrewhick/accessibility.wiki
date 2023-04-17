@@ -4,6 +4,8 @@ A cheat sheet for all main screen readers. VO stands for VoiceOver.
 
 ## Version with symbols
 
+[Key to symbols](#key)
+
 ### General commands
 
 Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
