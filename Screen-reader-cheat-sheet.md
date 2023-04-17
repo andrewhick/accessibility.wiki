@@ -1,4 +1,4 @@
-A cheat sheet for all main screen readers.
+A cheat sheet for all main screen readers. VO stands for VoiceOver.
 
 [Version with symbols](#version-with-symbols) | [Version with words](#version-with-words)
 
@@ -31,9 +31,7 @@ go to bottom | x | x | ⇪ E | ^⌥ fn → | •••• lower half | x
 
 ### Navigate
 
-Narrator will need to be in Scan mode.
-
-Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
+Action | Jaws | NVDA | Narrator (scan mode) | VO Mac | VO iOS | TalkBack
 -- | -- | -- | -- | -- | -- | --
 form element | F | F | F | ^⌥ ⌘ J | •→ | rotor, ↓
 heading | H | H | H | ^⌥ ⌘ H | rotor, ↓ | rotor, ↓
@@ -124,9 +122,7 @@ go to bottom | none | none | caps lock E | control option fn right | four finger
 
 ### Navigate
 
-Narrator will need to be in Scan mode.
-
-Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
+Action | Jaws | NVDA | Narrator (scan mode) | VO Mac | VO iOS | TalkBack
 -- | -- | -- | -- | -- | -- | --
 form element | F | F | F | control option command J | swipe right | rotor, down
 heading | H | H | H | control option command H | rotor, down | rotor, down
