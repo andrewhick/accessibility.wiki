@@ -24,10 +24,10 @@ read all | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↑ | •• •• •�
 read from here | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↓ | •• •• ••
 read next | ↓ | ↓ | ⇪ → | ^⌥ → | •→ | •→
 stop reading | ctrl | ctrl | ctrl | ^ | •• | ••
-scroll | - | - | - | - | •••↓ | ••↓
+scroll | x | x | x | x | •••↓ | ••↓
 search in page | ctrl F | ctrl F | ctrl F | ^⌥ F | x | •←↓
-go to top | - | - | ⇪ B | ^⌥ fn ← | •••• upper half | -
-go to bottom | - | - | ⇪ E | ^⌥ fn → | •••• lower half | -
+go to top | x | x | ⇪ B | ^⌥ fn ← | •••• upper half | x
+go to bottom | x | x | ⇪ E | ^⌥ fn → | •••• lower half | x
 
 ### Navigate
 
@@ -94,7 +94,6 @@ radio: select | ↓, ⎵ | ↓, ⎵ | ↓, ⎵ | x | • • | →, • •
 * ↻ - rotate
 * •• •• •• - example: triple tap with two fingers
 * x - none
-* \- \- not known
 
 ## Version with words
 
@@ -118,10 +117,10 @@ read all | insert down | insert down | caps lock down | control option A | two f
 read from here | insert down | insert down | caps lock down | control option A | two finger swipe down | two finger triple tap
 read next | down | down | caps lock right | control option right | swipe right | swipe right
 stop reading | control | control | control | control | two finger tap | two finger tap
-scroll | - | - | - | - | three finger swipe | two finger swipe
+scroll | none | none | none | none | three finger swipe | two finger swipe
 search in page | control F | control F | control F | control option F | none | swipe left then down
-go to top | - | - | caps lock B | control option fn left | four finger tap in upper half | -
-go to bottom | - | - | caps lock E | control option fn right | four finger tap in lower half | -
+go to top | none | none | caps lock B | control option fn left | four finger tap in upper half | none
+go to bottom | none | none | caps lock E | control option fn right | four finger tap in lower half | none
 
 ### Navigate
 
