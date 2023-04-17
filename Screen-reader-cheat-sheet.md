@@ -2,7 +2,30 @@ A cheat sheet for all main screen readers.
 
 Work in progress. Once the version with symbols is created a version with words will be added.
 
-## Meta commands
+## Symbol version
+
+### Key
+
+* ins = insert
+* ctrl = control (on Windows)
+* num = numpad
+* ⇥ = tab
+* ⇧ = shift
+* ⇪ = caps lock
+* ←→↑↓ = arrow keys
+* ↵ = enter
+* ⎵ = space
+* ⌘ = command on Mac
+* ^ = control on Mac
+* ⌥ = option/alt on Mac
+* • = tap (number of bullets means number of fingers)
+* •↓ = swipe (arrow indicates direction)
+* , = do things separately
+* ↻ = rotate
+* •• •• •• = example: triple tap with two fingers
+* ✘ = not supported
+
+### Meta commands
 
 Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
 -- | -- | -- | -- | -- | -- | --
@@ -20,9 +43,9 @@ scroll |   |   |   |   | •••←→↑↓ | ••←→↑↓
 top |   |   |   | ^⌥ fn ← | •••• upper half |  
 bottom |   |   |   | ^⌥ fn → | •••• lower half |  
 
-## Read
+### Read
 
-## Navigate
+### Navigate
 
-## List things
+### List things
 
