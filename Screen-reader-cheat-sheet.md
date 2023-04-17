@@ -45,7 +45,50 @@ bottom |   |   |   | ^⌥ fn → | •••• lower half |  
 
 ### Read
 
+Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
+-- | -- | -- | -- | -- | -- | --
+read all | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↑ | •• •• ••
+faster/rewind | →/← |   |   |   |   |  
+read from here | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↓ | •• •• ••
+read line | ↓ | ↓ | ctrl ↓ | ^⌥ → | rotor, ↓ | rotor, ↓
+read sentence | alt ↓ | alt ↓ | ✘ | ^⌥ S | ✘ | ✘
+stop reading | ctrl | ctrl |   | ^ | •• | ••
+
 ### Navigate
+
+Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
+-- | -- | -- | -- | -- | -- | --
+heading | H | H | H | ^⌥ ⌘ H | rotor, ↓ | rotor, ↓
+heading level | 1-6 | 1-6 | 1-6 | ✘ | ✘ | ✘
+landmark | R | D | D | ✘ | rotor, ↓ | rotor, ↓
+main | Q | ✘ | ⇪ N | ✘ | ✘ | ←↓
+list | L | L | ✘ | ^⌥ ⌘ X | rotor, ↓ | ✘
+listitem | I | I | ✘ | ✘ | •→ | ✘
+image (graphic) | G | G | ✘ | ^⌥ ⌘ G | rotor, ↓ | ✘
+link | ✘ 😮 | K | K | ^⌥ ⌘ L | rotor, ↓ | rotor, ↓
+unvisited link | U | U | ✘ | ✘ | ✘ | ✘
+visited link | V | V | ✘ | ^⌥ ⌘ V | ✘ | ✘
+table | T | T | T | ^⌥ ⌘ T | rotor, ↓ | ✘
+table cell | ctrl alt ←→↑↓ | ctrl alt ←→↑↓ | ctrl alt ←→↑↓ | ^⌥ ←→↑↓ | •←→↑↓ | •←/→ and explore
+form elements | F | F | F | ^⌥ ⌘ J | •→ | rotor, ↓
+button | B | B | B | ✘ | •→ | ✘
+checkbox | X | X | X | ✘ | rotor, ↓ | ✘
+combo box | C | C | C | ✘ | rotor, ↓ | ✘
+select form element | ⎵/↵ | ⎵ | ⎵ | ^⌥ ↵ | • • | • •
+open combo box | alt ↓ | alt ↓ | alt ↓ | ✘ | • • | • •
+combo box item | ↓ or 1st letter | ↓ or 1st letter | ↓ | ✘ | ↓, • • | explore, • •
+radio button | A | R | R | ✘ | rotor, ↓ | ✘
+select radio | ↓, ⎵ | ↓, ⎵ | ↓, ⎵ | ✘ | • • | →, • •
 
 ### List things
 
+Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
+-- | -- | -- | -- | -- | -- | --
+headings | ins F6 | ins F7 | ⇪ F6 | rotor | ✘ | ✘
+links | ins F7 | ins F7 | ⇪ F7 | rotor, ↓ † | rotor, ↓ | ✘
+landmarks | ins F3 | ins F7 | ⇪ F5 | rotor | ✘ | ✘
+lists | ins ctrl L | ✘ | ✘ | ✘ | ✘ | ✘
+images | ins ctrl G | ✘ | ✘ | rotor, ↓ † | ✘ | ✘
+tables | ins F3 | ✘ | ✘ | rotor, ↓ † | ✘ | ✘
+forms | ins F5 | ins F7 | ⇪ F5/6/7, scoping list | ✘ | ✘ | ✘
+everything |   |   |   |   | •• •• •• |  
