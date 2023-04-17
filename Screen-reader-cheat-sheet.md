@@ -1,30 +1,8 @@
 A cheat sheet for all main screen readers.
 
-Work in progress. Once the version with symbols is created a version with words will be added.
+[Version with symbols](#version-with-symbols) | [Version with words](#version-with-words)
 
 ## Version with symbols
-
-### Key
-
-* ins - insert
-* ctrl - control (on Windows)
-* num - numpad
-* ⇥ - tab
-* ⇧ - shift
-* ⇪ - caps lock
-* →←↓↑ - arrow keys
-* ↵ - enter
-* ⎵ - space
-* ⌘ - command on Mac
-* ^ - control on Mac
-* ⌥ - option/alt on Mac
-* • - tap (number of bullets means number of fingers)
-* •↓ - swipe (arrow indicates direction)
-* , - do things separately
-* ↻ - rotate
-* •• •• •• - example: triple tap with two fingers
-* x - not supported
-* - - not known
 
 ### General commands
 
@@ -46,7 +24,7 @@ read all | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↑ | •• •• •�
 read from here | ins ↓ | ins ↓ | ⇪ ↓ | ^⌥ A | ••↓ | •• •• ••
 read next | ↓ | ↓ | ⇪ → | ^⌥ → | •→ | •→
 stop reading | ctrl | ctrl | ctrl | ^ | •• | ••
-scroll | - | - | - | - | •••→←↓↑ | ••→←↓↑
+scroll | - | - | - | - | •••↓ | ••↓
 search in page | ctrl F | ctrl F | ctrl F | ^⌥ F | x | •←↓
 go to top | - | - | ⇪ B | ^⌥ fn ← | •••• upper half | -
 go to bottom | - | - | ⇪ E | ^⌥ fn → | •••• lower half | -
@@ -69,7 +47,7 @@ link: visited | V | V | x | ^⌥ ⌘ V | x | x
 list | L | L | x | ^⌥ ⌘ X | rotor, ↓ | x
 list item | I | I | x | x | •→ | x
 table | T | T | T | ^⌥ ⌘ T | rotor, ↓ | x
-table cell | ctrl alt →←↓↑ | ctrl alt →←↓↑ | ctrl alt →←↓↑ | ^⌥ →←↓↑ | •→←↓↑ | •←/→ and explore
+table cell | ctrl alt → | ctrl alt → | ctrl alt → | ^⌥ → | •→ | •→ and explore
 
 ### List things
 
@@ -95,6 +73,28 @@ combo box: item | ↓ or 1st letter | ↓ or 1st letter | ↓ | x | ↓, • •
 combo box: open | alt ↓ | alt ↓ | alt ↓ | x | • • | • •
 radio | A | R | R | x | rotor, ↓ | x
 radio: select | ↓, ⎵ | ↓, ⎵ | ↓, ⎵ | x | • • | →, • •
+
+### Key
+
+* ins - insert
+* ctrl - control (on Windows)
+* num - numpad
+* ⇥ - tab
+* ⇧ - shift
+* ⇪ - caps lock
+* →←↓↑ - arrow keys
+* ↵ - enter
+* ⎵ - space
+* ⌘ - command on Mac
+* ^ - control on Mac
+* ⌥ - option/alt on Mac
+* • - tap (number of bullets means number of fingers)
+* •↓ - swipe (arrow indicates direction)
+* , - do things separately
+* ↻ - rotate
+* •• •• •• - example: triple tap with two fingers
+* x - none
+* \- \- not known
 
 ## Version with words
 
