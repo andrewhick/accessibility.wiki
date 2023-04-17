@@ -47,7 +47,7 @@ link: visited | V | V | x | ^⌥ ⌘ V | x | x
 list | L | L | x | ^⌥ ⌘ X | rotor | x
 list item | I | I | x | x | •→ | x
 table | T | T | T | ^⌥ ⌘ T | rotor | x
-table cell | ctrl alt → | ctrl alt → | ctrl alt → | ^⌥ → | •→ | •→ and explore
+table cell | ctrl alt → | ctrl alt → | ctrl alt → | ^⌥ → | •→ | •→ or explore
 
 ### List things
 
@@ -99,7 +99,7 @@ radio: select | ↓, ⎵ | ↓, ⎵ | ↓, ⎵ | x | • • | →, • •
 
 Where buttons are listed next to each other, press them together, unless separated by a comma.
 
-VoiceOver uses standard modifier keys, control (^) and option (⌥). These can be locked by pressing control option semicolon.
+VoiceOver uses standard modifier keys, control (^) and option (⌥). These can be locked on by pressing control option semicolon.
 
 ### General commands
 
@@ -130,7 +130,7 @@ go to bottom | none | none | caps lock E | control option fn right | four finger
 
 Action | Jaws | NVDA | Narrator (scan mode) | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
-form element | F | F | F | control option command J | use rotor | use rotor
+form element | F | F | F | control option command J | swipe right or use rotor | use rotor
 heading | H | H | H | control option command H | use rotor | use rotor
 heading level | 1-6 | 1-6 | 1-6 | none | none | none
 image (graphic) | G | G | none | control option command G | use rotor | none
@@ -142,13 +142,13 @@ link: visited | V | V | none | control option command V | none | none
 list | L | L | none | control option command X | use rotor | none
 list item | I | I | none | none | swipe right | none
 table | T | T | T | control option command T | use rotor | none
-table cell | control alt arrows | control alt arrows | control alt arrows | control option arrows | swipe | swipe left/right and explore
+table cell | control alt arrow | control alt arrow | control alt arrow | control option arrow | swipe | swipe left/right or explore
 
 ### List things
 
 Action | Jaws | NVDA | Narrator | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
-form elements | insert F5 | insert F7 | caps lock F5/6/7, scoping list | none | none | none
+form elements | insert F5 | insert F7 | caps lock F5, scoping list | none | none | none
 headings | insert F6 | insert F7 | caps lock F6 | use rotor | none | none
 images (graphics) | insert control G | none | none | use rotor | none | none
 landmarks | insert F3 | insert F7 | caps lock F5 | use rotor | none | none
@@ -160,7 +160,7 @@ tables | insert F3 | none | none | use rotor | none | none
 
 Action | Jaws | NVDA | Narrator | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
-all | F | F | F | control option command J | swipe right | use rotor
+all | F | F | F | control option command J | swipe right or use rotor | use rotor
 button | B | B | B | none | swipe right | none
 checkbox | X | X | X | none | use rotor | none
 combo box | C | C | C | none | use rotor | none
