@@ -53,6 +53,8 @@ go to bottom | - | - | ⇪ E | ^⌥ fn → | •••• lower half | -
 
 ### Navigate
 
+Narrator will need to be in Scan mode.
+
 Action | Jaws | NVDA | Narrator | VO Mac | VO iOS | TalkBack
 -- | -- | -- | -- | -- | -- | --
 form element | F | F | F | ^⌥ ⌘ J | •→ | rotor, ↓
@@ -61,7 +63,7 @@ heading level | 1-6 | 1-6 | 1-6 | x | x | x
 image (graphic) | G | G | x | ^⌥ ⌘ G | rotor, ↓ | x
 landmark | R | D | D | x | rotor, ↓ | rotor, ↓
 landmark: main | Q | x | ⇪ N | x | x | ←↓
-link | x 😮 | K | K | ^⌥ ⌘ L | rotor, ↓ | rotor, ↓
+link | x | K | K | ^⌥ ⌘ L | rotor, ↓ | rotor, ↓
 link: unvisited | U | U | x | x | x | x
 link: visited | V | V | x | ^⌥ ⌘ V | x | x
 list | L | L | x | ^⌥ ⌘ X | rotor, ↓ | x
