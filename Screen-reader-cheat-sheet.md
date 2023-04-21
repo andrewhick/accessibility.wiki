@@ -60,7 +60,7 @@ form elements | insert F5 | insert F7 | caps lock F5, scoping list | none | none
 headings | insert F6 | insert F7 | caps lock F6 | use rotor | none | none
 images (graphics) | insert control G | none | none | use rotor | none | none
 landmarks | insert F3 | insert F7 | caps lock F5 | use rotor | none | none
-links | insert F7 | insert F7 | caps lock F7 | use rotor | use rotor | none
+links | insert F7 | insert F7 | caps lock F7 | use rotor | none | none
 lists | insert control L | none | none | none | none | none
 tables | insert F3 | none | none | use rotor | none | none
 
