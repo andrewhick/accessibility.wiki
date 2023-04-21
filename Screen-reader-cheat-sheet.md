@@ -2,7 +2,12 @@ A cheat sheet for all main screen readers.
 
 Where buttons are listed next to each other, press them together, unless separated by a comma.
 
-VO stands for VoiceOver. VoiceOver uses standard modifier keys, control (^) and option (⌥). These can be locked on by pressing control option semicolon.
+These tables show the options to navigate forwards through a document. To navigate backwards
+
+* on a mobile: swipe in the opposite direction
+* on a desktop: depending on the action, press the opposite arrow key or hold down shift (for example, shift tab or shift H)
+
+VoiceOver uses standard modifier keys for many things, control (^) and option (⌥). These can be locked on by pressing control option semicolon.
 
 ## General commands
 
