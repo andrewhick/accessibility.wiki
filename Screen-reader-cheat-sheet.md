@@ -7,26 +7,26 @@ These tables show the options to navigate forwards through a document. To naviga
 * on a mobile: swipe in the opposite direction
 * on a desktop: depending on the action, press the opposite arrow key or hold down shift (for example, shift tab or shift H)
 
-VoiceOver uses standard modifier keys for many things, control (^) and option (⌥). These can be locked on by pressing control option semicolon.
-
 ## General commands
 
 Action | Jaws | NVDA | Narrator | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
 turn on | start, “jaws”, enter | control alt N | windows control enter | command F5 | triple press home/side | hold volume keys
-turn off | insert F4 | insert Q | windows control enter | command F5 | triple press home/side | hold volume keys
+turn off | insert F4 | insert Q | caps lock escape | command F5 | triple press home/side | hold volume keys
 use rotor | none | none | caps lock page up/down | control option U, left/right | two finger rotate | swipe down then up
 next item | down | down | caps lock right | control option right | swipe right | swipe right
 next focusable item | tab | tab | tab | tab | use rotor | use rotor
-activate | enter / space | enter / space | enter / space | control option space | double tap | double tap
+activate | enter / space | enter / space | caps lock enter / space | control option space | double tap | double tap
 switch mode | enter in form. To exit: numpad + | insert space | caps lock space | none | none | none
+menu | insert J, U, E | insert control G | windows control N | control option F8 | two finger quadruple tap | swipe down then right | 
+lock modifier key | none | none | caps lock Z | control option semicolon | none | none
 
 ## Read
 
 Action | Jaws | NVDA | Narrator | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
 read all | insert down | insert down | caps lock down | control option A | two finger swipe up | two finger triple tap
-read from here | insert down | insert down | caps lock down | control option A | two finger swipe down | two finger triple tap
+read from here | insert down | insert down | caps lock R | control option A | two finger swipe down | two finger triple tap
 read next | down | down | caps lock right | control option right | swipe right | swipe right
 stop reading | control | control | control | control | two finger tap | two finger tap
 scroll | none | none | none | none | three finger swipe | two finger swipe
