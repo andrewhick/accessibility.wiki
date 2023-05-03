@@ -25,7 +25,7 @@ lock modifier key | none | none | caps lock Z | control option semicolon | none 
 
 Action | Jaws | NVDA | Narrator | Mac VoiceOver | iOS VoiceOver | TalkBack
 -- | -- | -- | -- | -- | -- | --
-read all | insert down | insert down | caps lock down | control option A | two finger swipe up | two finger triple tap
+read all | insert down | insert down | caps lock down | control option A | two finger swipe up | use menu
 read from here | insert down | insert down | caps lock R | control option A | two finger swipe down | two finger triple tap
 read next | down | down | caps lock right | control option right | swipe right | swipe right
 stop reading | control | control | control | control | two finger tap | two finger tap
