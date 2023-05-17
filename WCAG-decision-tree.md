@@ -68,7 +68,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)|
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
-|Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)|
+|Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html).<br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
 
 ## Code
