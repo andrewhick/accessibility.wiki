@@ -2,7 +2,7 @@ This is an unofficial test checklist for accessibility audits for [Web Content A
 
 If you're trying to decide which criterion something should fail on then you can also try the [WCAG decision tree](./WCAG-decision-tree).
 
-Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in practical test order, covering only WCAG levels A and AA, and linking back to each WCAG page.
+This is just one way to test WCAG - different groupings work for different people. Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in a practical test order, focussing on WCAG levels A and AA, and linking back to each WCAG page.
 
 Please provide feedback via GitHub or [Twitter](https://twitter.com/andrew_hick).
 
