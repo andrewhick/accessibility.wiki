@@ -17,6 +17,7 @@ It is also recommended to use an automated tool alongside manual testing, as thi
 |Can repeated navigational elements be bypassed with a skip link?|Does the page have a logical heading or landmark structure?<br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)|
 |Can all functionality be interacted with using a keyboard?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html)|
 |Is the focus state visible?|Fail: [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)|
+|Are all components at least partially visible when they receive keyboard focus?|Fail: [2.4.11 Focus not obscured (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html)|
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html)|
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)|
@@ -70,6 +71,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html).<br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
+|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? One way to check this is with a [24 x 24 pixel cursor bookmarklet](https://adrianroselli.com/2022/05/24x24-pixel-cursor-bookmarklet.html).|[2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 
 ## Code
 
@@ -93,8 +95,8 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence.html)|
-|Run the ["Check serialized DOM of current page" and "Check for WCAG 2.0 Parsing Compliance" validator tools (linked)](https://validator.w3.org/nu/about.html#extras) on each page.|-|
-|Based on the outcome of the tools, are elements are nested correctly with start/end tags and no duplicate attributes, and are all IDs on the page unique?|Fail: [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
+|If testing for WCAG 2.1 or earlier, run the ["Check serialized DOM of current page" and "Check for WCAG 2.0 Parsing Compliance" validator tools (linked)](https://validator.w3.org/nu/about.html#extras) on each page.|-|
+|Based on the outcome of the tools, are elements are nested correctly with start/end tags and no duplicate attributes, and are all IDs on the page unique?|Fail: [4.1.1 Parsing (to be deprecated in WCAG 2.2)](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html)|
 
 ### Forms
 
@@ -122,6 +124,7 @@ Test the site using a mobile device. Check that:
 |Is each page readable and usable in both portrait and landscape mode?|Fail: [1.3.4 Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)|
 |Can functionality be used without relying on motion?|Fail: [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)|
 |Can functionality be used without relying on path-based or multi-point gestures?|Fail: [2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html)|
+|Can functionality be used without relying on dragging?|Fail: [2.5.7 Dragging movements (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements)|
 |Can actions be cancelled after touching a button, for example, by dragging away?|Fail: [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html)|
 
 ## Whole site
