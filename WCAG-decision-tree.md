@@ -61,7 +61,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Can all content be understood without relying on colour alone?|If not, and the contrast ratio between the differences in colour is below 3:1, then it fails [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html).|
+|Can all visual information be understood without relying on colour alone?|If not, and the contrast ratio between the differences in colour is below 3:1, then it fails [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html).|
 |Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics.html)|
 |Does small text (below 18pt or 14pt bold) have a contrast ratio of at least 4.5:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
 |Does large text (at least 18pt or 14pt bold) have a contrast ratio of at least 3:1?|Fail: [1.4.3 Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)|
