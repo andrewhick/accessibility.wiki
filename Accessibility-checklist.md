@@ -27,6 +27,7 @@ Tab through each page and spot-check interactive components. Check that:
 * [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html): "Skip to main content" links work. Alternatively, the main heading or landmark is correctly identified.
 * [2.4.3 Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html): Keyboard focus order is logical. It doesn't have to exactly match the visual order but must not be confusing.
 * [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html): Keyboard focus is always visible.
+* [2.4.11 Focus not obscured (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html): Components are not entirely hidden when they receive keyboard focus
 * [3.2.1 On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html): There is no change of context when focussing on an element.
 * [3.2.2 On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html): There is no change of context when interacting with a component, unless there is a warning. This test doesn't apply to links and buttons.
 
