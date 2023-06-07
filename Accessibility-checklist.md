@@ -76,7 +76,7 @@ The following checks help avoid content relying on particular sensory characteri
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
 
-## 4. Screen reader
+## 4. Screen reader and forms
 
 Use a screen reader such as [NVDA](https://www.nvaccess.org/) or [VoiceOver](https://www.apple.com/accessibility/) to interact with the page. NVDA is free (donations requested) for Windows. VoiceOver is built into Apple devices.
 
@@ -100,6 +100,7 @@ Fill in forms through the site and generating errors throughout - for example by
 * [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html): Forms come with instructions.
 * [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html): Errors come with suggestions on how to fix, unless it's a security risk to do so.
 * [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html): When submitting legal or financial data, the user has a chance to either undo it, confirm it or have their data checked automatically.
+* [3.3.7 Redundant entry (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry): Users do not need to re-enter the same information within the same process, unless it's essential.
 
 ## 5. Tools
 
