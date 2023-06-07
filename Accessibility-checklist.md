@@ -11,7 +11,7 @@ Please provide feedback via GitHub or [Twitter](https://twitter.com/andrew_hick)
 1. **Keyboard and zoom**: Tab through the page and see how it behaves at different zoom levels.
 2. **Automated check**: Use an automated checker to pick up automatically-detectable issues.
 3. **Sensory**: Check that things don't rely on using a particular sensory characteristic (such as audio or colour), and are not distracting.
-4. **Screen reader**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
+4. **Screen reader and forms**: Detect and interact with elements such as headings, links, form controls and tables, using a screen reader.
 5. **Tools**: Use the web inspector and tools to test specific criteria such as language, text spacing and keyboard shortcuts.
 6. **Mobile and motion**: Use a mobile device to test orientation and any gesture-dependent functionality.
 7. **Whole site**: Look for consistent navigation and element names across the site.
