@@ -75,6 +75,7 @@ The following checks help avoid content relying on particular sensory characteri
 * [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, can be turned off, extended (with warning) or adjusted beforehand.
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
+* [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html): Interactive elements (such as links and buttons), plus their spacing, must be at least 24 pixels across.
 
 ## 4. Screen reader
 
@@ -133,6 +134,7 @@ Test the site using a mobile device. Check that:
 * [2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG21/Understanding/pointer-gestures.html): Functionality does not rely on multipoint or path-based gestures.
 * [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG21/Understanding/pointer-cancellation.html): Actions are not triggered by the "down" event and can be cancelled, for example by moving away after pressing a button.
 * [2.5.4 Motion actuation](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html): Functionality does not rely on motion.
+* [2.5.7 Dragging movements (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements): Functionality does not rely on dragging.
 
 ## 7. Whole site
 
