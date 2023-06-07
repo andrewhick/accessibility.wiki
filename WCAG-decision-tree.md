@@ -136,7 +136,9 @@ Compare similar pages across the whole site and check:
 |Is there more than one way to get to pages which aren't part of a linear process (for example, a navigation bar and search functionality)?|Fail: [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)|
 |Are any repeated navigational elements laid out in a consistent order across the site?|Fail: [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)|
 |Does similar functionality have consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html)|
+|Do any help mechanisms appear in the same relative order on each page?|Fail: [3.2.6 Consistent help (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help)|
+|When logging in, is this possible without needing to remember or transcribe information, or solve a puzzle?|Fail: [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication)|
 
 ## AA compliance
 
-✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.1 levels A and AA. This is still however a minimum standard. You should test with people with disabilities to identify other issues, and gain further insight into the accessibility of your site.
+✅ If all of the checks pass then the page is probably accessible to most users up to WCAG 2.2 levels A and AA. This is still however a minimum standard. You should test with people with disabilities to identify other issues, and gain further insight into the accessibility of your site.
