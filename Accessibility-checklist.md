@@ -75,7 +75,6 @@ The following checks help avoid content relying on particular sensory characteri
 * [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html): Meaningful content does not have a time limit under 20 hours, unless it's essential, can be turned off, extended (with warning) or adjusted beforehand.
 * [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html):	Any moving content can be paused if it moves for longer than 5 seconds.
 * [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html) Media does not flash more than 3 times per second, unless the flash is below a given threshold.
-* [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html): Interactive elements (such as links and buttons), plus their spacing, must be at least 24 pixels across.
 
 ## 4. Screen reader
 
@@ -124,6 +123,7 @@ Bookmarklets allow you to run a script on your page to test against specific cri
 
 * [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
+* [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html): Interactive elements (such as links and buttons), plus their spacing, are at least 24 pixels across. One way to check this is with a [24 x 24 pixel cursor bookmarklet](https://adrianroselli.com/2022/05/24x24-pixel-cursor-bookmarklet.html).
 * [4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using [validator tools](https://validator.w3.org/nu/about.html#extras).
 
 ## 6. Mobile and motion
@@ -141,6 +141,7 @@ Test the site using a mobile device. Check that:
 * [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html): There is more than one way to navigate the site - for example, links and search.
 * [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html): Navigation is laid out in a consistent order across the site.
 * [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG21/Understanding/consistent-identification.html): Functionality has consistent accessible names across the site. The previous screen reader tests should provide an idea of this.
+* [3.2.6 Consistent help (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help): If help mechanisms exist, they appear in the same relative place on each page.
 
 ## Other checklists
 
