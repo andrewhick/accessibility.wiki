@@ -7,7 +7,7 @@ The wording is intentionally kept simple, and it is often subjective whether a s
 
 It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility coverage.
 
-**This is not an official guide and a work in progress.** If you have any feedback on this decision tree, then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
+**This is not an official guide.** If you have any feedback on this decision tree, then please [contact me on Twitter (link)](https://twitter.com/andrew_hick).
 
 ## Keyboard
 
@@ -29,7 +29,7 @@ It is also recommended to use an automated tool alongside manual testing, as thi
 |Check|If not|
 |--|--|
 |Repeat the keyboard steps at 200% zoom.|-|
-|Is everything still readable?|Reset the page to 100% zoom, and use custom browser settings to resize only the text (not the whole page) to 200%. This is easiest in Firefox. Is everything still readable?<br>If not, fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
+|Is everything still readable?|Fail: [1.4.4 Resize text](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
 |Repeat the same keyboard steps at 400% zoom and on a small screen (320×256).|-|
 |Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html)|
@@ -71,7 +71,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html).<br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)|
-|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? One way to check this is with a [24 x 24 pixel cursor bookmarklet](https://adrianroselli.com/2022/05/24x24-pixel-cursor-bookmarklet.html).|[2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
+|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? One way to check this is with a [24 x 24 pixel cursor bookmarklet](https://adrianroselli.com/2022/05/24x24-pixel-cursor-bookmarklet.html).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 
 ## Code
 
@@ -114,6 +114,7 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |Are errors highlighted using text?|Fail: [3.3.1 Error identification](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)|
 |Do the errors include suggestions on how to fix them?|Would it be a security risk to provide suggestions?<br>If not, fail: [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|Fail: [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG21/Understanding/error-prevention-legal-financial-data.html)|
+|When information needs to be re-entered in a form, is that information either auto-populated or selectable from a list?|Fail: [3.3.7 Redundant entry (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry)|
 
 ## Mobile and motion
 
