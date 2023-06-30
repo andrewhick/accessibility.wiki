@@ -38,5 +38,5 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 |-----------------|--------------------|-------|
 |[1.1.1 Non-text content](#)|Different|Use a screen reader.|
 |[1.2.2 Captions (prerecorded)](#)|None|n/a|
-|[2.1.1 Keyboard](#)|Partially|Use an external keyboard.|
+|[2.1.1 Keyboard](#)|Partial|Use an external keyboard.|
 |[4.1.2 Name, role, value](#)|Different|Use a screen reader.|
