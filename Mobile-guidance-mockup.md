@@ -4,17 +4,39 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 
 ## Option A: bullets with more than one link
 
-* [1.1.1 Non-text content](/): Use a screen reader. See [mobile app testing for non-text content](#)
-* [2.1.1 Keyboard](/): Use an external keyboard
-* [1.2.2 Captions](/) (prerecorded): No difference
+* [1.1.1 Non-text content](#): Use a screen reader. See [mobile app testing for non-text content](#)
+* [2.1.1 Keyboard](#): Use an external keyboard
+* [1.2.2 Captions (prerecorded)](#): No difference
+* [4.1.2 Name, role, value](#): Use a screen reader. See [mobile app testing for name, role, value](#)
 
 ## Option B: simpler bullets
 
-* 1.1.1 Non-text content: Use a screen reader. More info on page.
-* 2.1.1 Keyboard: Use an external keyboard
-* 1.2.2 Captions (prerecorded): No difference
+* [1.1.1 Non-text content](#): Use a screen reader. More info on page.
+* [1.2.2 Captions (prerecorded)](#): No difference
+* [2.1.1 Keyboard](#): Use an external keyboard
+* [4.1.2 Name, role, value](#): Use a screen reader. More info on page.
 
-## Option C: table highlighting the differences
+## Option C: Bullets showing same or different only
 
-## Option D: table with summary text
+* [1.1.1 Non-text content](#): Different - see page.
+* [1.2.2 Captions (prerecorded)](#): No difference.
+* [2.1.1 Keyboard](#): Partially different - see page.
+* [4.1.2 Name, role, value](#): Different - see page.
 
+## Option D: table highlighting the differences only
+
+|Success criterion|Difference from web?|
+|-----------------|--------------------|
+|[1.1.1 Non-text content](#)|Different|
+|[1.2.2 Captions (prerecorded)](#)|None|
+|[2.1.1 Keyboard](#)|Partial|
+|[4.1.2 Name, role, value](#)|Different|
+
+## Option E: table with difference and summary text
+
+|Success criterion|Difference from web?|Summary|
+|-----------------|--------------------|-------|
+|[1.1.1 Non-text content](#)|Different|Use a screen reader.|
+|[1.2.2 Captions (prerecorded)](#)|None|n/a|
+|[2.1.1 Keyboard](#)|Partially|Use an external keyboard.|
+|[4.1.2 Name, role, value](#)|Different|Use a screen reader.|
