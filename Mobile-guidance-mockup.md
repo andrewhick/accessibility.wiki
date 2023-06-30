@@ -5,8 +5,8 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 ## Option A: bullets with more than one link
 
 * [1.1.1 Non-text content](#): Use a screen reader. See [mobile app testing for non-text content](#)
-* [2.1.1 Keyboard](#): Use an external keyboard.
 * [1.2.2 Captions (prerecorded)](#): No difference.
+* [2.1.1 Keyboard](#): Use an external keyboard.
 * [4.1.2 Name, role, value](#): Use a screen reader. See [mobile app testing for name, role, value](#)
 
 ## Option B: simpler bullets
