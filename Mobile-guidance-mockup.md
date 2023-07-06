@@ -34,9 +34,9 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 
 ## Option E: table with difference and summary text
 
-|Success criterion|Difference from web?|Summary|
-|-----------------|--------------------|-------|
-|[1.1.1 Non-text content](#)|Different|Use a screen reader.|
-|[1.2.2 Captions (prerecorded)](#)|None|n/a|
-|[2.1.1 Keyboard](#)|Partial|Use an external keyboard.|
-|[4.1.2 Name, role, value](#)|Different|Use a screen reader.|
+|Success criterion|||Difference from web?|Summary|
+|-----------------|---|--------------------|-------|
+|[1.1.1 Non-text content](#)|||Different|Use a screen reader.|
+|[1.2.2 Captions (prerecorded)](#)|||None|n/a|
+|[2.1.1 Keyboard](#)|||Partial|Use an external keyboard.|
+|[4.1.2 Name, role, value](#)|||Different|Use a screen reader.|
