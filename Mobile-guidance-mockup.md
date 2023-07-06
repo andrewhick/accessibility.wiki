@@ -34,9 +34,26 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 
 ## Option E: table with difference and summary text
 
-|Success criterion|||Difference from web?|Summary|
-|-----------------|---|--------------------|-------|
-|[1.1.1 Non-text content](#)|||Different|Use a screen reader.|
-|[1.2.2 Captions (prerecorded)](#)|||None|n/a|
-|[2.1.1 Keyboard](#)|||Partial|Use an external keyboard.|
-|[4.1.2 Name, role, value](#)|||Different|Use a screen reader.|
+|Success criterion|Difference from web?|Summary|
+|-----------------|--------------------|-------|
+|[1.1.1 Non-text content](#)|Different|Use a screen reader.|
+|[1.2.2 Captions (prerecorded)](#)|None|n/a|
+|[2.1.1 Keyboard](#)|Partial|Use an external keyboard.|
+|[4.1.2 Name, role, value](#)|Different|Use a screen reader.|
+
+Version with HTML and header rows:
+
+<table>
+<tbody>
+<tr>
+  <th scope="col">**Success criterion**</th>
+  <th scope="col">**Difference from web?**</th>
+  <th scope="col">**Summary**</th>
+</tr>
+<tr>
+  <th scope="row">1.1.1</th>
+  <td>Different</td>
+  <td>Use a screen reader.</td>
+</tr>
+</tbody>
+</table>
