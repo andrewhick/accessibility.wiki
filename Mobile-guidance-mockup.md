@@ -43,6 +43,9 @@ This page shows mockups of how our draft mobile guidance might look. Each option
 
 Version with HTML and header rows:
 
+<style>
+  th {text-align: left;}
+</style>
 <table>
 <tbody>
 <tr>
