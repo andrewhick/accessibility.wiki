@@ -46,12 +46,27 @@ Version with HTML and header rows:
 <table>
 <tbody>
 <tr>
-  <th scope="col">**Success criterion**</th>
-  <th scope="col">**Difference from web?**</th>
-  <th scope="col">**Summary**</th>
+  <th scope="col">Success criterion</th>
+  <th scope="col">Difference from web?</th>
+  <th scope="col">Summary</th>
 </tr>
 <tr>
-  <th scope="row">1.1.1</th>
+  <th scope="row"><a href="#">1.1.1 Non-text content</a></th>
+  <td>Different</td>
+  <td>Use a screen reader.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="#">1.2.2 Captions (prerecorded)</a></th>
+  <td>None</td>
+  <td>n/a</td>
+</tr>
+<tr>
+  <th scope="row"><a href="#">2.1.1 Keyboard</a></th>
+  <td>Partial</td>
+  <td>Use an external keyboard.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="#">4.1.2 Name, role, value</a></th>
   <td>Different</td>
   <td>Use a screen reader.</td>
 </tr>
