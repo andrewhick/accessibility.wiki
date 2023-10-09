@@ -143,7 +143,7 @@ Test the site using a mobile device. Check that:
 * [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html): Navigation is laid out in a consistent order across the site.
 * [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html): Functionality has consistent accessible names across the site. The previous screen reader tests should provide an idea of this.
 * [3.2.6 Consistent help (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help): If help mechanisms exist, they appear in the same relative place on each page.
-* [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication): Logging in does not rely on a cognitive test, such as remembering or transcribing information, or solving a puzzle.
+* [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html): Logging in does not rely on a cognitive test, such as remembering or transcribing information, or solving a puzzle.
 
 ## Other checklists
 
