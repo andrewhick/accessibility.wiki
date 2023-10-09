@@ -1,4 +1,4 @@
-This is an unofficial test checklist for accessibility audits for [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/) version 2.2 at levels A and AA. The changes in version 2.2 are highlighted and may change before WCAG 2.2 is published.
+This is an unofficial test checklist for accessibility audits for [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/) version 2.2 at levels A and AA. The changes for version 2.2 are highlighted.
 
 If you're trying to decide which criterion something should fail on then you can also try the [WCAG decision tree](./WCAG-decision-tree).
 
@@ -125,7 +125,7 @@ Bookmarklets allow you to run a script on your page to test against specific cri
 * [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG21/Understanding/text-spacing.html): Text is readable at 1.5x default line height and there is reasonable spacing around letters, words and paragraphs. Test this using a [text spacing bookmarklet](https://dylanb.github.io/bookmarklets.html).
 * [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG21/Understanding/character-key-shortcuts.html): Keyboard shortcuts can be turned off, re-mapped, or only work when the component has focus. Spot check pages using a [character key shortcut bookmarklet](http://3needs.org/en/testing/code/kb-shortcuts.html).
 * [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html): Interactive elements (such as links and buttons), plus their spacing, are at least 24 pixels across. One way to check this is with a [24 x 24 pixel cursor bookmarklet](https://adrianroselli.com/2022/05/24x24-pixel-cursor-bookmarklet.html).
-* [4.1.1 Parsing (to be deprecated in WCAG 2.2)](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using [validator tools](https://validator.w3.org/nu/about.html#extras).
+* [4.1.1 Parsing (deprecated in WCAG 2.2)](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html): HTML validates correctly using [validator tools](https://validator.w3.org/nu/about.html#extras).
 
 ## 6. Mobile and motion
 
