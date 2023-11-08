@@ -95,8 +95,6 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
 |Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html)|
-|If testing for WCAG 2.1 or earlier, run the ["Check serialized DOM of current page" and "Check for WCAG 2.0 Parsing Compliance" validator tools (linked)](https://validator.w3.org/nu/about.html#extras) on each page.|-|
-|Based on the outcome of the tools, are elements are nested correctly with start/end tags and no duplicate attributes, and are all IDs on the page unique?|Fail: [4.1.1 Parsing (deprecated in WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/parsing.html)|
 
 ### Forms
 
