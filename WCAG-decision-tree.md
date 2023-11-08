@@ -16,8 +16,10 @@ This is unofficial. If you have any feedback on this decision tree, then please 
 |Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html)|
 |Can repeated navigational elements be bypassed with a skip link?|Does the page have a logical heading or landmark structure?<br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html)|
 |Can all functionality be interacted with using a keyboard?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html)|
-|Is the focus state visible?|Fail: [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html)|
 |Are all components at least partially visible when they receive keyboard focus?|Fail: [2.4.11 Focus not obscured (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html)|
+|Is the focus indicator at least partially visible?|Fail: [2.4.7 Focus visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html)|
+|If a focus state is indicated purely by a change from one colour to another, is the contrast ratio between those two colours at least 3:1?|Fail: [1.4.1 Use of colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)|
+|Does at least one part of the focus indicator have a contrast ratio of at least 3:1 against its surroundings?|Fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)|
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html)|
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG22/Understanding/on-input.html)|
