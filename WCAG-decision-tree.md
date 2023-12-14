@@ -18,7 +18,7 @@ Test groupings:
   * [Colour, contrast and sensory checks](#colour-contrast-and-sensory-checks)
 * [Code](#code)
   * [Title and language](#title-and-language)
-  * [Labels and assistive technology support](##labels-and-assistive-technology-support)
+  * [Labels and assistive technology support](#labels-and-assistive-technology-support)
   * [Forms](#forms)
 * [Mobile and motion](#mobile-and-motion)
 * [Whole site](#whole-site)
