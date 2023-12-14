@@ -9,6 +9,20 @@ It is also recommended to use an automated tool alongside manual testing, as thi
 
 This is unofficial. If you have any feedback on this decision tree, then please contact me on [Twitter](https://twitter.com/andrew_hick) or [Mastodon](https://mas.to/@hick).
 
+Test groupings:
+
+* [Keyboard](#keyboard)
+* [Zoom](#zoom)
+* [Sensory](#sensory)
+* * [Media](#media)
+* * [Colour, contrast and sensory checks](#colour-contrast-and-sensory-checks)
+* [Code](#code)
+* * [Title and language](#title-and-language)
+* * [Labels and assistive technology support](##labels-and-assistive-technology-support)
+* * [Forms](#forms)
+* [Mobile and motion](#mobile-and-motion)
+* [Whole site](#whole-site)
+
 ## Keyboard
 
 |Check|If not|
