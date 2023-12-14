@@ -1,4 +1,4 @@
-Use this decision tree to help decide which criteria of the Web Content Accessibility Guidelines (at level A or AA) something might fail under. Choose the relevant sections for the thing you are testing.
+Use this decision tree to help decide which criteria of the Web Content Accessibility Guidelines (version 2.2 to level AA) something might fail under. Choose the relevant sections for the thing you are testing.
 
 Whenever the answer is yes, continue to the next table row.
 Whenever the answer is no, it is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
