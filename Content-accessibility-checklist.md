@@ -14,10 +14,6 @@ Meeting this checklist does not guarantee that your content will fully meet Web 
 |Media|Any media has alternatives for people with visual and hearing impairments, such as an audio description or captions.|
 |Distractions|There's nothing that moves, flashes or auto-plays.|
 |Code|All content is marked up using appropriate tags, for example:
-<ul>
-<li>Headings: `<h1> <h2> <h3>...`</li>
-<li>Links: `<a href="/index.html>Home</a>`</li>
-<li>Lists: `<ul>` or `<ol>` containing `<li>`</li>
-<li>Tables: `<table> <tr> <th> <td>`</li></ul>|
+<ul><li>Headings: `<h1> <h2> <h3>...`</li><li>Links: `<a href="/index.html>Home</a>`</li><li>Lists: `<ul>` or `<ol>` containing `<li>`</li><li>Tables: `<table> <tr> <th> <td>`</li></ul>|
 |Tables|Table header cells are marked up as headers, for example with `<th>`.|
 |Language and title|Pages have an appropriate title and language set in the HTML, for example:<ul><li>`<html lang="en">`</li><li>`<title>My newsletter</title>`</li></ul>|
