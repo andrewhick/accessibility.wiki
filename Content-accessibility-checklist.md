@@ -9,7 +9,7 @@ Meeting this checklist does not guarantee that your content will fully meet Web 
 |Keyboard|All interactive components (such as links and buttons) can be reached using the Tab key, and you can always see where the focus is.|
 |Contrast|All text and user interface components have reasonable contrast against their backgrounds. Check visually, or use a tool such as [WAVE](https://wave.webaim.org/) or [Colour Contrast Analyser](https://www.tpgi.com/color-contrast-checker/) for accurate results.|
 |Links|All links can be understood from their text (for example, "View our events list" rather than "Read more").|
-|Image alt text|All images have alternative text, either by:<ul><li>using an alt attribute</li><li>describing it nearby and setting `alt=""`</li></ul>.|
+|Image alt text|All images have alternative text, either by:<ul><li>using an alt attribute</li><li>describing it nearby and setting `alt=""`</li></ul>|
 |Images of text|Text is presented as text and not embedded in images. Logos are however allowed to contain text.|
 |Media|Any media has alternatives for people with visual and hearing impairments, such as an audio description or captions.|
 |Distractions|There's nothing that moves, flashes or auto-plays.|
