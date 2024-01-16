@@ -1,6 +1,6 @@
 A quick accessibility checklist for anyone writing web content.
 
-Meeting this checklist does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/WCAG-decision-tree).
+Meeting this checklist does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/andrewhick/accessibility/wiki/WCAG-decision-tree).
 
 |Theme|Detail|
 |--|--|
