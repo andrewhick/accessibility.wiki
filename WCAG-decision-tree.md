@@ -1,11 +1,13 @@
 Use this decision tree to help decide which criteria of the Web Content Accessibility Guidelines (version 2.2 to level AA) something might fail under. Choose the relevant sections for the thing you are testing.
 
 Whenever the answer is yes, continue to the next table row.
-Whenever the answer is no, it is likely to fail the success criterion in the same row. Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion.
+Whenever the answer is no, the same row helps identify which criterion fails.
 
-The wording is intentionally kept simple, and it is often subjective whether a success criterion fails or not. If unsure, check the linked understanding page for each criterion or ask for a second opinion.
+Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion. This page is intended to help you find the "main" criterion to fail an issue under, to avoid duplication in an audit report.
 
-It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or some parsing issues. However, manual testing is always necessary to ensure accessibility coverage.
+The wording is intentionally kept simple, and it can be subjective whether a success criterion fails or not. If unsure, read the linked understanding page for each criterion or ask for a second opinion.
+
+It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or missing labels. However, manual testing is always necessary to ensure accessibility coverage.
 
 This is unofficial. If you have any feedback on this decision tree, then please contact me on [Twitter](https://twitter.com/andrew_hick) or [Mastodon](https://mas.to/@hick).
 
@@ -101,14 +103,13 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Do elements that require user input have visual labels?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html)|
+|Do elements that require user input have visible labels?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html)|
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html)|
-|If there are headings or labels, are they descriptive? This refers to both visual labels and accessible names.|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)|
+|If there are headings or labels, are they descriptive? This refers to both visible labels and accessible names.|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)|
 |If a component has a visible text label and an accessible name, does the accessible name include the visible label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html)|
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
-|Is the accessible name, role and value (or state) of each element clear and correct when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).<br><br>If there is a visible label which is incorrectly associated with the field, you may wish to flag this under [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) instead to highlight that visual and programmatic information needs to be consistent.]
-|If a component has a visible text label, is this also the accessible name?|Fail: [1.3.1 Info and relationships]|  |
+|Is the accessible name, role and value (or state) of each element clear and correct when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).<br>If there is a visible label which is incorrectly associated with the field, you may wish to fail this for [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) instead to highlight that visible and programmatic information need to be consistent.|
 |Is content read out in a logical order when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html)|
 
 ### Forms
