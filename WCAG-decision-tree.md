@@ -29,7 +29,7 @@ Test groupings:
 
 |Check|If not|
 |--|--|
-|Can all functionality be accessed by keyboard without getting trapped? This includes 3rd party functionality, as it might interfere with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html)|
+|Can all functionality be accessed by keyboard without getting trapped?<br><br>This includes 3rd party functionality, as it might interfere with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html)|
 |Can repeated navigational elements be bypassed with a skip link?|Does the page have a logical heading or landmark structure?<br><br>If not, fail: [2.4.1 Bypass blocks](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html)|
 |Can all functionality be interacted with using a keyboard?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html)|
 |Are all components at least partially visible when they receive keyboard focus?|Fail: [2.4.11 Focus not obscured (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html)|
@@ -61,9 +61,9 @@ Review any audio, playable or moving media on the page. This can include videos,
 
 |Check|If not|
 |--|--|
-|Is all visual media free from flashing? This includes 3rd party content, as it might interfere with the rest of the page.|Are there fewer than three flashes per second, or is the flashing minimal?<br><br>If not, fail: [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
-|Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [1.4.2 Audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html)|
-|Can any content that moves for longer than 5 seconds be paused or hidden? This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)|
+|Is all visual media free from flashing?<br><br>This includes 3rd party content, as it might interfere with the rest of the page.|Are there fewer than three flashes per second, or is the flashing minimal?<br><br>If not, fail: [2.3.1 Three flashes or below threshold](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html). If in doubt, always fail this as it presents a safety risk to some users.|
+|Can any autoplaying audio which lasts for longer than 3 seconds be stopped or turned down independently of the operating system?<br><br>This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [1.4.2 Audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html)|
+|Can any content that moves for longer than 5 seconds be paused or hidden?<br><br>This includes 3rd party content, as it might interfere with the rest of the page.|Fail: [2.2.2 Pause, stop, hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)|
 |If the media is a live video, does it have captions?|Fail: [1.2.4 Captions (live)](https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html). Live captions are not in scope of the UK accessibility regulations.|
 |If the media is prerecorded, then continue.|Otherwise, skip the rest of this table.|
 |If the media is audio-only, does it have a transcript?|Is the media clearly marked as an alternative to text?<br><br>If not, fail: [1.2.1 Audio-only and video-only (prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html)|
@@ -84,7 +84,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do user interface elements have a contrast ratio of 3:1 against their background?|If the parts with low contrast were removed, would the elements still be understandable?<br><br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br><br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html)|
-|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? This can be tested with [Steve Faulkner's target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
+|Is the size of all interactive elements plus the spacing between them at least 24 pixels across?<br><br>This can be tested with [Steve Faulkner's target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html).<br><br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br><br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)|
@@ -150,7 +150,7 @@ Compare similar pages across the whole site and check:
 |--|--|
 |Is there more than one way to get to pages which aren't part of a linear process (for example, a navigation bar and search functionality)?|Fail: [2.4.5 Multiple ways](https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html)|
 |Are any repeated navigational elements laid out in a consistent order across the site?|Fail: [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html)|
-|Does similar functionality have consistent accessible names across the site (for example, consistent use of 'search' or 'find')? The previous screen reader tests should provide an idea of this.|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html)|
+|Does similar functionality have consistent accessible names across the site (for example, consistent use of 'search' or 'find')?|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html)|
 |Do any help mechanisms appear in the same relative order on each page?|Fail: [3.2.6 Consistent help (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help)|
 |When logging in, is this possible without needing to remember or transcribe information, or solve a puzzle?|Fail: [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html)|
 
