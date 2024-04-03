@@ -37,7 +37,7 @@ Test groupings:
 |Is the focus order logical?|Fail: [2.4.3 Focus order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html)|
 |Does keyboard focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html)|
 |Does keyboard focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG22/Understanding/on-input.html)|
-|Use a [bookmarklet to check for character key shortcuts (linked)](http://3needs.org/en/testing/code/kb-shortcuts.html). This only needs to be carried out at 100% zoom.|-|
+|Use the [bookmarklet from <span lang="de">BITV-Test Prüfverbund</span> to check for character key shortcuts (linked)](http://3needs.org/en/testing/code/kb-shortcuts.html). This only needs to be carried out at 100% zoom.|-|
 |Can any keyboard shortcuts can be turned off, re-mapped, or do they only work when focussed on a particular component?|Fail: [2.1.4 Character key shortcuts](https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html)|
 
 ## Zoom
@@ -50,7 +50,7 @@ Test groupings:
 |Repeat the same keyboard steps at 400% zoom and on a small screen (320×256).|-|
 |Is everything still readable without horizontal scrolling?|Fail: [1.4.10 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)|
 |Is everything still keyboard accessible?|Fail: [2.1.1 Keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html). It is also worth spot checking with a screen reader at this stage.|
-|Reset the page to 100% zoom and use a [bookmarklet to change the text spacing](https://dylanb.github.io/bookmarklets.html).|-|
+|Reset the page to 100% zoom and use [Dylan Barrell's bookmarklet to change the text spacing](https://dylanb.github.io/bookmarklets.html).|-|
 |Is text still readable when spaced out?|Fail: [1.4.12 Text spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html)|
 
 ## Sensory
@@ -84,7 +84,7 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do user interface elements have a contrast ratio of 3:1 against their background?|If the parts with low contrast were removed, would the elements still be understandable?<br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html)|
-|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? One way to check this is with a [target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
+|Is the size of all interactive elements plus the spacing between them at least 24 pixels across? This can be tested with [Steve Faulkner's target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html).<br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)|
