@@ -102,13 +102,14 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Check|If not|
 |--|--|
 |Do elements that require user input have visual labels?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html)|
-|Are all headings and labels descriptive? (This refers to labels presented to all users, not just labels in HTML.)|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)|
-|Does the accessible name of each user interface component include the visual label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html)|
 |Is the purpose of each link understandable from its text or immediate context?|Fail: [2.4.4 Link purpose (in context)](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html)|
-|Is the accessible name, role and value (or state) of each element clear and correct when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html)|
+|If there are headings or labels, are they descriptive? This refers to both visual labels and accessible names.|Fail: [2.4.6 Headings and labels](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html)|
+|If a component has a visible text label and an accessible name, does the accessible name include the visible label?|Fail: [2.5.3 Label in name](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html)|
 |Is content (such as headings, lists and tables) coded and structured consistently with how it appears visually?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
 |Is functionality (such as links, form fields and buttons) coded consistently with how it appears visually and functions?|Fail: [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)|
-|Is content read out in a logical order when styles are turned off, or when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html)|
+|Is the accessible name, role and value (or state) of each element clear and correct when using assistive technology?|Fail: [4.1.2 Name, role, value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).<br><br>If there is a visible label which is incorrectly associated with the field, you may wish to flag this under [1.3.1 Info and relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) instead to highlight that visual and programmatic information needs to be consistent.]
+|If a component has a visible text label, is this also the accessible name?|Fail: [1.3.1 Info and relationships]|  |
+|Is content read out in a logical order when using a screen reader?|Fail: [1.3.2 Meaningful sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html)|
 
 ### Forms
 
@@ -117,8 +118,8 @@ If there are form controls on the page, such as text fields, buttons, radio butt
 |Check|If not|
 |--|--|
 |Do form fields have labels or instructions?|Fail: [3.3.2 Labels or instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html)|
-|Do all instructions avoid relying on sensory characteristics such as shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html)|
-|Do they support autocomplete for [common input purposes (linked)](https://www.w3.org/TR/WCAG22/#input-purposes)?|Fail: [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html)|
+|Do all instructions avoid relying on shape, colour, size, visual location, orientation or sound in order to convey meaning?|Fail: [1.3.3 Sensory characteristics](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html)|
+|Do form fields have appropriate autocomplete values for [common input purposes (linked)](https://www.w3.org/TR/WCAG22/#input-purposes)? This can be tested with [Rachele DiTullio's autocomplete bookmarklet](https://racheleditullio.com/blog/2023/11/autocomplete-accessibility-bookmarklet/).|Fail: [1.3.5 Identify input purpose](https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html)|
 |Does focus stay where you expect it to stay when you focus on each element?|Fail: [3.2.1 On focus](https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html)|
 |Does focus stay where you expect it to stay when you input something into a form?|Fail: [3.2.2 On input](https://www.w3.org/WAI/WCAG22/Understanding/on-input.html)|
 |If status changes are shown without reloading the page, are those changes communicated to a screen reader user?|Fail: [4.1.3 Status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html)|
