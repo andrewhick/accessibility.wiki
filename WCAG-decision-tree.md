@@ -22,7 +22,7 @@ Test groupings:
   * [Title and language](#title-and-language)
   * [Labels and assistive technology support](#labels-and-assistive-technology-support)
     * [Forms](#forms)
-* [Mobile and motion](#mobile-and-motion)
+* [Gestures](#gestures)
 * [Whole site](#whole-site)
 
 ## Keyboard
@@ -84,7 +84,6 @@ Review any audio, playable or moving media on the page. This can include videos,
 |Do user interface elements have a contrast ratio of 3:1 against their background?|If the parts with low contrast were removed, would the elements still be understandable?<br><br>If not, fail: [1.4.11 Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)|
 |Can any content which appears when hovered over or focussed be: dismissed, hovered over, and kept visible until no longer needed?|Fail: [1.4.13 Content on hover or focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html)|
 |Is all meaningful content presented without a time limit?|Is the time limit either: over 20 hours, essential, able to be turned off, extendable (with a warning) or adjusted beforehand?<br><br>If not, fail: [2.2.1 Timing adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html)|
-|Is the size of all interactive elements plus the spacing between them at least 24 pixels across?<br><br>This can be tested with [Steve Faulkner's target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 |If there are images on the page then continue.|Otherwise, skip the rest of this table.|
 |Do images and symbols have a text alternative?|Fail: [1.1.1 Non-text content](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html).<br><br>For interactive elements, read the 'Labels and assistive technology support' section.|
 |Is all meaningful text on the page available as text, rather than being embedded in an image?|Is it a logo or text which is essential to be provided in this particular way?<br><br>If not, fail: [1.4.5 Images of text](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html)|
@@ -128,8 +127,9 @@ If there are form controls on the page (such as text fields, buttons, radio butt
 |Do the errors include suggestions on how to fix them?|Would it be a security risk to provide suggestions?<br><br>If not, fail: [3.3.3 Error suggestion](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html)|
 |Can submissions be undone, confirmed or automatically checked?|Fail: [3.3.4 Error prevention (legal, financial, data)](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html)|
 |When information needs to be re-entered in a form, is that information either auto-populated or selectable from a list?|Fail: [3.3.7 Redundant entry (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry)|
+|When logging in, is this possible without needing to remember or transcribe information, or solve a puzzle?|Fail: [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html)|
 
-## Mobile and motion
+## Gestures
 
 Test the site using a mobile device. Check that:
 
@@ -140,6 +140,7 @@ Test the site using a mobile device. Check that:
 |Can functionality be used without relying on path-based or multi-point gestures?|Fail: [2.5.1 Pointer gestures](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html)|
 |Can functionality be used without relying on dragging?|Fail: [2.5.7 Dragging movements (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements)|
 |Can actions be cancelled after touching a button, for example, by dragging away?|Fail: [2.5.2 Pointer cancellation](https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html)|
+|Is the size of all interactive elements plus the spacing between them at least 24 pixels across?<br><br>This can be tested with [Steve Faulkner's target size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw).|Fail: [2.5.8 Target size (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)|
 
 ## Whole site
 
@@ -151,7 +152,6 @@ Compare similar pages across the whole site and check:
 |Are any repeated navigational elements laid out in a consistent order across the site?|Fail: [3.2.3 Consistent navigation](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html)|
 |Is similar functionality named consistently across the site (for example, consistent use of 'search' or 'find')?<br><br>This applies to both visible and accessible names.|Fail: [3.2.4 Consistent identification](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html)|
 |Do any help mechanisms appear in the same relative order on each page?|Fail: [3.2.6 Consistent help (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help)|
-|When logging in, is this possible without needing to remember or transcribe information, or solve a puzzle?|Fail: [3.3.8 Accessible authentication (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html)|
 
 ## AA compliance
 
