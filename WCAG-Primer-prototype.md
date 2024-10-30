@@ -24,7 +24,7 @@ This is a temporary prototype page. It is intended to show how the content for t
 
 All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
 
-## How to test (criterion)
+## How to test
 
 ### When this is applicable
 
