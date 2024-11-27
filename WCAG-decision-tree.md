@@ -3,13 +3,13 @@ Use this decision tree to help decide which criteria of the Web Content Accessib
 Whenever the answer is yes, continue to the next table row.
 Whenever the answer is no, the same row helps identify which criterion fails.
 
-Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion. This page is intended to help you find the "main" criterion to fail an issue under, to avoid duplication in an audit report.
-
-The wording is intentionally kept simple, and it can be subjective whether a success criterion fails or not. If unsure, read the linked understanding page for each criterion or ask for a second opinion.
+Although the most wide-ranging issues appear first in each table, a serious issue might fail on more than one success criterion. This page is intended to help you find the "main" criterion to fail an issue under, to avoid duplication in an audit report. The wording is intentionally kept simple, and it can be subjective whether a success criterion fails or not. If unsure, read the linked understanding page for each criterion or ask for a second opinion.
 
 It is also recommended to use an automated tool alongside manual testing, as this will quickly identify some issues, including some contrast failures or missing labels. However, manual testing is always necessary to ensure accessibility coverage.
 
-This is unofficial. If you have any feedback on this decision tree, then please contact me on [Twitter](https://twitter.com/andrew_hick) or [Mastodon](https://mas.to/@hick).
+This is unofficial. If you have any feedback on this decision tree, then please contact me on [Bluesky](https://bsky.app/profile/andrewhick.bsky.social) or [LinkedIn](https://www.linkedin.com/in/arhick/).
+
+These themes were also the basis for the [WCAG 2.2 map by theme](https://andrewhick.com/accessibility/wcag-map/), which groups similar criteria together by common theme.
 
 Test groupings:
 
