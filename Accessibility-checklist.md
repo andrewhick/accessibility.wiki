@@ -4,7 +4,7 @@ If you're trying to decide which criterion something should fail on then you can
 
 This is just one way to test WCAG - different groupings work for different people. Other checklists are linked to at the end of the page. This one exists because so far I have struggled to find a list in a practical test order, focussing on WCAG levels A and AA, and linking back to each WCAG page.
 
-Please provide feedback via [Twitter](https://twitter.com/andrew_hick) or [Mastodon](https://mas.to/@hick).
+Please provide feedback via [Bluesky](https://bsky.app/profile/andrewhick.bsky.social) or [LinkedIn](https://www.linkedin.com/in/arhick/).
 
 ## Test structure
 
