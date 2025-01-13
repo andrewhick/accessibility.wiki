@@ -4,7 +4,7 @@ This covers common things, but does not guarantee that your content will fully m
 
 |Theme|Detail|
 |--|--|
-|Content|All content is written in plain language, avoiding jargon and acronyms.|
+|Content|All content is written in plain language appropriate to the target audience, explaining jargon or acronyms wherever needed.|
 |Zoom|All web content is readable at 200% and 400% zoom without requiring horizontal scrolling.|
 |Keyboard|All interactive web components (such as links and buttons) can be reached using the Tab key, and you can always see where the focus is.|
 |Contrast|All text and user interface components have reasonable contrast against their backgrounds. Check visually, or use a tool such as [WAVE](https://wave.webaim.org/) or [Colour Contrast Analyser](https://www.tpgi.com/color-contrast-checker/) for accurate results.|
