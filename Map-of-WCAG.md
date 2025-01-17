@@ -1,4 +1,6 @@
-This is a draft attempt to loosely map similar Web Content Accessibility Guidelines (level AA) together, to help test several criteria at once.
+This was a draft attempt to loosely map similar Web Content Accessibility Guidelines (level AA) together, to help test several criteria at once.
+
+There's a more visual map on [AndrewHick.com/wcag](https://www.andrewhick.com/wcag).
 
 |Category|Perceivable|Operable|Understandable|Robust|
 |--|--|--|--|--|
