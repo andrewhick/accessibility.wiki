@@ -1,10 +1,10 @@
 A quick accessibility checklist for anyone writing content for the web.
 
-This covers common things, but does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/andrewhick/accessibility/wiki/WCAG-decision-tree).
+This covers common things, but does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/andrewhick/accessibility/wiki/WCAG-decision-tree). Alternatively, visit [GOV.UK: https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
 
 |Theme|Detail|
 |--|--|
-|Content|All content is written in plain language appropriate to the target audience, explaining jargon or acronyms wherever needed.|
+|Content|All content is written in clear language appropriate to the target audience, explaining jargon or acronyms wherever needed.|
 |Zoom|All web content is readable at 200% and 400% zoom without requiring horizontal scrolling.|
 |Keyboard|All interactive web components (such as links and buttons) can be reached using the Tab key, and you can always see where the focus is.|
 |Contrast|All text and user interface components have reasonable contrast against their backgrounds. Check visually, or use a tool such as [WAVE](https://wave.webaim.org/) or [Colour Contrast Analyser](https://www.tpgi.com/color-contrast-checker/) for accurate results.|
