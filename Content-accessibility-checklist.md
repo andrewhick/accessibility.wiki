@@ -1,6 +1,6 @@
 A quick accessibility checklist for anyone writing content for the web.
 
-This covers common things, but does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/andrewhick/accessibility/wiki/WCAG-decision-tree). Alternatively, visit [GOV.UK: https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
+This covers common things, but does not guarantee that your content will fully meet Web Content Accessibility Guidelines. For a fuller test, use the [WCAG decision tree](/andrewhick/accessibility/wiki/WCAG-decision-tree). Alternatively, visit [GOV.UK: Doing a basic accessibility check if you cannot do a detailed one](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one).
 
 |Theme|Detail|
 |--|--|
