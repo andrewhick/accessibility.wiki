@@ -12,7 +12,7 @@ This covers common things, but does not guarantee that your content will fully m
 |Image alt text|All images have alternative text, either by:<ul><li>using an alt attribute</li><li>describing it nearby and setting `alt=""`</li><li>using the alt text option in your editing tool</li></ul>|
 |Images of text|Text is presented as text and not embedded in images. Logos are however allowed to contain text.|
 |Media|Any media has alternatives for people with visual and hearing impairments, such as an audio description or captions.|
-|Distractions|There's nothing that moves, flashes or auto-plays.|
-|Code|All content is marked up as it appears - for example, headings are formatted as headings rather than large text. On web pages, the following tags are commonly used:<ul><li>Headings: `<h1> <h2> <h3>...`</li><li>Links: `<a href="/index.html>Home</a>`</li><li>Lists: `<ul>` or `<ol>` containing `<li>`</li><li>Tables: `<table> <tr> <th> <td>`</li></ul>|
+|Distractions|There's nothing that moves, flashes or auto-plays. If there is any moving or autoplaying content, it must be able to be turned off in an accessible way.|
+|Code|All content is marked up as it appears - for example, headings are formatted as headings rather than large text.<br><br>On web pages, the following tags are commonly used:<ul><li>Headings: `<h1> <h2> <h3>...`</li><li>Links: `<a href="/index.html>Home</a>`</li><li>Lists: `<ul>` or `<ol>` containing `<li>`</li><li>Tables: `<table> <tr> <th> <td>`</li></ul>|
 |Tables|Table header cells are marked up correctly, for example with `<th>`, or marked as a header in your editing tool.|
 |Language and title|Web pages have an appropriate title and language set in the HTML, for example:<ul><li>`<html lang="en">`</li><li>`<title>My newsletter</title>`</li></ul>|
