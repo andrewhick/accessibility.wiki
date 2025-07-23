@@ -41,13 +41,13 @@ Action | Jaws | NVDA | Narrator (scan mode) | Mac VoiceOver | iOS VoiceOver | Ta
 form element | F | F | F | control option command J | swipe right or use rotor | use rotor
 heading | H | H | H | control option command H | use rotor | use rotor
 heading level | 1-6 | 1-6 | 1-6 | none | none | none
-image (graphic) | G | G | none | control option command G | use rotor | none
+image (graphic) | G | G | G (new 2025) | control option command G | use rotor | none
 landmark | R | D | D | none | use rotor | use rotor
 landmark: main | Q | none | caps lock N | none | none | swipe left then down
 link | none | K | K | control option command L | use rotor | use rotor
 link: unvisited | U | U | none | none | none | none
 link: visited | V | V | none | control option command V | none | none
-list | L | L | none | control option command X | use rotor | none
+list | L | L | L (new 2025) | control option command X | use rotor | none
 list item | I | I | none | none | swipe right | none
 table | T | T | T | control option command T | use rotor | none
 table cell | control alt arrow | control alt arrow | control alt arrow | control option arrow | swipe | swipe left/right or explore
