@@ -24,6 +24,8 @@ Test groupings:
 
 ## Keyboard
 
+If you're testing with a keyboard on a Mac then you will need to [activate keyboard navigation](https://www.a11y-collective.com/blog/how-to-activate-keyboard-navigation-on-macos/) before you start for the first time.
+
 |Check|If not|
 |--|--|
 |Can all functionality be accessed by keyboard without getting trapped?<br><br>This applies to all page content, not just that in scope of your audit, as a failure could [interfere](https://www.w3.org/TR/WCAG22/#cc5) with the rest of the page.|Fail: [2.1.2 No keyboard trap](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html)|
