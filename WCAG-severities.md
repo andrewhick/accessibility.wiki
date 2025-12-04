@@ -17,7 +17,6 @@ The following severities reflect those often used in quality assurance and testi
 |---|---|---|
 |1.1.1 Non-text content|Meaningful image has no alternative (alt) text|**Critical⛔**|
 |1.1.1 Non-text content|Meaningful image has incorrect alt text|**Critical⛔**|
-|1.1.1 Non-text content (pass)|Decorative image is not marked as decorative|Low|
 |1.2.1 Audio/video only|Audio-only content has no transcript|**Critical⛔**|
 |1.2.1 Audio/video only|Video-only content has no transcript or audio description|**Critical⛔**|
 |1.2.2 Captions (prerecorded)|There are no captions for prerecorded video with meaningful audio|**Critical⛔**|
@@ -47,4 +46,18 @@ The following severities reflect those often used in quality assurance and testi
 |1.4.13 Content on hover or focus|Content appearing on hover or focus cannot be dismissed without moving the hover or focus (unless it's an error or doesn't obscure other content)|**Severe**|
 |1.4.13 Content on hover or focus|Content appearing on hover or focus cannot be hovered over|**Severe**|
 |1.4.13 Content on hover or focus|Content appearing on hover or focus disappears while it is still needed|**Severe**|
+|2.1.1 Keyboard|Functionality does not work with a keyboard|**Critical⛔**|
+|2.1.2 No keyboard trap|Keyboard focus gets trapped|**Critical⛔**|
+|2.1.4 Character key shortcuts|In-page keyboard shortcuts interfere with user shortcuts|**Critical⛔**|
+|2.2.1 Timing adjustable|A process times out without a way to adjust or extend it|**Critical⛔**|
+|2.2.2 Pause, stop, hide|Moving content cannot be stopped or hidden|**Critical⛔**|
+|2.3.1 Three flashes or below threshold|Content flashes more than 3 times a second|**Critical⛔**|
+|2.4.1 Bypass blocks|There is no skip link, heading or landmark structure to help users skip past repeated content|**Severe**|
+|2.4.2 Page titled|Pages do not have meaningful titles|**Severe**|
+|2.4.3 Focus order|Components do not receive keyboard focus in a logical order|**Severe**|
+|2.4.4 Link purpose|The purpose of a link cannot be worked out from its text or immediate context|**Critical⛔**|
+|2.4.5 Multiple ways|There are at least 2 ways to get to any web page that isn't part of a process|Medium|
+|2.4.6 Headings and labels|Headings or labels are not descriptive|**Critical⛔**|
+|2.4.7 Focus visible|Components do not have visible keyboard focus|**Severe**|
+|2.4.11 Focus not obscured|Focused components are entirely hidden by other content|Medium|
 |todo|todo|todo|
