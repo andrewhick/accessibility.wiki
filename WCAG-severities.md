@@ -22,13 +22,21 @@ The following severities reflect those often used in quality assurance and testi
 |1.2.1 Audio/video only|Video-only content has no transcript or audio description|**Critical⛔**|
 |1.2.2 Captions (prerecorded)|There are no captions for prerecorded video with meaningful audio|**Critical⛔**|
 |1.2.2 Captions (prerecorded)|There are inaccurate captions for prerecorded video with meaningful audio|**Severe⚠️**|
-|1.2.3 Audio description or media alternative|There is no transcript for meaningful video content that also has meaningful audio and an audio description|Medium|
-|1.2.4 Captions (live)|There are no captions for live video with meaningful audio|**Critical ⛔**|
+|1.2.3 Audio description or media alternative (pass)|There is no transcript for meaningful video content that also has meaningful audio and an audio description|Medium|
+|1.2.4 Captions (live)|There are no captions for live video with meaningful audio|**Critical⛔**|
 |1.2.5 Audio description|There is no audio description for meaningful video content that also has meaningful audio|**Critical⛔**|
 |1.2.5 Audio description|There is inaccurate audio description for meaningful video content that also has meaningful audio|**Severe⚠️**|
-|1.3.1 Info and Relationships|A form field has a visual label which is not programmatically associated with the field|**Critical⚠️**|
-|1.3.1 Info and Relationships|Headings, lists, tables and form controls are not marked up as those items|**Severe⚠️**|
-|1.3.1 Info and Relationships|Important visual cues are not shown programmatically (like indicating the current page or tab)|**Severe⚠️**|
+|1.3.1 Info and relationships|A form field has a visual label which is not programmatically associated with the field|**Critical⛔**|
+|1.3.1 Info and relationships|Headings, lists, tables and form controls are not marked up as those items|**Severe⚠️**|
+|1.3.1 Info and relationships|Visually-grouped information is also grouped programmatically|**Severe⚠️**|
+|1.3.1 Info and relationships|Important visual cues are not shown programmatically (like indicating the current page or tab)|**Severe⚠️**|
+|1.3.1 Info and relationships (pass)|Buttons look like links, or links look like buttons|Medium|
+|1.3.2 Meaningful sequence|Content is presented in an illogical order to assistive technologies|**Critical⛔**|
+|1.3.3 Sensory characteristics|Instructions rely on the user perceiving sensory characteristics (like colour or visual location)|**Critical⛔**|
+|1.3.4 Orientation|Content does not work in landscape or portrait mode|**Severe⚠️**|
+|1.3.5 Identify input purpose|Form fields asking for common user information use the correct autocomplete attributes|Medium|
+|1.4.1 Use of colour|Colour is the only way to distinguish some information|**Critical⛔**|
+|1.4.2 Audio control|Autoplaying audio cannot be stopped or adjusted|**Critical⛔**|
 |todo|todo|todo|
 |1.4.10 Reflow|Content or functionality is unreachable at 320 × 256 pixels|**Critical⛔**|
 |1.4.10 Reflow|Content or functionality is only reachable by scrolling in two dimensions at 320 × 256 pixels|**Severe⚠️**|
