@@ -9,7 +9,7 @@ While no WCAG failure is acceptable, some WCAG issues are more severe than other
 The following severities reflect those often used in quality assurance and testing. Most WCAG failures at level AA are likely to be critical or severe.
 
 1. **Critical ⛔**. Anything likely to block some users from using a website or app.
-2. **Severe**. Anything likely to slow users down without blocking them.
+2. **Severe ⚠️**. Anything likely to slow users down without blocking them.
 3. Medium. Anything acting as an inconvenience without significantly slowing users down.
 4. _Low_. Anything with minimal user impact.
 
@@ -19,12 +19,16 @@ The following severities reflect those often used in quality assurance and testi
 |1.1.1 Non-text content|Meaningful image has incorrect alt text|**Critical ⛔**|
 |1.1.1 Non-text content|Meaningful image has vague alt text|Medium|
 |1.1.1 Non-text content|Decorative image is not marked as decorative|_Low_|
-|1.2.1 Audio/video only|Audio-only content has no transcript|**Critical**|
+|1.2.1 Audio/video only|Audio-only content has no transcript|**Critical ⛔**|
 |1.2.1 Audio/video only|Video-only content has no transcript or audio description|**Critical ⛔**|
 |1.2.2 Captions (prerecorded)|There are no captions for prerecorded video with meaningful audio|**Critical ⛔**|
-|1.2.2 Captions (prerecorded)|There are inaccurate captions for prerecorded video with meaningful audio|**Severe**|
-|1.2.3 Audio description or media alternative|There is no transcript for meaningful video content that also has meaningful audio and includes an audio description|Medium|
+|1.2.2 Captions (prerecorded)|There are inaccurate captions for prerecorded video with meaningful audio|**Severe ⚠️**|
+|1.2.3 Audio description or media alternative|There is no transcript for meaningful video content that also has meaningful audio and an audio description|Medium|
 |1.2.4 Captions (live)|There are no captions for live video with meaningful audio|**Critical ⛔**|
 |1.2.4 Captions (live)|There are inaccurate captions for live video with meaningful audio|Medium|
 |1.2.5 Audio description|There is no audio description for meaningful video content that also has meaningful audio|**Critical ⛔**|
-|1.2.5 Audio description|There is inaccurate audio description for meaningful video content that also has meaningful audio|**Severe**|
+|1.2.5 Audio description|There is inaccurate audio description for meaningful video content that also has meaningful audio|**Severe ⚠️**|
+|todo|todo|todo|
+|1.4.10 Reflow|Content or functionality is unreachable at 320 × 256 pixels|**Critical ⛔**|
+|1.4.10 Reflow|Content or functionality is only reachable by scrolling in two dimensions at 320 × 256 pixels|**Severe ⚠️**|
+|todo|todo|todo|
