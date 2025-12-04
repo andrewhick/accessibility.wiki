@@ -56,8 +56,14 @@ The following severities reflect those often used in quality assurance and testi
 |2.4.2 Page titled|Pages do not have meaningful titles|**Severe**|
 |2.4.3 Focus order|Components do not receive keyboard focus in a logical order|**Severe**|
 |2.4.4 Link purpose|The purpose of a link cannot be worked out from its text or immediate context|**Critical⛔**|
-|2.4.5 Multiple ways|There are at least 2 ways to get to any web page that isn't part of a process|Medium|
+|2.4.5 Multiple ways|There is only one way to get to a web page that isn't part of a process|Medium|
 |2.4.6 Headings and labels|Headings or labels are not descriptive|**Critical⛔**|
 |2.4.7 Focus visible|Components do not have visible keyboard focus|**Severe**|
 |2.4.11 Focus not obscured|Focused components are entirely hidden by other content|Medium|
+|2.5.1 Pointer gestures|Functionality relies on complex pointer gestures|**Critical⛔**|
+|2.5.2 Pointer cancellation|Functionality operates on the "down" even when pressed|**Severe**|
+|2.5.3 Label in name|Accessible names do not include the visible label|**Severe**|
+|2.5.4 Motion actuation|Functionality relies on a user or their device moving|**Critical⛔**|
+|2.5.7 Dragging movements|Functionality relies on a user dragging their mouse|**Critical⛔**|
+|2.5.8 Target size|Interactive components have their centres fewer than 24 pixels apart, or fewer than 12 pixels away from other components|**Severe**|
 |todo|todo|todo|
