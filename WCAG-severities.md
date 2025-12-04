@@ -38,6 +38,8 @@ The following severities reflect those often used in quality assurance and testi
 |1.4.1 Use of colour|Colour is the only way to distinguish some information|**Critical⛔**|
 |1.4.2 Audio control|Autoplaying audio cannot be stopped or adjusted|**Critical⛔**|
 |1.4.3 Contrast|Text has a contrast ratio below the required thresholds|**Severe**|
+|1.4.4 Resize text|Text cannot be increased to 200% without losing content or functionality|**Severe**|
+|1.4.5 Images of text|Text is embedded in images rather than being available as text|**Severe**|
 |todo|todo|todo|
 |1.4.10 Reflow|Content or functionality is unreachable at 320 × 256 pixels|**Critical⛔**|
 |1.4.10 Reflow|Content or functionality is only reachable by scrolling in two dimensions at 320 × 256 pixels|**Severe**|
