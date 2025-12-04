@@ -8,14 +8,14 @@ While no WCAG failure is acceptable, some WCAG issues are more severe than other
 
 The following severities reflect those often used in quality assurance and testing. Most WCAG failures at level AA are likely to be critical or severe.
 
-1. <span style="background-color: #f66; color: #000">Critical</span>. Anything likely to block some users from using a website or app.
-2. <span style="background-color: #fb0; color: #000">Severe</span>. Anything likely to slow users down without blocking them.
-3. <span style="background-color: #fe3; color: #000">Medium</span>. Anything acting as an inconvenience without significantly slowing users down.
-4. <span style="background-color: #8e8; color: #000">Low</span>. Anything with minimal user impact.
+1. **Critical**. Anything likely to block some users from using a website or app.
+2. Severe. Anything likely to slow users down without blocking them.
+3. _Medium_. Anything acting as an inconvenience without significantly slowing users down.
+4. _Low_. Anything with minimal user impact.
 
 |Success criterion|Issue|Severity|
 |---|---|---|
-|1.1.1 Non-text content|Meaningful image has no alternative (alt) text|<span style="background-color: #f66; color: #000">Critical</span>|
-|1.1.1 Non-text content|Meaningful image has incorrect alt text|<span style="background-color: #f66; color: #000">Critical</span>|
-|1.1.1 Non-text content|Meaningful image has vague alt text|<span style="background-color: #fe3; color: #000">Medium</span>|
-|1.1.1 Non-text content|Decorative image is not marked as decorative|<span style="background-color: #8e8; color: #000">Low</span>|
+|1.1.1 Non-text content|Meaningful image has no alternative (alt) text|**Critical**|
+|1.1.1 Non-text content|Meaningful image has incorrect alt text|**Critical**|
+|1.1.1 Non-text content|Meaningful image has vague alt text|_Medium_|
+|1.1.1 Non-text content|Decorative image is not marked as decorative|_Low_|
