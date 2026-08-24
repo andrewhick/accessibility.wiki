@@ -1,5 +1,3 @@
-**Work in progress**
-
 A checklist to help UK public sector organisations have compliant accessibility statements.
 
 Use this checklist to help you bring your accessibility statement in line with the [Public Sector Bodies Accessibility Regulations](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps).
@@ -15,7 +13,7 @@ You will first need to ensure which version of the wording is correct for your w
 |Check|Example wording|
 |---|---|
 |Does the main heading include the words "Accessibility statement"?|Accessibility statement for example.com|
-|Is the statement's scope clear?|This accessibility statement applies to [www.example.com](http://www.example.com/) and [portal.example.com](http://portal.example.com/)|
+|Is the statement's scope clear?|This accessibility statement applies to [www.example.com](http://www.example.com/) and [portal.example.com](http://portal.example.com/).|
 |Is there a correctly worded commitment to making the site accessible?|Example Council is committed to making its website accessible, in accordance with the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018.|
 |Is the accessibility statement link prominent on the home page or on every page of the site?|[Accessibility statement](http://www.example.com/accessibility-statement)|
 
@@ -39,9 +37,7 @@ Leave this section out if you believe that your website or app is fully complian
 |Do any accessibility issues mention which WCAG success criteria fail?|Images within the "Welcome to Example" section on the home page do not have appropriate alternative text. This fails WCAG 1.1.1 Non-text Content.|
 |Are all estimated fix dates in the future?|We are conducting a review of our site and aim to fix these issues by \[month\] \[year\].|
 |If there is content which falls under a disproportionate burden claim, is it under a heading of "Disproportionate burden"?|Disproportionate burden|
-|Is any disproportionate burden claim clear and appropriate?|We have 10,001 PDFs which are legally required to be published. These need fixing but are not essential to running our ongoing services.|
-|We estimate that fixing these PDFs would cost in the region of £100,001, exceeding our annual website maintenance budget. As such, we believe this constitutes a disproportionate burden.|
-|We have an ongoing plan to remove PDFs which are not required, make new PDFs accessible and publish content on web pages wherever we can.|
+|Is any disproportionate burden claim clear and appropriate?|We have 10,001 PDFs which are legally required to be published. These need fixing but are not essential to running our ongoing services.<br><br>We estimate that fixing these PDFs would cost in the region of £100,001, exceeding our annual website maintenance budget. As such, we believe this constitutes a disproportionate burden.<br><br>We have an ongoing plan to remove PDFs which are not required, make new PDFs accessible and publish content on web pages wherever we can.|
 |If there is content that is exempt from the regulations, is it under a heading of "Content that's not within the scope of the accessibility regulations"?|Content that's not within the scope of the accessibility regulations|
 |Is wording in the "Content that's not within the scope of the accessibility regulations" section correct?|We have a live webcam of Example Town Square. As this is a live video, it is exempt from the regulations.|
 
@@ -54,7 +50,7 @@ While it is not mandatory, you may also wish to provide a link from each WCAG re
 |Is there a heading of "Preparation of this accessibility statement"?|Preparation of this accessibility statement|
 |Is there a correctly worded preparation date?|This statement was prepared on 23 September 2020.|
 |If the preparation date is over a year old, is there a correctly worded review date?|The statement was last reviewed on \[insert date of latest review\].|
-|Is either the preparation or review date within the last year?||
+|Is either the preparation or review date within the last year?|as above|
 |Does this section outline in sufficient detail the approach to your latest accessibility test? As a minimum it should explain:<br><ul><li>whether the test was performed in-house or by an external organisation</li><li>an overview of the page sample and how it was chosen</li><li>whether tests were automated, manual or a mixture of both</li><li>which standard was referenced (such as WCAG 2.2 AA)</li></ul>|Our accessibility audit was carried out in-house and covered the 20 most-used pages from our analytics, including the Home and Accessibility Statement pages. We used a mixture of manual checks and automated tools covering all of WCAG 2.2 to level AA.|
 
 ## Feedback
