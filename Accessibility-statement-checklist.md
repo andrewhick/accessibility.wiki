@@ -1,4 +1,4 @@
-A checklist to help UK public sector organisations have compliant accessibility statements.
+An unofficial checklist to help UK public sector organisations have compliant accessibility statements.
 
 Use this checklist to help you bring your accessibility statement in line with the [Public Sector Bodies Accessibility Regulations](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps).
 
